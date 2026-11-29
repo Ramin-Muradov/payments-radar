@@ -2,12 +2,52 @@
    Bu faylda yalnız məlumat (JSON) ola bilər. Qaydalar: DAILY.md. Yoxlama: node check-data.js */
 const DATA=
 {
- "asOf": "2026-11-27",
+ "asOf": "2026-11-29",
  "window": {
-  "from": "2026-10-27",
-  "to": "2026-11-27"
+  "from": "2026-10-29",
+  "to": "2026-11-29"
  },
  "items": [
+  {
+   "id": "cashapp-occupi",
+   "date": "2026-11-19",
+   "co": "Cash App",
+   "type": "wallet",
+   "region": "na",
+   "cat": "Satıcılar üçün xidmətlər",
+   "short": "Cash App Pay kirayə ödənişlərində istifadəyə verilib",
+   "title": "Occupi mülk idarəçiləri üçün Cash App Pay ilə kirayə və depozit ödənişini istifadəyə verib",
+   "what": "Sakinlər müraciət haqqını, təminat depozitini və kirayəni Cash App hesabından ödəyə bilir.",
+   "summary": "Mülk idarəçiləri depozitləri qanunun icazə verdiyi hallarda sakinin Cash App hesabına qaytara bilir. Kirayə ödənişlərində Occupi öz platforma haqqından imtina edib, sakinlər isə endirimli emal haqqı ödəyir. Xidmət Occupi müştərilərinə artıq əlçatandır.",
+   "impact": "E-cüzdanın daimi ödənişlər, məsələn kirayə üçün istifadəsi bu seçimin gündəlik xərclərdə yerini gücləndirir.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Cash App-in press səhifəsi (Occupi açıqlaması)",
+    "type": "Press-reliz",
+    "url": "https://cash.app/press/occupi-offers-cash-app-pay-for-rent-and-housing-payments"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "klarna-visa-acceptance",
+   "date": "2026-11-23",
+   "co": "Klarna",
+   "type": "other",
+   "region": "global",
+   "cat": "Onlayn ödəniş",
+   "short": "Klarna Visa Acceptance Platform satıcılarına təqdim olunub",
+   "title": "Klarna və Visa satıcılara Klarna ödəniş seçimini əlavə inteqrasiyasız təklif etmək imkanı yaradıb",
+   "what": "Visa Acceptance Platform-dan istifadə edən satıcılar ABŞ, Kanada, Böyük Britaniya və Avropada kassada Klarna-nı təklif edə bilir.",
+   "summary": "Satıcılar tam ödəniş, faizsiz hissə-hissə ödəniş və daha uzunmüddətli maliyyələşdirmə seçimlərini təklif edə bilir. Şirkətlərin məlumatına görə, ayrıca inteqrasiya qurmaq və ya saxlamaq tələb olunmur.",
+   "impact": "Hissə-hissə ödənişin ödəniş platformasına birbaşa daxil edilməsi satıcılar üçün bu seçimi tətbiq etməyi asanlaşdırır. Bu, Birbank və M10 üçün oxşar tərəfdaşlıq modeli baxımından izlənə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Klarna-nın press-relizi və Digital Transactions",
+    "type": "Xəbər nəşri",
+    "url": "https://www.digitaltransactions.net/a-busy-klarna-announces-a-checkout-deal-with-visa/"
+   },
+   "status": "Təsdiqlənib"
+  },
   {
    "id": "visa-fraud",
    "date": "2026-10-21",
