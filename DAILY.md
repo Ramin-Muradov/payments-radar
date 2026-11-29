@@ -21,12 +21,13 @@ Böyük və ya kiçik **istənilən** bank, e-cüzdan və ödəniş şirkətinin
 4. Ödəniş nəşrlərinin son xəbərlər səhifələrinə baxın (məsələn, The Paypers, PYMNTS, Finextra, FinTech Futures, Payments Dive; siyahı məhdudlaşdırıcı deyil).
 5. Press-reliz yayım xidmətlərinin maliyyə texnologiyaları bölmələrinə baxın (Business Wire, PR Newswire, GlobeNewswire).
 6. Birbank və M10 üçün yaxın bazarlardakı (Azərbaycan, Gürcüstan, Qazaxıstan, Özbəkistan, Türkiyə) bank və cüzdanları ayrıca yoxlayın.
+7. `COVERAGE.md` faylındakı aparıcı şirkətlərin **hər birini** yoxlayın (bir axtarışda 4–6 ad). Siyahı məhdudiyyət deyil. Aparıcı şirkətlərin son bir aydakı bütün uyğun yenilikləri sayta düşməlidir.
 
 Dövr: hər işə düşmədə **son bir ayın hamısı** axtarılır. Saytda artıq olan xəbəri yenidən açıb oxumayın, yalnız yeni tapılanları oxuyun.
 
 **Əhatə:** hər region və 9 kateqoriyanın hər biri üzrə ən azı bir ayrıca axtarış etmədən işi bitirməyin (ümumilikdə ən azı 25 axtarış). Axtarış nəticəsi zəifdirsə, sözləri və dili dəyişin və ödəniş nəşrlərinin xəbər siyahısı səhifələrini açın.
 
-**Limitə qənaət:** bir işə düşmədə ən çox 40 axtarış edin və ən çox 20 yeni xəbər əlavə edin. Daha çox uyğun xəbər varsa, ən vacib və ən yenilərini seçin, qalanını hesabatda qeyd edin.
+**Limitə qənaət:** bir işə düşmədə ən çox 70 axtarış edin və ən çox 40 yeni xəbər əlavə edin (tapşırıqda bu işə düşmə üçün başqa hədd yazılıbsa, o keçərlidir). Daha çox uyğun xəbər varsa, aparıcı şirkətlərinkini və ən yenilərini seçin, qalanını hesabatda qeyd edin.
 
 **İnternet işləmirsə:** axtarış və ya səhifə açmaq alınmırsa, heç nə dəyişdirməyin və dərc etməyin (tarixi də), səbəbini hesabatda yazın.
 
@@ -34,13 +35,13 @@ Az sayda xəbər tapıldığı kateqoriya və regionları axtarmağa daha çox v
 
 ## 3. Hansı xəbər uyğundur
 
-- Bankların, e-cüzdanların və ödəniş şirkətlərinin **yeni funksiyası, məhsulu və ya layihəsi**.
+- Bankların, e-cüzdanların və ödəniş şirkətlərinin **yeni funksiyası, məhsulu və ya layihəsi**. Elan edilmiş əməkdaşlıqlar, sınaqlar və tezliklə açılacaq xidmətlər də daxildir; hələ istifadəyə verilməyibsə, mətndə bu açıq yazılır.
 - Daxil edilmir: tənzimləyici və mərkəzi bank qərarları, şayiələr, rəy yazıları, proqnozlar, maliyyə hesabatları, təyinatlar, ödənişli reklam yazıları.
 - Eyni hadisə yalnız bir dəfə yazılır.
 
 ## 4. Mənbə və yoxlama
 
-- Üstünlük: şirkətin öz rəsmi səhifəsi. Olmadıqda redaksiyası olan tanınmış xəbər nəşri. Press-reliz yalnız şirkətin öz açıqlaması kimi qəbul edilir.
+- Üstünlük: şirkətin öz rəsmi səhifəsi. Olmadıqda redaksiyası olan tanınmış xəbər nəşri (o cümlədən Report, APA, Trend, AzərTAc, Banker.az kimi yerli agentliklər). Press-reliz yalnız şirkətin öz açıqlaması kimi qəbul edilir.
 - Heç vaxt: sosial şəbəkələr, forumlar, Vikipediya, şəxsi bloqlar, məzmun yığan saytlar, ödənişli məqalələr.
 - Nəşri tanımırsınızsa, xəbəri yalnız ikinci müstəqil mənbə və ya şirkətin özü təsdiq edəndə əlavə edin.
 - Məqalə **açılıb oxunmalıdır**. Başlıq və ya axtarış parçası kifayət deyil.
