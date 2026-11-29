@@ -560,6 +560,7 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script src="data.js"></script>
+<script src="az-data.js"></script>
 <script>
 /* only confirmed news inside the coverage window is shown; older items stay in data.js for the story links */
 DATA.all=DATA.items.filter(i=>i.status==="Təsdiqlənib");
@@ -579,7 +580,6 @@ const days=(a,b)=>{const p=s=>{const[y,m,d]=s.split("-").map(Number);return Date
 const IC={bars:'<path d="M5 21V11M12 21V4M19 21v-7M3 21h18"/>',grid:'<rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/>',pulse:'<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',globe:'<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',file:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/>',shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',sliders:'<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',ext:'<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/>',check:'<path d="M20 6 9 17l-5-5"/>',x:'<path d="M18 6 6 18M6 6l12 12"/>',bolt:'<path d="M13 2 3 14h9l-1 8 10-12h-9z"/>'};
 const ico=n=>`<svg class="i" viewBox="0 0 24 24">${IC[n]}</svg>`;
 const items=DATA.items.slice().sort((a,b)=>b.date.localeCompare(a.date));
-const I=id=>DATA.all.find(x=>x.id===id),F=DATA.facts;
 const companies=[...new Set(DATA.items.map(i=>i.co))];
 const high=DATA.items.filter(i=>i.level==="Yüksək").length;
 
@@ -592,47 +592,17 @@ $("#hstats").innerHTML=[[DATA.items.length,"xəbər"],[companies.length,"şirkə
 $("#heroRows").innerHTML=items.slice(0,3).map(i=>`<div class="rowitem"><div class="av" style="background:${CO[i.co].c}">${CO[i.co].code}</div><div><p>${i.short}</p><small>${i.co} · ${i.cat}</small></div><div class="r"><small class="mono">${fd(i.date)}</small></div></div>`).join("");
 
 /* ===== story ===== */
-const S=[
- {tag:"Süni intellektlə ödənişlər",c:"#6D5BD0",h:"Süni intellekt ödəniş etməyə başlayır",p:()=>`${fd("2026-10-20")} tarixində Visa, BILL və Billtrust süni intellekt köməkçisinin fakturanı müstəqil ödədiyi real sınağa başlayıb. ${fd("2026-09-30")} tarixində isə Mastercard ödənişin proqram tərəfindən başladılması ehtimalını göstərən bal təqdim edib (hələlik ABŞ-da sınaq mərhələsindədir).`,url:I("visa-agent").source.url},
- {tag:"Stablecoin",c:"#1E6FE8",h:"Stablecoin gündəlik ödənişlərə daxil olur",p:()=>`Stablecoin dəyəri dollar kimi müəyyən bir valyutaya bağlanan rəqəmsal puldur. Stripe ${F.payoutsStable} bazarda onun vasitəsilə dərhal pul göndərməyi təklif edir və stablecoin əsaslı kartları Avropa İttifaqının ${F.euCountries} ölkəsində istifadəyə verir. Visa və Mastercard da bu istiqamətdə yeni həllər açıqlayıb.`,url:I("stripe-pay").source.url},
- {tag:"Rəqəmsal pul kisələri",c:"#0E9F8E",h:"Pul kisələri bir-birinə qoşulur",p:()=>`Mastercard-ın “Wallet Pay” xidməti (${fd("2026-09-09")}) müxtəlif pul kisələrinin təmassız ödənişdə, QR kodla və internetdə eyni qaydada işləməsinə imkan yaradır. Tencent isə ${F.tencentCountries} ölkə və regiondan ${F.tencentWallets}-dan çox xarici pul kisəsini öz sisteminə qoşub.`,url:I("mc-wallet").source.url},
- {tag:"Bir Ekosistem",c:"#0A2540",h:"Bu yeniliklər Bir Ekosistem üçün nə deməkdir?",p:()=>`Birbank və M10 bu istiqamətlərdən hansılarını sınaqdan keçirə bilər? Təqdim olunan fikirlər süni intellektin təklifləridir, yekun qərar komandalara məxsusdur.`,url:""}
-];
+const ST=DATA.story;
+const S=ST.trends.map(t=>({tag:t.tag,c:t.color,h:t.title,p:t.text,url:t.url})).concat({tag:"Bir Ekosistem",c:"#0A2540",h:"Bu yeniliklər Bir Ekosistem üçün nə deməkdir?",p:"Birbank və M10 bu istiqamətlərdən hansılarını sınaqdan keçirə bilər? Təqdim olunan fikirlər süni intellektin təklifləridir, yekun qərar komandalara məxsusdur.",url:""});
 const stepsEl=$("#steps"),stage=$("#stage");
-S.forEach((s,k)=>stepsEl.insertAdjacentHTML("beforeend",`<div class="step" data-k="${k}"><span class="tag regtag" style="--c:${s.c}">${s.tag}</span><h3>${s.h}</h3><p>${s.p()}</p>${s.url?`<a class="src" href="${s.url}" target="_blank" rel="noopener">${ico("ext")} Mənbəyə baxın</a>`:""}</div>`));
-const big=(v,pre,suf,dec)=>`<div class="big grad">${pre}<span data-count="${v}"${dec?` data-dec="${dec}"`:""}>0</span>${suf}</div>`;
-stage.innerHTML=`
-<div class="panel" data-k="0"><span class="eyebrow">Süni intellektlə ödənişlər · Visa, Mastercard</span><h4>Süni intellekt ödəniş etməyə başlayır</h4>
-  <div class="grid2">
-    <div class="mini"><p class="eyebrow">Visa · ${fd("2026-10-20")}</p><p style="font-size:15px;font-weight:600;margin-top:6px">Real sınaq: BILL və Billtrust</p><p class="cap">Köməkçi fakturanı təchizatçının portalında müstəqil ödəyir</p></div>
-    <div class="mini"><p class="eyebrow">Mastercard · ${fd("2026-09-30")}</p><p style="font-size:15px;font-weight:600;margin-top:6px">Süni intellekt balı</p><p class="cap">Ödənişin proqram tərəfindən başladılması ehtimalı (ABŞ-da sınaq)</p></div>
-  </div>
-  <div class="grid2">
-    <div class="mini">${big(F.juniperTrn,"$"," trln",1)}<p class="cap">2029-cu ildə korporativ virtual kart ödənişlərinin proqnozlaşdırılan həcmi (Juniper Research, Visa-nın istinadı ilə)</p></div>
-    <div class="mini"><div class="big grad">1/<span data-count="${F.oneInN}">0</span></div><p class="cap">2030-cu ilədək hər 10 istehlakçıdan birinin alış-verişdə süni intellekt köməkçisindən istifadə edəcəyi proqnozlaşdırılır (Mastercard-ın istinad etdiyi proqnoz)</p></div>
-  </div>
-  <div class="chips"><span class="chip">Visa-nın süni intellekt ödəniş platforması</span><span class="chip">Etibarlı köməkçi qaydaları</span><span class="chip">Köməkçinin kimliyinin yoxlanılması</span><span class="chip">Təhlükəsiz mühit (Cloudflare)</span></div></div>
-<div class="panel" data-k="1"><span class="eyebrow">Stablecoin · Stripe, Visa, Mastercard</span><h4>Stablecoin gündəlik ödənişlərə daxil olur</h4>
-  <div class="grid2">
-    <div class="mini">${big(F.payoutsStable,"","",0)}<p class="cap">bazarda stablecoin ilə dərhal pul göndərmə (Stripe)</p></div>
-    <div class="mini">${big(F.issuing,"","+",0)}<p class="cap">ölkədə stablecoin əsaslı kart buraxılışı (o cümlədən ${F.euCountries} Aİ ölkəsi)</p></div>
-    <div class="mini">${big(F.issuingTarget,"","",0)}<p class="cap">ölkə: 2026-cı ilin sonu üçün hədəf (Stripe)</p></div>
-    <div class="mini">${big(F.ousdMln,"$","+ mln",0)}<p class="cap">OUSD stablecoin-inin dövriyyəsi (Stripe-ın açıqlaması)</p></div>
-  </div>
-  <div class="chips"><span class="chip">Visa Direct: stablecoin ilə köçürmə (${fd("2026-10-15")})</span><span class="chip">Mastercard və BVNK platforması (${fd("2026-10-15")})</span></div></div>
-<div class="panel" data-k="2"><span class="eyebrow">Rəqəmsal pul kisələri · Mastercard, Tencent, Google</span><h4>Pul kisələri bir-birinə qoşulur</h4>
-  <div class="grid2">
-    <div class="mini">${big(F.walletUsersBn,""," mlrd",1)}<p class="cap">dünyada rəqəmsal pul kisəsi istifadəçisi (Mastercard-ın açıqlaması)</p></div>
-    <div class="mini">${big(F.mcCredentialsBn,"","+ mlrd",1)}<p class="cap">Mastercard kartı rəqəmsal pul kisələrinə əlavə edilə bilər</p></div>
-    <div class="mini">${big(F.tencentWallets,"","+",0)}<p class="cap">xarici pul kisəsi, ${F.tencentCountries} ölkə və region (Tencent)</p></div>
-    <div class="mini">${big(F.momoPct,"+","%",0)}<p class="cap">Çinə səfər edən MoMo istifadəçilərinin gündəlik əməliyyat artımı (Tencent-in açıqlaması)</p></div>
-  </div>
-  <div class="chips"><span class="chip">Google Pay Walmart-da (${fd("2026-08-21")})</span><span class="chip">Hindistanda UPI ilə təmassız ödəniş (${fd("2026-09-14")})</span></div></div>
-<div class="panel" data-k="3"><span class="eyebrow">Süni intellektin təklifi</span><h4>Bir Ekosistem üçün mümkün addımlar</h4>
-  <div class="hyp"><small>Birbank · fırıldaqçılıqla mübarizə</small><p>${I("mc-agent").impact}</p></div>
-  <div class="hyp"><small>M10 · pul kisəsi və dostlar arasında ödəniş</small><p>${I("mc-wallet").impact} ${I("venmo-receipt").impact}</p></div>
-  <div class="hyp"><small>Ekosistem · ani ödənişlər</small><p>${I("npci").impact}</p></div>
-  <p class="cap" style="margin-top:auto">Bunlar təkliflərdir. Yekun qərar məhsul və risk komandalarına məxsusdur.</p></div>`;
+S.forEach((s,k)=>stepsEl.insertAdjacentHTML("beforeend",`<div class="step" data-k="${k}"><span class="tag regtag" style="--c:${s.c}">${s.tag}</span><h3>${s.h}</h3><p>${s.p}</p>${s.url?`<a class="src" href="${s.url}" target="_blank" rel="noopener">${ico("ext")} Mənbəyə baxın</a>`:""}</div>`));
+const big=s=>`<div class="big grad">${s.prefix||""}<span data-count="${s.value}"${s.decimals?` data-dec="${s.decimals}"`:""}>0</span>${s.suffix||""}</div>`;
+const pairs=a=>a.length?`<div class="grid2">${a.join("")}</div>`:"";
+stage.innerHTML=ST.trends.map((t,k)=>`<div class="panel" data-k="${k}"><span class="eyebrow">${t.tag} · ${t.companies}</span><h4>${t.title}</h4>`+
+  pairs((t.cards||[]).map(c=>`<div class="mini"><p class="eyebrow">${c.label}</p><p style="font-size:15px;font-weight:600;margin-top:6px">${c.title}</p><p class="cap">${c.caption}</p></div>`))+
+  pairs((t.stats||[]).map(s=>`<div class="mini">${big(s)}<p class="cap">${s.caption}</p></div>`))+
+  `${(t.chips||[]).length?`<div class="chips">${t.chips.map(c=>`<span class="chip">${c}</span>`).join("")}</div>`:""}</div>`).join("")+
+  `<div class="panel" data-k="${ST.trends.length}"><span class="eyebrow">Süni intellektin təklifi</span><h4>Bir Ekosistem üçün mümkün addımlar</h4>${ST.ideas.map(h=>`<div class="hyp"><small>${h.label}</small><p>${h.text}</p></div>`).join("")}<p class="cap" style="margin-top:auto">Bunlar təkliflərdir. Yekun qərar məhsul və risk komandalarına məxsusdur.</p></div>`;
 
 /* ===== animations ===== */
 function countUp(el){const to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now(),dur=1400;
@@ -779,33 +749,7 @@ $("#cats").innerHTML=GROUPS.map(g=>{
 /* Azerbaijan card market: Central Bank of Azerbaijan, tables 4.5 and 4.6.
    Monthly, cards of Azerbaijani issuers, operations inside the country.
    Volumes in million manat, counts in thousands, perPos = thousand people per POS terminal. */
-const AZ_UPDATED="2026-10-27";
-const AZ=[
-  {m:"2024-09",cards:18923,contactless:15455,credit:2273,ecomV:6069.4,ecomN:94654,posV:1076.1,posN:55557,othV:8.6,othN:104,cashV:3724.1,perPos:0.099},
-  {m:"2024-10",cards:19162,contactless:15753,credit:2227,ecomV:6358.6,ecomN:103172,posV:1138.8,posN:59771,othV:8.3,othN:102,cashV:3822.3,perPos:0.095},
-  {m:"2024-11",cards:19463,contactless:16030,credit:2248,ecomV:5978.2,ecomN:96213,posV:956.9,posN:49337,othV:4.1,othN:72,cashV:3543.9,perPos:0.095},
-  {m:"2024-12",cards:19899,contactless:16271,credit:2256,ecomV:7360.3,ecomN:115571,posV:1120.9,posN:56795,othV:5.0,othN:90,cashV:4387.6,perPos:0.086},
-  {m:"2025-01",cards:19965,contactless:16353,credit:2244,ecomV:5845.5,ecomN:102658,posV:1052.0,posN:56928,othV:4.2,othN:79,cashV:3172.0,perPos:0.084},
-  {m:"2025-02",cards:20239,contactless:16548,credit:2264,ecomV:6210.0,ecomN:100717,posV:918.2,posN:50592,othV:4.4,othN:78,cashV:3584.8,perPos:0.082},
-  {m:"2025-03",cards:20460,contactless:16746,credit:2278,ecomV:5667.8,ecomN:91968,posV:890.3,posN:46497,othV:3.6,othN:59,cashV:3370.1,perPos:0.081},
-  {m:"2025-04",cards:20675,contactless:16960,credit:2288,ecomV:8070.6,ecomN:141416,posV:1224.2,posN:71981,othV:6.0,othN:101,cashV:4510.1,perPos:0.079},
-  {m:"2025-05",cards:20461,contactless:16899,credit:2117,ecomV:7053.1,ecomN:122151,posV:1016.0,posN:62370,othV:4.7,othN:70,cashV:4015.4,perPos:0.076},
-  {m:"2025-06",cards:20642,contactless:17084,credit:2118,ecomV:7373.0,ecomN:124096,posV:1060.7,posN:64706,othV:5.0,othN:60,cashV:4146.2,perPos:0.07},
-  {m:"2025-07",cards:20913,contactless:17286,credit:2123,ecomV:7628.5,ecomN:125974,posV:1119.6,posN:68785,othV:5.3,othN:75,cashV:4202.0,perPos:0.069},
-  {m:"2025-08",cards:21129,contactless:17388,credit:2113,ecomV:7153.1,ecomN:121049,posV:1015.2,posN:62895,othV:4.2,othN:59,cashV:3826.2,perPos:0.067},
-  {m:"2025-09",cards:21368,contactless:17567,credit:2116,ecomV:7808.0,ecomN:136884,posV:1086.2,posN:67207,othV:4.0,othN:65,cashV:4086.2,perPos:0.063},
-  {m:"2025-10",cards:21701,contactless:17815,credit:2111,ecomV:7776.2,ecomN:137966,posV:1044.8,posN:67716,othV:4.0,othN:65,cashV:4102.3,perPos:0.059},
-  {m:"2025-11",cards:21835,contactless:17931,credit:2097,ecomV:6947.7,ecomN:124759,posV:990.2,posN:62467,othV:2.4,othN:46,cashV:3754.3,perPos:0.057},
-  {m:"2025-12",cards:21980,contactless:17992,credit:2077,ecomV:8833.3,ecomN:152471,posV:1260.5,posN:78380,othV:2.8,othN:65,cashV:4805.5,perPos:0.056},
-  {m:"2026-01",cards:22156,contactless:18121,credit:2074,ecomV:6599.9,ecomN:124531,posV:1084.8,posN:73158,othV:2.2,othN:51,cashV:3197.3,perPos:0.056},
-  {m:"2026-02",cards:22347,contactless:18279,credit:2072,ecomV:7171.3,ecomN:127428,posV:1026.4,posN:75275,othV:2.4,othN:44,cashV:3719.4,perPos:0.055},
-  {m:"2026-03",cards:22409,contactless:18332,credit:2071,ecomV:8290.6,ecomN:147970,posV:1266.8,posN:88654,othV:2.4,othN:39,cashV:4159.4,perPos:0.056},
-  {m:"2026-04",cards:22518,contactless:18399,credit:2045,ecomV:7968.7,ecomN:145508,posV:1122.7,posN:90030,othV:2.5,othN:50,cashV:3827.5,perPos:0.056},
-  {m:"2026-05",cards:22827,contactless:18620,credit:2064,ecomV:7620.4,ecomN:138180,posV:1057.7,posN:84403,othV:2.2,othN:38,cashV:3847.6,perPos:0.064},
-  {m:"2026-06",cards:22798,contactless:18573,credit:2045,ecomV:8574.9,ecomN:158025,posV:1324.6,posN:108229,othV:2.5,othN:45,cashV:4261.7,perPos:0.064},
-  {m:"2026-07",cards:22785,contactless:18524,credit:2024,ecomV:8457.9,ecomN:149722,posV:1251.9,posN:101119,othV:2.4,othN:49,cashV:4117.9,perPos:0.064},
-  {m:"2026-08",cards:22974,contactless:18662,credit:2022,ecomV:7682.6,ecomN:136854,posV:1203.7,posN:97832,othV:2.0,othN:46,cashV:3933.3,perPos:0.07},
-  {m:"2026-09",cards:23388,contactless:19044,credit:2035,ecomV:7755.4,ecomN:138437,posV:1219.7,posN:105037,othV:1.9,othN:45,cashV:3940.6,perPos:0.076}];
+const AZ_UPDATED=AZDATA.updated,AZ=AZDATA.months;
 const azSum=d=>d.ecomV+d.posV+d.othV,azCnt=d=>d.ecomN+d.posN+d.othN,azShare=d=>azSum(d)/(azSum(d)+d.cashV)*100;
 const AZM=["yan","fev","mar","apr","may","iyn","iyl","avq","sent","okt","noy","dek"];
 const monName=d=>MON[+d.m.slice(5)-1],monYear=d=>monName(d)+" "+d.m.slice(0,4);
@@ -981,7 +925,7 @@ $("#cov").innerHTML=`<div><ul>${srcNames.slice(0,10).map(x=>`<li><span class="ok
 $("#outside").innerHTML=`<h4>Əvvəl açıqlanmış mühüm yenilik</h4><p class="sub">Əhatə dövründən əvvəl elan olunub, lakin hələ də aktualdır</p>`+DATA.outside.map(o=>`<div class="rowitem" style="margin-top:8px"><div class="av" style="background:${CO[o.co].c}">${CO[o.co].code}</div><div><p>${o.title}</p><small>${o.note}</small></div><div class="r"><small class="mono">${fd(o.date)}</small><br><a href="${o.url}" target="_blank" rel="noopener" style="font-size:12px;color:var(--brand-d);font-weight:600">Mənbə</a></div></div>`).join("");
 
 /* flow */
-const FL=[["Etibarlı mənbələrin seçilməsi","Şirkətlərin rəsmi xəbər səhifələri, bloqları, investor səhifələri və tanınmış ödəniş nəşrləri kimi etibarlı mənbələr seçilir."],["Xəbərlərin toplanması","Xəbərlər hər gün avtomatik toplanır, təkrarlar silinir və yalnız son üç ayın xəbərləri saxlanılır."],["Süni intellektin izahı","Süni intellekt (Claude) hər xəbər üçün sadə izah hazırlayır, mövzunu və şirkət adını göstərir, Bir Ekosistemə mümkün təsirini qiymətləndirir. Sayta yalnız mənbəsi oxunaraq təsdiqlənmiş xəbərlər əlavə edilir."],["İdarəetmə paneli","Xəbərlər şirkət növü, region, məhsul kateqoriyası və şirkət üzrə süzülür və təhlil edilir."],["Həftəlik e-poçt xülasəsi","Ən vacib xəbərlər e-poçt və Teams vasitəsilə göndərilir, istənilən xəbər üzrə tapşırıq yaratmaq mümkündür."]];
+const FL=[["Dünya üzrə axtarış","Hər gün bütün kateqoriyalar və regionlar üzrə müxtəlif dillərdə yeni ödəniş xəbərləri axtarılır. Axtarış əvvəlcədən seçilmiş şirkətlərlə məhdudlaşmır."],["Mənbənin yoxlanılması","Hər xəbərin mənbəsi açılıb oxunur, sonra ayrıca ikinci dəfə yoxlanılır. Təsdiqlənməyən xəbər sayta əlavə edilmir."],["Süni intellektin izahı","Süni intellekt (Claude) hər xəbər üçün sadə izah hazırlayır, kateqoriyanı və şirkətin adını göstərir, Bir Ekosistemə mümkün təsirini qiymətləndirir."],["Avtomatik yeniləmə","Yoxlamadan keçən yeniliklər avtomatik dərc olunur və sayt həmişə son üç ayı göstərir."],["İdarəetmə paneli","Xəbərlər şirkət növü, region, məhsul kateqoriyası və şirkət üzrə süzülür və təhlil edilir."]];
 $("#fl").insertAdjacentHTML("beforeend",FL.map((f,i)=>`<div class="fs"><div class="n">${i+1}</div><h4>${f[0]}</h4><p>${f[1]}</p></div>`).join(""));
 function flowUpdate(){const fl=$("#fl"),r=fl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.62-r.top)/r.height));$("#flp").style.height=(p*(fl.offsetHeight-20))+"px";
   $$(".fs").forEach(s=>s.classList.toggle("on",s.offsetTop+24<=p*fl.offsetHeight))}

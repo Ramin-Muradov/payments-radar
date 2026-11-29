@@ -1,0 +1,29 @@
+/* Azərbaycan kart bazarı: Mərkəzi Bankın 4.5 və 4.6 cədvəlləri. Yalnız update-az.py yazır. */
+const AZDATA=
+{"updated":"2026-10-27","months":[
+{"m":"2024-09","cards":18923,"contactless":15455,"credit":2273,"ecomV":6069.4,"ecomN":94654,"posV":1076.1,"posN":55557,"othV":8.6,"othN":104,"cashV":3724.1,"perPos":0.099},
+{"m":"2024-10","cards":19162,"contactless":15753,"credit":2227,"ecomV":6358.6,"ecomN":103172,"posV":1138.8,"posN":59771,"othV":8.3,"othN":102,"cashV":3822.3,"perPos":0.095},
+{"m":"2024-11","cards":19463,"contactless":16030,"credit":2248,"ecomV":5978.2,"ecomN":96213,"posV":956.9,"posN":49337,"othV":4.1,"othN":72,"cashV":3543.9,"perPos":0.095},
+{"m":"2024-12","cards":19899,"contactless":16271,"credit":2256,"ecomV":7360.3,"ecomN":115571,"posV":1120.9,"posN":56795,"othV":5.0,"othN":90,"cashV":4387.6,"perPos":0.086},
+{"m":"2025-01","cards":19965,"contactless":16353,"credit":2244,"ecomV":5845.5,"ecomN":102658,"posV":1052.0,"posN":56928,"othV":4.2,"othN":79,"cashV":3172.0,"perPos":0.084},
+{"m":"2025-02","cards":20239,"contactless":16548,"credit":2264,"ecomV":6210.0,"ecomN":100717,"posV":918.2,"posN":50592,"othV":4.4,"othN":78,"cashV":3584.8,"perPos":0.082},
+{"m":"2025-03","cards":20460,"contactless":16746,"credit":2278,"ecomV":5667.8,"ecomN":91968,"posV":890.3,"posN":46497,"othV":3.6,"othN":59,"cashV":3370.1,"perPos":0.081},
+{"m":"2025-04","cards":20675,"contactless":16960,"credit":2288,"ecomV":8070.6,"ecomN":141416,"posV":1224.2,"posN":71981,"othV":6.0,"othN":101,"cashV":4510.1,"perPos":0.079},
+{"m":"2025-05","cards":20461,"contactless":16899,"credit":2117,"ecomV":7053.1,"ecomN":122151,"posV":1016.0,"posN":62370,"othV":4.7,"othN":70,"cashV":4015.4,"perPos":0.076},
+{"m":"2025-06","cards":20642,"contactless":17084,"credit":2118,"ecomV":7373.0,"ecomN":124096,"posV":1060.7,"posN":64706,"othV":5.0,"othN":60,"cashV":4146.2,"perPos":0.07},
+{"m":"2025-07","cards":20913,"contactless":17286,"credit":2123,"ecomV":7628.5,"ecomN":125974,"posV":1119.6,"posN":68785,"othV":5.3,"othN":75,"cashV":4202.0,"perPos":0.069},
+{"m":"2025-08","cards":21129,"contactless":17388,"credit":2113,"ecomV":7153.1,"ecomN":121049,"posV":1015.2,"posN":62895,"othV":4.2,"othN":59,"cashV":3826.2,"perPos":0.067},
+{"m":"2025-09","cards":21368,"contactless":17567,"credit":2116,"ecomV":7808.0,"ecomN":136884,"posV":1086.2,"posN":67207,"othV":4.0,"othN":65,"cashV":4086.2,"perPos":0.063},
+{"m":"2025-10","cards":21701,"contactless":17815,"credit":2111,"ecomV":7776.2,"ecomN":137966,"posV":1044.8,"posN":67716,"othV":4.0,"othN":65,"cashV":4102.3,"perPos":0.059},
+{"m":"2025-11","cards":21835,"contactless":17931,"credit":2097,"ecomV":6947.7,"ecomN":124759,"posV":990.2,"posN":62467,"othV":2.4,"othN":46,"cashV":3754.3,"perPos":0.057},
+{"m":"2025-12","cards":21980,"contactless":17992,"credit":2077,"ecomV":8833.3,"ecomN":152471,"posV":1260.5,"posN":78380,"othV":2.8,"othN":65,"cashV":4805.5,"perPos":0.056},
+{"m":"2026-01","cards":22156,"contactless":18121,"credit":2074,"ecomV":6599.9,"ecomN":124531,"posV":1084.8,"posN":73158,"othV":2.2,"othN":51,"cashV":3197.3,"perPos":0.056},
+{"m":"2026-02","cards":22347,"contactless":18279,"credit":2072,"ecomV":7171.3,"ecomN":127428,"posV":1026.4,"posN":75275,"othV":2.4,"othN":44,"cashV":3719.4,"perPos":0.055},
+{"m":"2026-03","cards":22409,"contactless":18332,"credit":2071,"ecomV":8290.6,"ecomN":147970,"posV":1266.8,"posN":88654,"othV":2.4,"othN":39,"cashV":4159.4,"perPos":0.056},
+{"m":"2026-04","cards":22518,"contactless":18399,"credit":2045,"ecomV":7968.7,"ecomN":145508,"posV":1122.7,"posN":90030,"othV":2.5,"othN":50,"cashV":3827.5,"perPos":0.056},
+{"m":"2026-05","cards":22827,"contactless":18620,"credit":2064,"ecomV":7620.4,"ecomN":138180,"posV":1057.7,"posN":84403,"othV":2.2,"othN":38,"cashV":3847.6,"perPos":0.064},
+{"m":"2026-06","cards":22798,"contactless":18573,"credit":2045,"ecomV":8574.9,"ecomN":158025,"posV":1324.6,"posN":108229,"othV":2.5,"othN":45,"cashV":4261.7,"perPos":0.064},
+{"m":"2026-07","cards":22785,"contactless":18524,"credit":2024,"ecomV":8457.9,"ecomN":149722,"posV":1251.9,"posN":101119,"othV":2.4,"othN":49,"cashV":4117.9,"perPos":0.064},
+{"m":"2026-08","cards":22974,"contactless":18662,"credit":2022,"ecomV":7682.6,"ecomN":136854,"posV":1203.7,"posN":97832,"othV":2.0,"othN":46,"cashV":3933.3,"perPos":0.07},
+{"m":"2026-09","cards":23388,"contactless":19044,"credit":2035,"ecomV":7755.4,"ecomN":138437,"posV":1219.7,"posN":105037,"othV":1.9,"othN":45,"cashV":3940.6,"perPos":0.076}
+]};
