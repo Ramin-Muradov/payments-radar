@@ -592,17 +592,18 @@ $("#hstats").innerHTML=[[DATA.items.length,"xəbər"],[companies.length,"şirkə
 $("#heroRows").innerHTML=items.slice(0,3).map(i=>`<div class="rowitem"><div class="av" style="background:${CO[i.co].c}">${CO[i.co].code}</div><div><p>${i.short}</p><small>${i.co} · ${i.cat}</small></div><div class="r"><small class="mono">${fd(i.date)}</small></div></div>`).join("");
 
 /* ===== story ===== */
-const ST=DATA.story;
-const S=ST.trends.map(t=>({tag:t.tag,c:t.color,h:t.title,p:t.text,url:t.url})).concat({tag:"Bir Ekosistem",c:"#0A2540",h:"Bu yeniliklər Bir Ekosistem üçün nə deməkdir?",p:"Birbank və M10 bu istiqamətlərdən hansılarını sınaqdan keçirə bilər? Təqdim olunan fikirlər süni intellektin təklifləridir, yekun qərar komandalara məxsusdur.",url:""});
+const ST=DATA.story,TC=["#6D5BD0","#1E6FE8","#0E9F8E"];
+/* the three directions are the categories with the most news; every number here is counted from the news */
+const TR=ST.trends.map((t,k)=>{const list=DATA.items.filter(i=>i.cat===t.cat).sort((a,b)=>b.date.localeCompare(a.date)),by=y=>list.filter(i=>i.type===y).length;
+  return{...t,color:TC[k],n:list.length,bank:by("bank"),wallet:by("wallet"),other:by("other"),latest:list.slice(0,4).map(i=>i.short),who:[...new Set(list.map(i=>i.co))].slice(0,3).join(", ")}});
+const S=TR.map(t=>({tag:t.cat,c:t.color,h:t.title,p:`Son bir ayın ${DATA.items.length} xəbəri içində bu istiqamət üzrə ${t.n} xəbər var. ${t.text}`,url:t.url})).concat({tag:"Bir Ekosistem",c:"#0A2540",h:"Bu yeniliklər Bir Ekosistem üçün nə deməkdir?",p:"Birbank və M10 bu istiqamətlərdən hansılarını sınaqdan keçirə bilər? Təqdim olunan fikirlər süni intellektin təklifləridir, yekun qərar komandalara məxsusdur.",url:""});
 const stepsEl=$("#steps"),stage=$("#stage");
 S.forEach((s,k)=>stepsEl.insertAdjacentHTML("beforeend",`<div class="step" data-k="${k}"><span class="tag regtag" style="--c:${s.c}">${s.tag}</span><h3>${s.h}</h3><p>${s.p}</p>${s.url?`<a class="src" href="${s.url}" target="_blank" rel="noopener">${ico("ext")} Mənbəyə baxın</a>`:""}</div>`));
-const big=s=>`<div class="big grad">${s.prefix||""}<span data-count="${s.value}"${s.decimals?` data-dec="${s.decimals}"`:""}>0</span>${s.suffix||""}</div>`;
-const pairs=a=>a.length?`<div class="grid2">${a.join("")}</div>`:"";
-stage.innerHTML=ST.trends.map((t,k)=>`<div class="panel" data-k="${k}"><span class="eyebrow">${t.tag} · ${t.companies}</span><h4>${t.title}</h4>`+
-  pairs((t.cards||[]).map(c=>`<div class="mini"><p class="eyebrow">${c.label}</p><p style="font-size:15px;font-weight:600;margin-top:6px">${c.title}</p><p class="cap">${c.caption}</p></div>`))+
-  pairs((t.stats||[]).map(s=>`<div class="mini">${big(s)}<p class="cap">${s.caption}</p></div>`))+
-  `${(t.chips||[]).length?`<div class="chips">${t.chips.map(c=>`<span class="chip">${c}</span>`).join("")}</div>`:""}</div>`).join("")+
-  `<div class="panel" data-k="${ST.trends.length}"><span class="eyebrow">Süni intellektin təklifi</span><h4>Bir Ekosistem üçün mümkün addımlar</h4>${ST.ideas.map(h=>`<div class="hyp"><small>${h.label}</small><p>${h.text}</p></div>`).join("")}<p class="cap" style="margin-top:auto">Bunlar təkliflərdir. Yekun qərar məhsul və risk komandalarına məxsusdur.</p></div>`;
+const stat=(v,caption)=>`<div class="mini"><div class="big grad"><span data-count="${v}">0</span></div><p class="cap">${caption}</p></div>`;
+stage.innerHTML=TR.map((t,k)=>`<div class="panel" data-k="${k}"><span class="eyebrow">${t.cat} · ${t.who}</span><h4>${t.title}</h4>
+  <div class="grid2">${stat(t.n,"xəbər bu istiqamət üzrə")}${stat(t.bank,"bank xəbəri")}${stat(t.wallet,"e-cüzdan xəbəri")}${stat(t.other,"digər ödəniş şirkətlərinin xəbəri")}</div>
+  <div class="chips">${t.latest.map(c=>`<span class="chip">${c}</span>`).join("")}</div></div>`).join("")+
+  `<div class="panel" data-k="${TR.length}"><span class="eyebrow">Süni intellektin təklifi</span><h4>Bir Ekosistem üçün mümkün addımlar</h4>${ST.ideas.map(h=>`<div class="hyp"><small>${h.label}</small><p>${h.text}</p></div>`).join("")}<p class="cap" style="margin-top:auto">Bunlar təkliflərdir. Yekun qərar məhsul və risk komandalarına məxsusdur.</p></div>`;
 
 /* ===== animations ===== */
 function countUp(el){const to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now(),dur=1400;

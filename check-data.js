@@ -132,19 +132,16 @@ for (const o of outside) {
 }
 
 if (!isDate(story.updated)) fail("story.updated tarixi səhvdir");
-for (const t of list(story.trends, "story.trends", 3, 3)) {
-  const at = "istiqamət “" + (t.title || "?") + "”: ";
-  for (const key of ["tag", "title", "companies", "text"]) if (!text(t[key])) fail(at + key + " boşdur");
-  if (!/^#[0-9A-Fa-f]{6}$/.test(t.color || "")) fail(at + "rəng səhvdir");
+const counted = errors.length ? [] : require("./top-categories.js")(DATA, root);
+list(story.trends, "story.trends", 3, 3).forEach((t, k) => {
+  const at = "istiqamət " + (k + 1) + ": ";
+  for (const key of ["cat", "title", "text"]) if (!text(t[key])) fail(at + key + " boşdur");
   checkUrl(t.url, at);
-  for (const s of list(t.stats || [], at + "stats", 0, 4)) {
-    if (typeof s.value !== "number" || !Number.isFinite(s.value) || !text(s.caption)) fail(at + "stats səhvdir");
-    if (/["\\]/.test(String(s.prefix || "") + String(s.suffix || ""))) fail(at + "prefix/suffix-də dırnaq olmaz");
-    if (s.decimals !== undefined && ![0, 1, 2].includes(s.decimals)) fail(at + "decimals 0, 1 və ya 2 olmalıdır");
-  }
-  for (const c of list(t.cards || [], at + "cards", 0, 2)) if (!text(c.label) || !text(c.title) || !text(c.caption)) fail(at + "cards səhvdir");
-  for (const c of list(t.chips || [], at + "chips", 0, 4)) if (!text(c)) fail(at + "chips səhvdir");
-}
+  const want = counted[k];
+  if (!want) return;
+  if (t.cat !== want.cat) fail(at + "xəbər sayına görə “" + want.cat + "” olmalıdır (node top-categories.js)");
+  else if (!want.list.some(i => i.source.url === t.url)) fail(at + "url həmin kateqoriyadakı xəbərlərdən birinin mənbəsi olmalıdır");
+});
 for (const h of list(story.ideas, "story.ideas", 1, 4)) if (!text(h.label) || !text(h.text)) fail("story.ideas səhvdir");
 
 // card market figures

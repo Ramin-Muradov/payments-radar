@@ -2191,144 +2191,22 @@ const DATA=
   "updated": "2026-11-29",
   "trends": [
    {
-    "tag": "Süni intellektlə ödənişlər",
-    "color": "#6D5BD0",
-    "title": "Süni intellekt ödənişlərin içinə daxil olur",
-    "companies": "Visa, JPMorgan, Starling, Square",
-    "text": "Visa 18 noyabr 2026 tarixində Avropada “Agentic Ready” proqramını genişləndirib və iştirakçıların sayı 85-dən çox olub. JPMorgan və Hyundai Card süni intellekt köməkçisinin xəzinədarlıq əməliyyatı apardığı sınağı tamamlayıb (17 noyabr). Starling isə müştərilərə səslə pul göndərmək imkanı verib (13 noyabr).",
-    "url": "https://www.mynewsdesk.com/uk/visa/pressreleases/visa-expands-agentic-ready-to-help-scale-trusted-ai-commerce-across-europe-3478924",
-    "cards": [
-     {
-      "label": "JPMorgan · 17 noyabr 2026",
-      "title": "Xəzinədarlıq əməliyyatı sınağı",
-      "caption": "Köməkçi əvvəlcədən müəyyən edilmiş limitlər daxilində işləyir"
-     },
-     {
-      "label": "Starling · 13 noyabr 2026",
-      "title": "Səslə ödəniş",
-      "caption": "Müştəri göstərişi səslə verir, ekranda toxunaraq təsdiqləyir"
-     }
-    ],
-    "stats": [
-     {
-      "value": 85,
-      "prefix": "",
-      "suffix": "+",
-      "decimals": 0,
-      "caption": "Visa-nın Avropadakı “Agentic Ready” proqramının iştirakçısı"
-     },
-     {
-      "value": 40,
-      "prefix": "",
-      "suffix": "+",
-      "decimals": 0,
-      "caption": "Avropa emitenti əvvəlki mərhələdə proqramda iştirak edib (Visa)"
-     }
-    ],
-    "chips": [
-     "Visa Agentic Ready Avropada",
-     "Square: Squaremates",
-     "Airwallex: Sentinel",
-     "Starling: səslə ödəniş"
-    ]
+    "cat": "E-cüzdan və tətbiq imkanları",
+    "title": "Pul kisələri və bank tətbiqləri yeni xidmətlər əlavə edir",
+    "text": "Tətbiqlərdə ödənişlə yanaşı gündəlik imkanlar genişlənir. Starling səsli göstərişlə ödəniş hazırlamağa, PayPay ödəniş zamanı bank hesabından yalnız çatışmayan məbləği götürməyə, Venmo isə ortaq xərci çek əsasında bölməyə imkan verib. Birbank tətbiqindən kino bileti alınması üçün əməkdaşlıq elan edilib, Google Wallet isə ABŞ-da iPhone istifadəçiləri üçün əlçatan olub.",
+    "url": "https://www.starlingbank.com/news/-talk-to-transact-starling-customers-can-use-their-voice-to-send-money"
    },
    {
-    "tag": "Stablecoin",
-    "color": "#1E6FE8",
-    "title": "Stablecoin pul kisəsinə, karta və banka çatır",
-    "companies": "Stripe, SoFi, Standard Chartered",
-    "text": "Stablecoin dəyəri dollar kimi müəyyən bir valyutaya bağlanan rəqəmsal puldur. Stripe Samsung Wallet-də stablecoin alışını təmin edib (5 noyabr) və Deel podratçıları üçün stablecoin balansını xərcləməyə imkan verən kart işə salıb (24 noyabr). SoFi-nin bank tərəfindən buraxılan SoFiUSD-i Polygon şəbəkəsində istifadəyə verilib (12 noyabr).",
-    "url": "https://stripe.com/newsroom/news/stripe-powers-new-deel-card-that-lets-contractors-spend-their-earnings-in-stablecoins-globally",
-    "cards": [
-     {
-      "label": "Stripe · 5 noyabr 2026",
-      "title": "Samsung Wallet-də USDC alışı",
-      "caption": "ABŞ-da uyğun istifadəçilər Samsung Pay, kart və ya ACH ilə ala bilir"
-     },
-     {
-      "label": "Standard Chartered · 2 noyabr 2026",
-      "title": "Blokçeyn əsaslı depozit",
-      "caption": "Honq Konqda şirkət müştəriləri üçün istifadəyə verilib"
-     }
-    ],
-    "stats": [
-     {
-      "value": 26,
-      "prefix": "",
-      "suffix": "",
-      "decimals": 0,
-      "caption": "bazarda Deel stablecoin kartı əlçatandır (Stripe)"
-     },
-     {
-      "value": 1.5,
-      "prefix": "",
-      "suffix": "%",
-      "decimals": 1,
-      "caption": "qədər keşbek Deel kartında (Stripe-ın açıqlaması)"
-     },
-     {
-      "value": 17,
-      "prefix": "",
-      "suffix": "+ mln",
-      "decimals": 0,
-      "caption": "SoFi üzvü SoFiUSD-i tətbiq vasitəsilə ala bilir"
-     }
-    ],
-    "chips": [
-     "Stripe və Samsung Wallet",
-     "Stripe və Deel kartı",
-     "SoFiUSD Polygon-da",
-     "Standard Chartered Honq Konqda"
-    ]
+    "cat": "Mağazada QR kod və telefonla ödəniş",
+    "title": "QR kod və telefonla ödəniş ölkə sərhədlərini aşır",
+    "text": "Alipay+ ilə bağlı 50-dən çox xarici pul kisəsi və bank tətbiqinin istifadəçiləri Braziliyada Pix QR kodu ilə ödəyə bilir. Çində isə xarici qonaqlar öz rəqəmsal pul kisələri ilə satıcının QR kodunu oxudub ödəniş edə bilirlər. Özbəkistanda Octobank və Xalq Bankın milli kartları Apple Pay-ə əlavə olunur.",
+    "url": "https://via.tt.se/pressmeddelande/4648422/ant-internationals-alipay-to-connect-over-50-global-e-wallets-with-pix-of-brazil?publisherId=259167"
    },
    {
-    "tag": "Sərhədlərarası QR ödənişi",
-    "color": "#0E9F8E",
-    "title": "Pul kisələri və banklar xaricdə QR ilə ödəməyə imkan verir",
-    "companies": "DBS, CIMB, Tencent, Ant International",
-    "text": "DBS PayLah! istifadəçiləri Çində Alipay və Weixin Pay satıcılarında QR kodla ödəyə bilir (12 noyabr). CIMB OCTO-da xaricdə DuitNow QR ödənişi doqquz bazara çatıb (2 noyabr). Ant International Alipay+ şlüzünü Braziliyanın Pix sistemi ilə birləşdirib (19 noyabr).",
-    "url": "https://mothership.sg/2026/11/travellers-can-now-use-dbs-paylah-at-over-100-million-merchants-in-china/",
-    "cards": [
-     {
-      "label": "CIMB · 2 noyabr 2026",
-      "title": "OCTO xaricdə doqquz bazarda",
-      "caption": "Ayrıca tətbiq və ya Alipay+ hesabı lazım deyil"
-     },
-     {
-      "label": "Samsung Wallet · 16 noyabr 2026",
-      "title": "Visa ilə QR ödənişi",
-      "caption": "Avstraliya və Sinqapurdan başlayıb, yeni ölkələr gözlənilir"
-     }
-    ],
-    "stats": [
-     {
-      "value": 60,
-      "prefix": "",
-      "suffix": "+",
-      "decimals": 0,
-      "caption": "xarici pul kisəsi Weixin Pay-ə qoşulub, 16 ölkə və region (Tencent)"
-     },
-     {
-      "value": 50,
-      "prefix": "",
-      "suffix": "+",
-      "decimals": 0,
-      "caption": "xarici pul kisəsi və bank tətbiqi Pix-ə qoşulur (Ant International)"
-     },
-     {
-      "value": 9,
-      "prefix": "",
-      "suffix": "",
-      "decimals": 0,
-      "caption": "bazarda CIMB OCTO ilə xaricdə QR ödənişi mümkündür"
-     }
-    ],
-    "chips": [
-     "DBS PayLah! Çində",
-     "CIMB OCTO doqquz bazarda",
-     "Alipay+ və Pix",
-     "CCB və WeChat Pay"
-    ]
+    "cat": "Kartlar",
+    "title": "Kartlar müxtəlif müştəri qrupları üçün yenilənir",
+    "text": "Stripe podratçılara stablecoin balansını xərcləməyə imkan verən Deel kartını işə salıb. ABB biznes xərclərinə görə AZAL milləri toplayan kartlar buraxıb. Starling keşbekli biznes kredit kartı elan edib, Crédit Agricole isə Almaniyada hesaba bağlı Visa debet kartı təklif edir.",
+    "url": "https://stripe.com/newsroom/news/stripe-powers-new-deel-card-that-lets-contractors-spend-their-earnings-in-stablecoins-globally"
    }
   ],
   "ideas": [

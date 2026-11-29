@@ -80,11 +80,13 @@ Mövcud xəbərlərin formatı eynilə saxlanılır: `id, date, co, type, region
 
 ## 8. “Əsas istiqamətlər” bölməsi
 
-Hər işə düşmədə hekayədəki tarixləri yoxlayın. `story.updated` tarixindən 7 gün keçibsə və ya hekayədəki **hər hansı** hadisə son bir aydan kənardırsa, `story`-ni yeniləmək **məcburidir**:
+İstiqamətləri siz seçmirsiniz: bunlar son bir ayda **ən çox xəbər olan 3 kateqoriyadır** (bərabərlikdə aparıcı şirkətlərin xəbəri çox olan, sonra daha yeni xəbəri olan). Xəbərləri əlavə etdikdən sonra `node top-categories.js` işə salın: üç kateqoriyanı və onların xəbərlərini göstərir.
 
-- Düz 3 istiqamət (`trends`): ən çox təkrarlanan və ya ən əhəmiyyətli mövzular, yalnız son bir ayın xəbərləri əsasında.
-- Hər birində `tag, color, title, companies, text, url`, 4-ə qədər `stats` (`value, prefix, suffix, decimals, caption`), 2-yə qədər `cards`, 4-ə qədər `chips`. Rəqəm yalnız mənbədə açıq yazılıbsa göstərilir.
-- Rənglər: `#6D5BD0`, `#1E6FE8`, `#0E9F8E`.
+- `story.trends` düz 3 elementdir, həmin ardıcıllıqla: `cat, title, text, url`.
+- `title` və `text` yalnız həmin kateqoriyanın göstərilən xəbərləri əsasında yazılır. Orada olmayan fakt yazılmır.
+- `url` həmin xəbərlərdən birinin mənbəsidir.
+- Xəbər saylarını səhifə özü hesablayır.
+- Hər işə düşmədə kateqoriyalar dəyişibsə və ya mətndəki hadisələr köhnəlibsə, mətnləri yenidən yazın və `story.updated` tarixini yeniləyin.
 - `ideas`: Bir Ekosistem üçün 3 təklif (`label, text`).
 
 ## 9. Kart statistikası
