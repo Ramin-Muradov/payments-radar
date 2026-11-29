@@ -9,6 +9,967 @@ const DATA=
  },
  "items": [
   {
+   "id": "adyen-visa-passkey",
+   "date": "2026-10-29",
+   "co": "Adyen",
+   "type": "other",
+   "region": "eu",
+   "cat": "Təhlükəsizlik xidmətləri",
+   "short": "Adyen: Visa Payment Passkey",
+   "title": "Adyen Visa Payment Passkey xidmətini Böyük Britaniyada onlayn ödənişlərin təsdiqi üçün təqdim edib",
+   "what": "Adyen Authenticate modulu vasitəsilə alıcılar onlayn ödənişi telefonun barmaq izi və ya üz tanıma kimi kilid açma üsulu ilə təsdiqləyə biləcək.",
+   "summary": "Adyen Visa Payment Passkey xidmətini Adyen Uplift paketinin Authenticate modulu üzərindən təqdim edib. Kartı verən bank şəxsiyyəti təsdiqlədikdən və alıcı parol açarı yaratdıqdan sonra növbəti uyğun ödənişlər cihazın kilid açma üsulu ilə təsdiqlənir. Xidmət əvvəlcə Böyük Britaniyada işə düşür, əlavə təkmilləşdirmələr və qlobal yayım 2027-ci il üçün planlaşdırılır.",
+   "impact": "Birbank və M10 üçün onlayn ödənişlərdə birdəfəlik kod əvəzinə cihazın kilid açma üsulundan istifadənin nəzərdən keçirilməsi faydalı ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Adyen",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.adyen.com/de_DE/presse-und-medien/adyen-visa-payment-passkey"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "checkout-visa-passkey",
+   "date": "2026-10-29",
+   "co": "Checkout.com",
+   "type": "other",
+   "region": "eu",
+   "cat": "Təhlükəsizlik xidmətləri",
+   "short": "Checkout.com: Visa Payment Passkey",
+   "title": "Checkout.com Visa Payment Passkey xidmətini Böyük Britaniya və Avropadakı seçilmiş satıcılar üçün işə salıb",
+   "what": "Alıcılar onlayn ödənişi birdəfəlik kod əvəzinə telefonun barmaq izi və ya üz tanıma kimi kilid açma üsulu ilə təsdiqləyə bilirlər.",
+   "summary": "Checkout.com Visa Payment Passkey xidmətinin işə düşdüyünü açıqlayıb. Yayım mərhələlərlə aparılır və ilk olaraq Böyük Britaniya və Avropada seçilmiş satıcılarla başlayır. Satıcılar xidmətdən Checkout.com-un mövcud autentifikasiya infrastrukturu vasitəsilə yeni ödəniş səhifəsi qurmadan istifadə edə bilir, parol açarı mümkün olmadıqda isə mövcud təsdiq üsulları işlədilir.",
+   "impact": "Onlayn ödənişlərdə təsdiq mərhələsinin sadələşdirilməsi Birbank və M10 üçün istifadəçi rahatlığı baxımından izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Checkout.com",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.checkout.com/newsroom/checkout-com-brings-visa-payment-passkey-to-merchants-globally"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "thunes-unionpay-china",
+   "date": "2026-11-02",
+   "co": "Thunes",
+   "type": "other",
+   "region": "apac",
+   "cat": "Pul köçürmələri",
+   "short": "Thunes və UnionPay: Çinə köçürmələr",
+   "title": "Thunes və UnionPay International Çinin materik hissəsindəki UnionPay kartlarına ani və yüksək limitli köçürmələri işə salıb",
+   "what": "Thunes şəbəkəsinin üzvləri tək proqram interfeysi vasitəsilə Çindəki UnionPay kartlarına ani köçürmə göndərə bilirlər.",
+   "summary": "Thunes və UnionPay International ittifaqı genişləndirərək Çinin materik hissəsindəki UnionPay kartlarına ani ölkələrarası köçürmələri təqdim edib. Hər alıcı kart sahibinə gündə 10 000 ABŞ dollarına qədər köçürmək mümkündür, xidmət 79 Çin bankının kart sahiblərini əhatə edir. Genişlənmə üçün hədəf istiqamətlər sırasında Afrika, Avstraliya, İndoneziya, Yeni Zelandiya, Tailand və ABŞ göstərilib.",
+   "impact": "Kart nömrəsinə ani ölkələrarası köçürmə modeli Birbank və M10 üçün pul köçürmələri xidmətlərinin inkişafında nümunə ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Paypers",
+    "type": "Xəbər nəşri",
+    "url": "https://thepaypers.com/payments/news/thunes-and-unionpay-international-launch-instant-payouts-to-china"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "stripe-samsung-stablecoin",
+   "date": "2026-11-05",
+   "co": "Stripe",
+   "type": "other",
+   "region": "na",
+   "cat": "Rəqəmsal valyutalar",
+   "short": "Stripe: Samsung Wallet-də stablecoin alışı",
+   "title": "Stripe Samsung Wallet-in yeni stablecoin hesabında USDC alışını təmin edib",
+   "what": "Samsung Wallet istifadəçiləri Stripe Crypto Onramp vasitəsilə Samsung Pay, kart və ya ACH ilə USDC ala bilirlər.",
+   "summary": "Stripe-ın Crypto Onramp xidməti Samsung Wallet-in yeni Stablecoin Account bölməsində stablecoin alışını təmin edib. Alıcılar USDC-ni Samsung Pay, kredit və debet kartları və ya ACH ilə ala bilir, şəxsiyyətin təsdiqi, qaydalara uyğunluq və fırıldaqçılığın qarşısının alınması Stripe tərəfindən həyata keçirilir. Xidmət ABŞ-da uyğun istifadəçilər üçün nəzərdə tutulub və Samsung Pay Crypto Onramp işlədən şirkətlər üçün də əlçatan olub.",
+   "impact": "Mobil cüzdanda stablecoin alışı imkanı Birbank və M10 üçün rəqəmsal aktivlərə yanaşmanın izlənməsi baxımından maraqlı ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Stripe",
+    "type": "Şirkət açıqlaması",
+    "url": "https://stripe.com/newsroom/news/stripe-powers-stablecoin-purchases-in-samsung-wallet"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "stripe-hsbc-tap",
+   "date": "2026-11-10",
+   "co": "HSBC",
+   "type": "other",
+   "region": "eu",
+   "cat": "Mağazada QR kod və telefonla ödəniş",
+   "short": "Stripe və HSBC UK: Tap to Pay",
+   "title": "Stripe və HSBC UK Böyük Britaniyada kiçik bizneslər üçün telefonla təmassız ödəniş qəbulunu təqdim edib",
+   "what": "HSBC UK-un uyğun kiçik biznes müştəriləri ayrıca kart terminalı olmadan telefonla təmassız ödəniş qəbul edə bilirlər.",
+   "summary": "HSBC UK Stripe-ın ödəniş infrastrukturu ilə Tap to Pay xidmətini təqdim edib. Uyğun biznes müştərilər xidməti HSBC Business Banking tətbiqində qura bilir və uyğun smartfonla dəstəklənən təmassız ödənişləri qəbul edir. Xidmət Böyük Britaniyada uyğun kiçik biznes müştərilər üçün nəzərdə tutulub.",
+   "impact": "Bank tətbiqi içində telefonla ödəniş qəbulu Birbank və M10 üçün sahibkarlara yönəlmiş xidmətlər baxımından nümunə ola bilər.",
+   "level": "Orta",
+   "source": {
+    "name": "Stripe",
+    "type": "Şirkət açıqlaması",
+    "url": "https://stripe.com/newsroom/news/stripehsbc-power-tap-to-pay-for-uk-small-businesses"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "wise-us-interest-stocks",
+   "date": "2026-11-10",
+   "co": "Wise",
+   "type": "other",
+   "region": "na",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "short": "Wise: ABŞ-da faiz və səhmlər",
+   "title": "Wise ABŞ müştərilərinə dollar balansı üzərində gəlir əldə etmək üçün Wise Interest və Stocks məhsullarını təqdim edib",
+   "what": "ABŞ müştəriləri mövcud dollar balansından başlayaraq pul bazarı fonduna və S&P 500 indeks fonduna sərmayə qoya bilirlər.",
+   "summary": "Wise ilk dəfə ABŞ broker-diler lisenziyasından istifadə edərək Wise Interest və Stocks məhsullarını təqdim edib. Wise Interest balansı dövlət təminatlı aktivlərə yatıran pul bazarı fonduna yönəldir, Stocks isə S&P 500 indeks fonduna sərmayə imkanı verir. Müştərilər məhsulları öz seçimi ilə aktivləşdirir və eyni balansdan pul göndərmək və xərcləmək imkanını saxlayır, gəlir isə zəmanətli deyil.",
+   "impact": "Balans üzərində gəlir imkanı Birbank və M10 üçün e-cüzdan xidmətlərinin zənginləşdirilməsi baxımından izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Wise",
+    "type": "Şirkət açıqlaması",
+    "url": "https://newsroom.wise.com/en-NAM/274326-wise-expands-us-product-suite-giving-customers-new-ways-to-earn-returns/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "amex-marriott-bright-ca",
+   "date": "2026-11-10",
+   "co": "American Express",
+   "type": "other",
+   "region": "na",
+   "cat": "Kartlar",
+   "short": "Amex Kanada: yeni Marriott Bonvoy kartı",
+   "title": "American Express Kanadada illik haqqı olmayan Marriott Bonvoy Bright kartını elan edib",
+   "what": "Yeni kart 2027-ci il fevralın 9-dan istifadəyə veriləcək, mövcud Marriott Bonvoy kartlarının imkanları isə yenilənəcək.",
+   "summary": "American Express Kanada üçün illik haqqı olmayan Marriott Bonvoy Bright kartını elan edib, kart hələ istifadəyə verilməyib və 2027-ci il fevralın 9-da təqdim olunacaq. Yeni kart iştirakçı otellərdə 3 qat, uyğun restoran xərclərində 2 qat bonus xal qazandırır və Silver Elite statusunu pulsuz verir. Mövcud Marriott Bonvoy kartlarında da imkanlar genişlənir, fərdi kartın illik haqqı 120 dollardan 150 dollara qalxacaq.",
+   "impact": "Tərəfdaş brendlə birgə kart və bonus proqramı modeli Birbank və M10 üçün kart təkliflərinin hazırlanmasında nümunə ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Cantech Letter (Amex Canada press-relizi)",
+    "type": "Press-reliz",
+    "url": "https://www.cantechletter.com/newswires/american-express-and-marriott-bonvoy-expand-canadian-card-portfolio-with-new-no-annual-fee-card-and-enhanced-benefits/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "amex-resy-rewards",
+   "date": "2026-11-17",
+   "co": "American Express",
+   "type": "other",
+   "region": "na",
+   "cat": "Kartlar",
+   "short": "Amex: Resy Rewards proqramı",
+   "title": "American Express və Resy restoranda ödəniş edən kart sahiblərinə əlavə Membership Rewards xalları verən Resy Rewards proqramını təqdim edib",
+   "what": "ABŞ-da uyğun Amex kartı sahibləri Resy tətbiqi ilə rezervasiya edib iştirakçı restoranlarda ödəniş etdikdə hər dollara 4 əlavə xal qazanırlar.",
+   "summary": "Resy Rewards proqramı ilə uyğun Amex kartı sahibləri Resy iOS tətbiqində Rewards bölməsi vasitəsilə rezervasiya edib hesabı qeydiyyatdan keçmiş kartla ödədikdə hər uyğun dollara 4 əlavə xal qazanır. Proqram əvvəlcə Nyu-Yorkda başlayıb, 2027-ci ildə ABŞ-ın digər şəhərlərinə yayılacaq. Xal limiti və şərtlər tətbiq olunur.",
+   "impact": "Kart və restoran tətbiqi arasında bonus əlaqəsi Birbank və M10 üçün tərəfdaş bonus proqramlarının hazırlanmasına nümunə ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Business Wire (Finviz nüsxəsi)",
+    "type": "Press-reliz",
+    "url": "https://finviz.com/news/424085/introducing-resy-rewards-a-new-way-for-american-express-card-members-to-earn-membership-rewards-points-when-dining-out"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "stripe-deel-card",
+   "date": "2026-11-24",
+   "co": "Stripe",
+   "type": "other",
+   "region": "global",
+   "cat": "Kartlar",
+   "short": "Stripe və Deel: stablecoin kartı",
+   "title": "Stripe Deel platformasının podratçılara stablecoin balansını xərcləməyə imkan verən kartını təmin edib",
+   "what": "Deel podratçıları öz gəlirlərini stablecoin balansında saxlayıb Visa ödəniş kartı ilə dünyanın hər yerində xərcləyə bilirlər.",
+   "summary": "Stripe Issuing kart funksiyasını, Bridge isə Deel-in yaratdığı DLUSD stablecoin-ini təmin edir, pul kisəsini Privy idarə edir. Kart Latın Amerikası, Karib hövzəsi və Afrikada 26 bazarda əlçatandır və 1,5 faizə qədər keşbek verir. Kart Lead Bank tərəfindən buraxılan ön ödənişli Visa debet kartıdır, Deel isə bank deyil, maliyyə texnologiyası platformasıdır.",
+   "impact": "Stablecoin balansını kartla xərcləmək modeli Birbank və M10 üçün rəqəmsal valyuta ilə gündəlik ödəniş imkanlarının izlənməsi baxımından maraqlı ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Stripe",
+    "type": "Şirkət açıqlaması",
+    "url": "https://stripe.com/newsroom/news/stripe-powers-new-deel-card-that-lets-contractors-spend-their-earnings-in-stablecoins-globally"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "google-wallet-ios-us",
+   "date": "2026-11-17",
+   "co": "Google",
+   "type": "wallet",
+   "region": "na",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "short": "Google Wallet iPhone-da",
+   "title": "Google Wallet ABŞ-da iPhone istifadəçiləri üçün istifadəyə verilib",
+   "what": "Google Wallet tətbiqi ABŞ-da iOS cihazlarında App Store vasitəsilə əlçatan olub.",
+   "summary": "Tətbiq Gmail və digər Google xidmətləri ilə sinxronlaşaraq bağlama izləmə, uçuş biletləri, konsert biletləri və qəbzləri bir yerdə toplayır. İstifadəçilər sədaqət və idman zalı kartlarını telefon kamerası ilə əlavə edə, ödəniş kartlarını idarə edə və Google üzərindən edilən alışların təsdiqini və çatdırılma məlumatını izləyə bilir. Mənbədə qeyd olunur ki, iOS-da təmassız ödəniş hələlik dəstəklənmir.",
+   "impact": "Süni intellektin təklifi: cüzdan tətbiqlərinin biletləri, qəbzləri və kartları bir yerdə toplaması istifadəçi vərdişlərini dəyişə bilər. Bank tətbiqləri üçün bu istiqaməti izləmək faydalı ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Google blogu",
+    "type": "Şirkətin bloqu",
+    "url": "https://blog.google/products-and-platforms/platforms/google-pay/wallet-available-ios-united-states/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "alipayplus-pix-brazil",
+   "date": "2026-11-19",
+   "co": "Ant International (Alipay+)",
+   "type": "wallet",
+   "region": "global",
+   "cat": "Mağazada QR kod və telefonla ödəniş",
+   "short": "Alipay+ Pix ilə birləşib",
+   "title": "Ant International-ın Alipay+ şlüzü Braziliyanın Pix ani ödəniş sistemi ilə birləşdirilib",
+   "what": "Alipay+ ilə bağlı 50-dən çox xarici e-cüzdan və bank tətbiqinin istifadəçiləri Braziliyada Pix QR kodlarını oxudaraq ödəniş edə bilir.",
+   "summary": "Ant International açıqlayıb ki, səyahətçilər mağaza, restoran və turizm məkanlarında Pix QR kodlarını yeni tətbiq yükləmədən, mövcud ödəniş tətbiqləri ilə oxuda bilir. Pix Alipay+ın Asiya, Yaxın Şərq və Latın Amerikasında əməkdaşlıq etdiyi 16 milli QR ödəniş sxemindən ən yenisidir. Açıqlamada ayrıca başlama tarixi göstərilməyib.",
+   "impact": "Süni intellektin təklifi: milli ani ödəniş sxemlərinin xarici cüzdanlarla birləşməsi turistlərin yerli QR kodla ödənişini asanlaşdırır. Azərbaycanda QR ödənişlərinin xarici qonaqlar üçün açılması imkanı izlənə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Business Wire (Ant International)",
+    "type": "Press-reliz",
+    "url": "https://via.tt.se/pressmeddelande/4648422/ant-internationals-alipay-to-connect-over-50-global-e-wallets-with-pix-of-brazil?publisherId=259167"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "cashapp-nahmias-bandana",
+   "date": "2026-11-09",
+   "co": "Cash App",
+   "type": "wallet",
+   "region": "na",
+   "cat": "Mağazada QR kod və telefonla ödəniş",
+   "short": "Cash App bandana",
+   "title": "Cash App modə brendi NAHMIAS ilə birlikdə toxunaraq ödəniş edilən bandana təqdim edib",
+   "what": "Məhdud sayda buraxılan bandana Cash App Tag-ın yeni modeli kimi telefonsuz təmassız ödəniş üçün istifadə olunur.",
+   "summary": "Bandana Cash App Tag-ın ilk dəfə tərəfdaşla hazırlanmış modelidir və üzərindəki toxunmuş nişan toxunma yerini göstərir. Sifarişlər 17 noyabrda Cash App tətbiqi vasitəsilə açılıb, qiyməti 85 dollardır və məhsul yalnız Cash App-da, ehtiyat bitənə qədər satılır.",
+   "impact": "Süni intellektin təklifi: təmassız ödənişin geyim və aksesuar şəklində təqdim edilməsi brend və cüzdan əməkdaşlığının yeni formasıdır. Bu, ödəniş vasitələrinin gündəlik həyata inteqrasiyasına nümunə ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Cash App",
+    "type": "Şirkət açıqlaması",
+    "url": "https://cash.app/press/pay-by-bandana-with-nahmias-and-cash-app"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "jpm-receivables-matching",
+   "date": "2026-11-02",
+   "co": "JPMorgan",
+   "type": "bank",
+   "region": "na",
+   "cat": "Şirkətlərin ödənişləri",
+   "short": "Daxil olan ödənişlərin uyğunlaşdırılması",
+   "title": "J.P. Morgan Payments daxil olan ödənişlərin uçotunu avtomatlaşdıran yeni məhsul təqdim edib",
+   "what": "J.P. Morgan Payments daxil olan ödənişləri, göndərmə məlumatlarını və açıq debitor borclarını avtomatik uyğunlaşdıran Receivables Matching məhsulunu istifadəyə verib.",
+   "summary": "Məhsul tənzimlənən uyğunlaşdırma qaydaları ilə daxil olan ödənişləri, ödəniş məlumatlarını və açıq borc məlumatlarını avtomatik tutuşdurur, istisna hallarını idarə edir və hesabat verir. O, Receivables Online xidmətlər toplusunun hissəsidir və J.P. Morgan Access vasitəsilə əlçatandır. Xidmət ABŞ və Kanadada təklif olunur.",
+   "impact": "Gələn ödənişlərin hesablarla əl işi olmadan uyğunlaşdırılması şirkət müştəriləri üçün zamana qənaət edə bilər. Bu, biznes ödənişləri üzrə izləməyə dəyər bir nümunədir.",
+   "level": "İzləmə",
+   "source": {
+    "name": "J.P. Morgan Payments",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.jpmorgan.com/payments/newsroom/receivables-matching-cash-application"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "jpm-strategic-payables",
+   "date": "2026-11-10",
+   "co": "JPMorgan",
+   "type": "bank",
+   "region": "na",
+   "cat": "Şirkətlərin ödənişləri",
+   "short": "Strategic Payables genişlənib",
+   "title": "J.P. Morgan Payments təchizatçılara ödənişlər üçün Strategic Payables xidmətini virtual kart və çeklə genişləndirib",
+   "what": "Strategic Payables xidməti əvvəlki ACH və Premium ACH seçimlərinə virtual kart və çek əlavə edib.",
+   "summary": "Müştərilər təchizatçılara dörd üsulla ödənişi bir təcrübə və bir ödəniş faylı ilə, ERP sistemi vasitəsilə göndərə bilirlər. Xidmət Bottomline şirkətinin 635 mindən çox təchizatçını əhatə edən Paymode şəbəkəsindən istifadə edir və çoxsəviyyəli autentifikasiya tətbiq edir. Virtual kart və Premium ACH ilə ödənilən uyğun xərclər üzrə rebat qazanmaq mümkündür. Xidmət ABŞ müştəriləri üçündür.",
+   "impact": "Bir faylla müxtəlif ödəniş üsullarının təklif olunması şirkət ödənişləri xidmətləri üçün nümunə ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "J.P. Morgan Payments",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.jpmorgan.com/payments/newsroom/strategic-payables-b2b-payments"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "jpm-unipaas-ireland",
+   "date": "2026-10-29",
+   "co": "Unipaas və JPMorgan",
+   "type": "other",
+   "region": "eu",
+   "cat": "Satıcılar üçün xidmətlər",
+   "short": "Unipaas İrlandiyada",
+   "title": "Unipaas J.P. Morgan Payments dəstəyi ilə ödəniş xidmətlərini İrlandiyaya genişləndirib",
+   "what": "Unipaas İrlandiyadakı bizneslərə və proqram platformalarına kart qəbulu və ödəniş xidmətləri təklif etməyə başlayıb.",
+   "summary": "Unipaas proqram platformalarına öz adları ilə təqdim edə biləcəkləri ödəniş həllərini, əsasən onlayn ticarət üçün, təklif edir. J.P. Morgan satıcı hesablaşması, ödənişlərin emalı, hesablaşma və tənzimlənən ödəniş hesabı xidmətlərini təmin edir. Xidmət İrlandiyada işləyir, növbəti mərhələdə Avropa üzrə genişlənmə planlaşdırılır.",
+   "impact": "Ödəniş xidmətlərinin proqram platformalarına daxil edilməsi satıcılar üçün xidmətlərdə izləməyə dəyər bir istiqamətdir.",
+   "level": "İzləmə",
+   "source": {
+    "name": "J.P. Morgan Payments",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.jpmorgan.com/payments/newsroom/unipaas-payments-ireland-expansion"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "td-app-pull-funds",
+   "date": "2026-10-29",
+   "co": "TD Bank Group",
+   "type": "bank",
+   "region": "na",
+   "cat": "Pul köçürmələri",
+   "short": "Başqa bankdan vəsait çəkmək",
+   "title": "TD Kanadada başqa bankdakı vəsaiti TD hesabına tətbiq vasitəsilə köçürmək imkanı yaradıb",
+   "what": "TD tətbiqində müştəri başqa maliyyə qurumundan öz TD hesabına vəsait köçürülməsini bir axında istəyə bilir.",
+   "summary": "Müştəri tətbiqdə digər bankı seçir və TD hesabına köçürmə tələb edir; digər bank təsdiq etdikdən sonra vəsait adətən bir neçə saniyə ərzində daxil olur. TD bu funksiya üçün Interac e-Transfer pul tələbi texnologiyasını istifadə edən ilk Kanada banklarından biridir. Funksiya yalnız seçilmiş TD hesab növləri üçün əlçatandır.",
+   "impact": "Bank tətbiqində başqa bankdan pul çəkmənin sadələşdirilməsi hesab açılışı və köçürmə təcrübəsi üçün nümunə ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "TD Bank Group (Newswire)",
+    "type": "Press-reliz",
+    "url": "https://www.newswire.ca/news-releases/la-td-facilite-et-accelere-le-virement-de-fonds-vers-un-compte-td-817479650.html"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "itau-pay-launch",
+   "date": "2026-10-30",
+   "co": "Itaú Unibanco",
+   "type": "bank",
+   "region": "latam",
+   "cat": "Onlayn ödəniş",
+   "short": "Itaú Pay",
+   "title": "Itaú Unibanco onlayn alışlarda kart məlumatı daxil etmədən ödəniş üçün Itaú Pay xidmətini istifadəyə verib",
+   "what": "Müştərilər onlayn mağazalarda alışı Itaú tətbiqində tamamlayır və kart məlumatlarını yazmırlar.",
+   "summary": "Ödəniş zamanı müştəri hesab qalığından (debet) və ya kreditdən istifadə edə bilir, uyğun müştərilər üçün mağazanın təklif etdiyindən əlavə taksit mümkündür. İlk satıcı Decolar-dır, Raia Drogasil, Localiza, Zig və Ebanx-ın növbəti həftələrdə qoşulacağı bildirilib. Ödəniş infrastrukturunu Itaú şirkəti olan Rede təmin edir və xidmət yalnız onu dəstəkləyən onlayn mağazalarda işləyir.",
+   "impact": "Bank tətbiqinə əsaslanan onlayn ödəniş düyməsi Onlayn ödəniş seqmentində izləməyə dəyər bir yanaşmadır.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Tecnoblog",
+    "type": "Xəbər nəşri",
+    "url": "https://tecnoblog.net/noticias/itau-pay-novo-servico-do-banco-permite-pagar-em-lojas-online-sem-cartao/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "truist-merchant-services",
+   "date": "2026-11-03",
+   "co": "Truist",
+   "type": "bank",
+   "region": "na",
+   "cat": "Satıcılar üçün xidmətlər",
+   "short": "Truist satıcı xidmətləri",
+   "title": "Truist satıcılar üçün ödəniş xidmətlərini yeni rəqəmsal qeydiyyat və əlavə alətlərlə genişləndirib",
+   "what": "Truist Merchant Services yeni rəqəmsal qeydiyyat təcrübəsi, Merchant Engage alətləri, Clover və onlayn ödəniş üçün Paze əlavə edib.",
+   "summary": "Məsləhətçi ilə aparılan yeni qeydiyyat prosesi qərardan icraya qədər müddəti 80 faizədək azaldıb. Merchant Engage avtorizasiya, hesablaşma və hesab çıxarışlarını vahid təcrübədə göstərir. Uyğun istehlakçılar iştirakçı satıcıların onlayn ödənişində mövcud kartlarla məlumatı yenidən daxil etmədən Paze ilə ödəyə bilirlər.",
+   "impact": "Satıcı qeydiyyatının sürətləndirilməsi və vahid idarəetmə paneli satıcılar üçün xidmətlər baxımından izləməyə dəyər nümunədir.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Truist",
+    "type": "Şirkət açıqlaması",
+    "url": "https://media.truist.com/2026-11-03-Truist-significantly-expands-Merchant-Services-capabilities-to-help-businesses-start-faster,-run-smarter-and-grow"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "sofi-usd-polygon",
+   "date": "2026-11-12",
+   "co": "SoFi",
+   "type": "bank",
+   "region": "na",
+   "cat": "Rəqəmsal valyutalar",
+   "short": "SoFiUSD Polygon şəbəkəsində",
+   "title": "SoFi Bank tərəfindən buraxılan SoFiUSD stablecoin-i Polygon şəbəkəsində istifadəyə verilib",
+   "what": "SoFiUSD Ethereum və Solana-dan sonra Polygon şəbəkəsində də işə düşüb.",
+   "summary": "SoFiUSD ABŞ dolları ilə 1:1 nisbətdə dəyişdirilə bilən və milli bank tərəfindən buraxılan stablecoin-dir. SoFi-nin 17 milyondan çox üzvü onu SoFi tətbiqi vasitəsilə Polygon şəbəkəsində ala, saxlaya və dəyişdirə bilir, ayrıca pul kisəsi açmaq və ya əl ilə köçürmə etmək tələb olunmur. Bu barədə Polygon Labs açıqlama verib.",
+   "impact": "Bank tərəfindən buraxılan stablecoin-in bir neçə şəbəkədə təklif olunması rəqəmsal valyutalar üzrə izləməyə dəyər bir istiqamətdir.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Block",
+    "type": "Xəbər nəşri",
+    "url": "https://theblock.co/news/ecosystems/2026-11-12-sofiusd-goes-live-on-polygon-as-bank-issued-stablecoin-expands-reach-438542"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "capitalone-flight-rebooking",
+   "date": "2026-11-18",
+   "co": "Capital One",
+   "type": "bank",
+   "region": "na",
+   "cat": "Kartlar",
+   "short": "Pulsuz reys dəyişdirmə",
+   "title": "Capital One seçilmiş biznes kartı sahiblərinə pozulmuş reysi pulsuz dəyişdirmək imkanı verib",
+   "what": "Capital One Business Travel vasitəsilə alınmış uyğun reyslər üçün pulsuz yenidən sifariş xidməti təqdim edilib.",
+   "summary": "Ləğv edilmiş və ya üç saatdan çox gecikmiş reysi sərnişin istənilən aviaşirkətdə, hər nəfər üçün 5000 ABŞ dollarına qədər əlavə ödənişsiz dəyişə bilir. Xidmət uyğun reysə ödəniş zamanı avtomatik əlavə olunur və 2027-ci ilin yanvarın sonuna qədər, ehtiyat tükənənədək keçərlidir. Yalnız seçilmiş Capital One Business müştəriləri bundan istifadə edə bilir.",
+   "impact": "Kart sahiblərinə əlavə səyahət güzəştlərinin verilməsi kart təkliflərinin rəqabətində izləməyə dəyər bir istiqamətdir.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Capital One",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.capitalone.com/about/newsroom/free-flight-rebooking-for-eligible-capital-one-cardholders/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "starling-talk-to-transact",
+   "date": "2026-11-13",
+   "co": "Starling",
+   "type": "bank",
+   "region": "eu",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "ai": true,
+   "short": "Starling səslə ödəniş",
+   "title": "Starling müştərilərə səslə danışaraq pul göndərmək imkanı təqdim edib",
+   "what": "Starling tətbiqindəki köməkçi süni intellekt əsasında səsli göstərişlə ödənişi qurur, müştəri isə ekrana toxunaraq təsdiqləyir.",
+   "summary": "Funksiya Starling Intelligence süni intellekt platforması əsasında işləyir. Fərdi və birgə hesab sahibləri, məsələn, santexnikə 200 funt ödəmək göstərişini səslə və ya mətnlə verə bilir. Bankın açıqlamasına görə, imkan ilin sonuna qədər bütün fərdi müştərilərə yayılacaq; kiçik bizneslər üçün faktura şəklinə əsasən ödəniş funksiyası isə tezliklə gələcək.",
+   "impact": "Süni intellektin təklifi: ödənişin səslə və ya mətnlə başladılıb təsdiqlə tamamlanması modeli mobil bank tətbiqləri üçün izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Starling Bank",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.starlingbank.com/news/-talk-to-transact-starling-customers-can-use-their-voice-to-send-money"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "starling-business-credit-card",
+   "date": "2026-11-06",
+   "co": "Starling",
+   "type": "bank",
+   "region": "eu",
+   "cat": "Kartlar",
+   "short": "Starling biznes kredit kartı",
+   "title": "Starling haqqı olmayan və keşbeki limitsiz biznes kredit kartını bu ay təqdim edəcəyini açıqlayıb",
+   "what": "Starling məhdud məsuliyyətli cəmiyyət müştərilərinə 1 faiz limitsiz keşbekli biznes kredit kartı təklif edəcək.",
+   "summary": "Bankın açıqlamasına görə, kartın illik haqqı və valyuta mübadiləsi haqqı yoxdur, kredit limiti 2 000 ilə 100 000 funt arasındadır və kart Starling tətbiqində idarə olunur. Erkən giriş tezliklə seçilmiş müştərilərə e-poçt dəvəti ilə açılacaq; ümumi istifadəyə verilmə tarixi göstərilməyib.",
+   "impact": "Süni intellektin təklifi: biznes kartlarında keşbek və tətbiqdən idarəetmə kombinasiyası şirkətlərin ödənişləri üzrə rəqib təkliflər kimi izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Starling Bank",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.starlingbank.com/news/starling-to-launch-fee-free-business-credit-card-with-uncapped-1-cashback"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "monzo-contactless-limit",
+   "date": "2026-11-12",
+   "co": "Monzo",
+   "type": "bank",
+   "region": "eu",
+   "cat": "Təhlükəsizlik xidmətləri",
+   "short": "Monzo təmassız limit",
+   "title": "Monzo təmassız ödənişlərdə standart yığılmış 200 funt limitini ləğv edib",
+   "what": "Monzo PIN tələb edən yığılmış limit əvəzinə şübhəli ödənişləri aşkar edən risk əsaslı yoxlamalara keçib.",
+   "summary": "Bankın bloquna görə, 100 funtluq tək ödəniş limiti qalır, müştərilərin özlərinin təyin etdiyi limitlər dəyişmir. İki aylıq sınaqda təmassız ödənişlərdə PIN yoxlamaları 54 faiz azalıb, icazəsiz təmassız fırıldaqçılıq dəyər üzrə 30 faiz azalıb. Dəyişiklik tədricən tətbiq olunur və hamıya dərhal açılmayacaq.",
+   "impact": "Süni intellektin təklifi: sabit limit əvəzinə risk əsaslı yoxlama yanaşması təmassız ödənişlərdə rahatlıq və təhlükəsizlik balansı baxımından izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Monzo",
+    "type": "Şirkətin bloqu",
+    "url": "https://monzo.com/blog/removing-default-cumulative-contactless-limit"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "n26-aura",
+   "date": "2026-11-19",
+   "co": "N26",
+   "type": "bank",
+   "region": "eu",
+   "cat": "Kartlar",
+   "short": "N26 Aura hesabı",
+   "title": "N26 Almaniyada ayda 55 avro dəyərində yeni premium N26 Aura hesabını təqdim edib",
+   "what": "N26 Aura keşbek, lounge girişi, tərəfdaş abunəlikləri və sığorta daxil olan premium bank hesabıdır.",
+   "summary": "Açıqlamaya görə, hesab yalnız Almaniyada təklif olunur və uyğun yeni və mövcud şəxsi və biznes müştərilər üçün açıqdır. Fərdi alışlarda ayda 20 avroya qədər 3 faiz keşbek, biznes xərclərində isə 1 faiz limitsiz keşbek, 1 400-dən çox hava limanı lounge-una giriş və səyahət eSIM-i təklif olunur. 2027-ci il fevralın 28-dək qoşulanlara keramik kart pulsuz verilir.",
+   "impact": "Süni intellektin təklifi: premium bank paketlərində keşbek, səyahət və abunəlik imkanlarının birləşdirilməsi kart təklifləri üçün izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "N26",
+    "type": "Press-reliz",
+    "url": "https://n26.com/en-eu/press/press-release/n26-unveils-new-signature-bank-account-n26-aura"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "caixabank-apple-pay-installments",
+   "date": "2026-11-02",
+   "co": "CaixaBank",
+   "type": "bank",
+   "region": "eu",
+   "cat": "Mağazada QR kod və telefonla ödəniş",
+   "short": "CaixaBank Apple Pay taksit",
+   "title": "CaixaBank müştərilərə fiziki mağazalarda Apple Pay ilə hissə-hissə ödəmək imkanı verib",
+   "what": "CaixaBank iPhone ilə mağazada Apple Pay istifadə edən müştərilərə kredit kartı alışlarını hissələrlə ödəmək seçimi təklif edir.",
+   "summary": "Bankın açıqlamasına görə, müştəri uyğun CaixaBank və ya imagin kredit kartını seçir və ödənişdən əvvəl və ya sonra 2 ilə 12 ay arası hissələri müəyyən edir. Plana CaixaBank tətbiqində baxmaq və onu idarə etmək olur. Bank özünü bu imkanı mağazada təklif edən ilk İspaniya bankı kimi təqdim edir.",
+   "impact": "Süni intellektin təklifi: telefonla ödəniş anında hissə-hissə ödəmə seçimi mağaza ödənişləri üçün izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "CaixaBank",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.caixabank.com/es/actualidad/noticias/caixabank-pagar-plazos-apple-pay-tiendas"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "credit-agricole-de-enfuce",
+   "date": "2026-11-11",
+   "co": "Crédit Agricole",
+   "type": "bank",
+   "region": "eu",
+   "cat": "Kartlar",
+   "short": "Crédit Agricole Almaniya kartı",
+   "title": "Crédit Agricole Deutschland Visa debet kartlarının buraxılışı üçün Enfuce ilə əməkdaşlıq edib",
+   "what": "Almaniyada yeni rəqəmsal bank Enfuce ilə birlikdə hesabla birbaşa bağlı Visa debet kartı təklif edir.",
+   "summary": "Məqaləyə görə, Enfuce kartların emitenti və BIN sponsorudur, fiziki kartları isə Giesecke+Devrient istehsal edir. Kart hesab açılan andan istifadə oluna bilir və bankın mobil tətbiqində idarə olunur. Bank artıq fəaliyyətə başlayıb; ilkin məhsullara cari hesab, Visa debet kartı və yığım məhsulları daxildir.",
+   "impact": "Süni intellektin təklifi: yeni bankların emitent tərəfdaşla kartı hesab açılan gün təqdim etməsi kart buraxılışı yanaşmaları üçün izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Paypers",
+    "type": "Xəbər nəşri",
+    "url": "https://thepaypers.com/fintech/news/credit-agricole-deutschland-taps-enfuce-for-visa-debit-card-issuing"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "ing-nl-app-15",
+   "date": "2026-11-17",
+   "co": "ING",
+   "type": "bank",
+   "region": "eu",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "short": "ING Niderland tətbiqi",
+   "title": "ING Niderlandda tətbiqin 15 illiyi ilə əlaqədar gəlirə uyğun yığım və sahibkarlar üçün yeni imkanlar təqdim edib",
+   "what": "ING tətbiqi daxil olan pulun bir hissəsini avtomatik yığan funksiya və sahibkarlar üçün ƏDV yığımı, telefonu ödəniş terminalına çevirən ING Pocket POS imkanlarını əhatə edir.",
+   "summary": "Banken.nl məlumatına görə, Inkomen Sparen daxil olan gəlirdən faiz ayırır, kredit kartı idarəetməsi kart məlumatlarına baxmaq, limiti dəyişmək və kartı bloklamaq imkanı verir. Sahibkarlar üçün daxil olan ödənişlərdən ƏDV-ni ayıran funksiya və ING Pocket POS qeyd olunur. Tətbiqin yeni görünüşü əlçatanlığı artırır.",
+   "impact": "Süni intellektin təklifi: gəlirə görə avtomatik yığım və telefonla ödəniş qəbulu bank tətbiqləri üçün izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Banken.nl",
+    "type": "Xəbər nəşri",
+    "url": "https://www.banken.nl/nieuws/27600/ing-app-wordt-15-en-laat-sparen-meebewegen-met-inkomen"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "ing-de-app-wero",
+   "date": "2026-11-16",
+   "co": "ING",
+   "type": "bank",
+   "region": "eu",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "short": "ING Almaniya tətbiq yeniləməsi",
+   "title": "ING Almaniyada tətbiqə Wero ilə QR kodla ödəniş və zəng yoxlaması imkanlarını əlavə edib",
+   "what": "Yenilənmiş ING tətbiqi Wero ilə QR kodla pul göndərmək və qəbul etməyi, həmçinin gələn zəngin bank tərəfindən olub-olmadığını yoxlamağı mümkün edir.",
+   "summary": "Mobiflip məlumatına görə, iOS üçün 2026.22.1 versiyası hazırdır və yeni funksiyalar noyabr ərzində tədricən yayılır. Wero üzrə ödəniş sorğularını paylaşmaq, Wero əlaqə məlumatlarını göndərmək və bir Wero pul kisəsində bir neçə hesabı idarə etmək mümkündür. Zəng yoxlaması istifadəçiyə zəng edən nömrənin ING-ə aid olub-olmadığını yoxlamağa kömək edir.",
+   "impact": "Süni intellektin təklifi: bank tətbiqində zəng yoxlaması kimi fırıldaqçılığa qarşı alətlər təhlükəsizlik xidmətləri üçün izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Mobiflip",
+    "type": "Xəbər nəşri",
+    "url": "https://www.mobiflip.de/?p=495390"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "db-commerzbank-dsgv-fraud-jv",
+   "date": "2026-11-11",
+   "co": "Deutsche Bank",
+   "type": "bank",
+   "region": "eu",
+   "cat": "Təhlükəsizlik xidmətləri",
+   "short": "Almaniya fırıldaqçılığa qarşı birgə şirkət",
+   "title": "Deutsche Bank, Commerzbank və Alman Əmanət Banklar Assosiasiyası fırıldaqçılığa qarşı birgə şirkət yaradıb",
+   "what": "Birgə şirkət maliyyə qurumlarına fırıldaqçılıq hadisələri barədə məlumatı təhlükəsiz və qanuni şəkildə bölüşməyə imkan verəcək.",
+   "summary": "Açıqlamaya görə, ilk məhsul fişinq, investisiya və mal fırıldaqçılığının, həmçinin sevgi fırıldaqlarının qarşısının alınmasına yönəlib və hazırda inkişafın qabaqcıl mərhələsindədir. Səhmdarlar infrastrukturu tədricən digər komponentlərə genişləndirməyi, həllləri isə gələcəkdə digər qurumlara təklif etməyi planlaşdırır. Məhsul hələ istifadəyə verilməyib.",
+   "impact": "Süni intellektin təklifi: banklar arasında fırıldaqçılıq məlumatının bölüşülməsi modeli təhlükəsizlik xidmətləri baxımından izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Deutsche Bank",
+    "type": "Press-reliz",
+    "url": "https://www.db.com/news/detail/20261111-commerzbank-deutsche-bank-and-german-savings-banks-association-establish-joint-venture-to-combat-financial-crime?language_id=1"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "caixabank-swift-bizum-global",
+   "date": "2026-11-12",
+   "co": "CaixaBank",
+   "type": "bank",
+   "region": "eu",
+   "cat": "Pul köçürmələri",
+   "short": "CaixaBank beynəlxalq ani köçürmə",
+   "title": "CaixaBank Swift tərəfindən koordinasiya edilən beynəlxalq ani fərdi köçürmə layihəsində iştirak edir",
+   "what": "Layihə telefon nömrəsi və ya e-poçtla xaricə pul göndərməyə imkan verən ani ödəniş sistemlərini birləşdirməyi hədəfləyir.",
+   "summary": "CaixaBank məqaləsinə görə, təşəbbüsdə dünyanın təxminən 40 maliyyə qurumu iştirak edir və CaixaBank İspaniya təmsilçisi kimi mobil ödəniş təcrübəsini təqdim edəcək. Layihə hazırda sınaq konsepsiyası mərhələsindədir və istifadəyə verilmə tarixi açıqlanmayıb.",
+   "impact": "Süni intellektin təklifi: ani ödəniş sistemlərinin sərhəddən keçən birləşdirilməsi pul köçürmələri üçün izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "CaixaBank",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.caixabank.com/es/esfera/content/bizum-mundial-pagos-internacionales"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "dbs-paylah-china",
+   "date": "2026-11-12",
+   "co": "DBS",
+   "type": "bank",
+   "region": "apac",
+   "cat": "Mağazada QR kod və telefonla ödəniş",
+   "short": "PayLah! Çində QR ödənişi",
+   "title": "DBS PayLah! istifadəçilərinə Çindəki mağazalarda QR kodla ödəniş imkanı yaradıb",
+   "what": "DBS PayLah! tətbiqi ilə Çində Alipay və Weixin Pay tərəfdaşı olan satıcılarda QR kodla ödəniş etmək mümkün olub.",
+   "summary": "Xidmət Ant International və TenPay Global ilə əməkdaşlıq əsasında işləyir. İstifadəçi satıcının QR kodunu skan edə və ya tətbiqdə yaranan öz QR kodunu satıcıya göstərə bilər. Xəbərə görə, əməliyyatlara əlavə komissiya tətbiq edilmir, təsdiqdən əvvəl tətbiqdə məbləğ yuanla, məzənnə və Sinqapur dolları ilə yekun məbləğ göstərilir.",
+   "impact": "Bank tətbiqinin xarici QR şəbəkələrinə qoşulması səyahət edən müştərilər üçün ayrıca tətbiq tələb etmədən ödəniş imkanı verir. Bu istiqamət yerli QR sistemlərinin sərhədlərarası əlaqəsi baxımından izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Mothership",
+    "type": "Xəbər nəşri",
+    "url": "https://mothership.sg/2026/11/travellers-can-now-use-dbs-paylah-at-over-100-million-merchants-in-china/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "cimb-octo-qr-nine",
+   "date": "2026-11-02",
+   "co": "CIMB",
+   "type": "bank",
+   "region": "apac",
+   "cat": "Mağazada QR kod və telefonla ödəniş",
+   "short": "OCTO tətbiqində xaricdə QR ödənişi",
+   "title": "CIMB OCTO tətbiqində xaricdə DuitNow QR ilə ödənişi daha beş ölkəyə genişləndirib",
+   "what": "CIMB OCTO istifadəçiləri Çin, Honq Konq, Cənubi Koreya, Filippin və Laosda Alipay+ nişanı olan satıcılarda tətbiq vasitəsilə ödəniş edə bilirlər.",
+   "summary": "Bununla xidmət doqquz bazarı əhatə edir, əvvəlki dörd bazar Malayziya, Sinqapur, İndoneziya və Tailanddır. Ödəniş PayNet-in DuitNow QR bağlantısı və Alipay+ vasitəsilə həyata keçirilir, ayrıca tətbiq və ya Alipay+ hesabı lazım deyil. CIMB-nin açıqlamasına görə, 2026-cı ilin sentyabr ayınadək OCTO-da 500 mindən çox sərhədlərarası DuitNow QR əməliyyatı olub və bu göstərici ötən ilə nisbətən 150 faizdən çox artıb.",
+   "impact": "Yerli ani ödəniş QR sistemini Alipay+ şəbəkəsinə qoşmaq bank tətbiqində sərhədlərarası ödəniş üçün nümunə ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Star",
+    "type": "Xəbər nəşri",
+    "url": "https://www.thestar.com.my/business/business-news/2026/11/02/cimb-octo-expands-qr-payment-coverage-to-nine-countries"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "cimb-octo-collect",
+   "date": "2026-11-12",
+   "co": "CIMB",
+   "type": "bank",
+   "region": "apac",
+   "cat": "Satıcılar üçün xidmətlər",
+   "short": "OCTO Collect",
+   "title": "CIMB satıcılar üçün vahid ödəniş qəbulu platforması olan OCTO Collect xidmətini istifadəyə verib",
+   "what": "OCTO Collect biznes sahiblərinə kart, onlayn bank köçürməsi və e-cüzdan ödənişlərini bir yerdən qəbul etmək imkanı verir.",
+   "summary": "CIMB-nin icraçı direktoru xidmətin bu yaxınlarda istifadəyə verildiyini bildirib. Platforma kart ödənişlərini, FPX onlayn bank köçürmələrini və müxtəlif e-cüzdanları vahid API və vahid ödəniş səhifəsi vasitəsilə birləşdirir. Xəbərə görə, onu bir ilə üç ay ərzində tətbiq etmək mümkündür və satışlar real vaxtda idarə panelində göstərilir.",
+   "impact": "Bir neçə ödəniş üsulunu tək inteqrasiya ilə birləşdirən bank həlli satıcılar üçün xidmət modelinin nümunəsi kimi izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Star",
+    "type": "Xəbər nəşri",
+    "url": "https://www.thestar.com.my/news/nation/2026/11/12/cimb-octofests-nationwide-tour-supports-local-businesses"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "nab-square-flexible",
+   "date": "2026-11-19",
+   "co": "NAB",
+   "type": "bank",
+   "region": "apac",
+   "cat": "Satıcılar üçün xidmətlər",
+   "short": "NAB və Square əməkdaşlığı",
+   "title": "NAB və Square Avstraliya bizneslərinə vəsaitin hesaba köçürülmə vaxtını seçmək imkanı verən əməkdaşlıq elan ediblər",
+   "what": "Əməkdaşlığın ilk funksiyası olan “Flexible transfer” Square satıcılarına gün sonu vaxtını özləri seçməyə imkan verəcək.",
+   "summary": "Uyğun NAB biznes müştəriləri həftənin hər günü üçün gün sonu vaxtını müəyyən edir, Square isə bundan 15 dəqiqə sonra mövcud vəsaiti onların NAB biznes hesabına köçürməyə başlayır. Square-in gündəlik köçürmə limiti 5 ilə 50 min Avstraliya dolları arasındadır. Funksiya hələ istifadəyə verilməyib, 2027-ci ilin fevralında açılacaq və maraqlananlar NAB saytında qeydiyyatdan keçə bilərlər.",
+   "impact": "Satıcıya vəsaitin hesaba keçmə vaxtına nəzarət vermək pul axınının planlaşdırılması baxımından nəzərə alına bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "NAB",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.nab.com.au/news/nab-updates/nab-and-square-team-up-to-make-business-simpler"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "kakaobank-apple-pay",
+   "date": "2026-11-16",
+   "co": "KakaoBank",
+   "type": "bank",
+   "region": "apac",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "short": "KakaoBank Apple Pay",
+   "title": "KakaoBank müştərilərinin kartlarını Apple Wallet-ə əlavə edib Apple Pay ilə ödəməsinə imkan verib",
+   "what": "KakaoBank debet kartı və yeniyetmələr üçün “mini” kartı Apple Wallet-ə əlavə edilə bilir.",
+   "summary": "Xəbərə görə, bu, Koreyada Hyundai Card-dan sonra Apple Pay təqdim edən ilk yerli addımdır. Ödəniş iPhone və ya Apple Watch ilə təmassız terminallarda, həmçinin onlayn və tətbiqdaxili alışlarda mümkündür. Kart nömrəsi cihazda və Apple serverlərində saxlanmır, hər cihaza ayrıca şifrələnmiş token verilir.",
+   "impact": "Rəqəmsal bankın kartlarının Apple Wallet-ə əlavəsi telefonla təmassız ödənişin yayılmasının nümunəsi kimi izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Bizwatch",
+    "type": "Xəbər nəşri",
+    "url": "https://news.bizwatch.co.kr/article/finance/2026/11/16/0031"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "ccb-wechat-visitors",
+   "date": "2026-11-19",
+   "co": "China Construction Bank",
+   "type": "bank",
+   "region": "apac",
+   "cat": "Mağazada QR kod və telefonla ödəniş",
+   "short": "CCB və WeChat Pay xarici qonaqlar üçün QR",
+   "title": "China Construction Bank Şençen filialı WeChat Pay ilə xarici qonaqlar üçün sərhədlərarası QR ödəniş xidməti yaradıb",
+   "what": "Xarici qonaqlar öz xarici rəqəmsal cüzdanları ilə Çin satıcılarının QR kodunu skan edərək ödəyə bilirlər.",
+   "summary": "Xidmət China Construction Bank-ın Şençen filialı və WeChat Pay əməkdaşlığı ilə yaradılıb. Qonaqlar əlavə ödəniş tətbiqi yükləməli və ya Çin bank kartı bağlamalı deyil. Valyuta konvertasiyasını və hesablaşmanı bank həyata keçirir.",
+   "impact": "Xarici turistlərin mövcud cüzdanları ilə yerli QR şəbəkəsində ödəməsi qəbul tərəfində bank və ödəniş sisteminin əməkdaşlığının nümunəsidir.",
+   "level": "İzləmə",
+   "source": {
+    "name": "China Daily Hong Kong",
+    "type": "Xəbər nəşri",
+    "url": "https://www.chinadailyhk.com/article/642895"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "shinhan-bankplus",
+   "date": "2026-11-11",
+   "co": "Shinhan Bank",
+   "type": "bank",
+   "region": "apac",
+   "cat": "Şirkətlərin ödənişləri",
+   "short": "Shinhan Bank+ B2B krediti",
+   "title": "Shinhan Bank korporativ kartla ödənişə bağlı avtomatik kredit verən “Bank+” məhsulunu istifadəyə verib",
+   "what": "Şirkət B2B tədarük platformasında Shinhan korporativ debet kartı ilə ödəniş edəndə ödənilən məbləğ üçün xüsusi kredit avtomatik açılır.",
+   "summary": "Bank bunu Koreyada ilk belə məhsul adlandırır. Ayrıca kredit müraciəti lazım deyil, vəsait yalnız real mal alışı zamanı istifadə olunur və kredit güzəştli faizlə verilir. Kart ödənişinin 0,5 faizi bal kimi qaytarılır. İlk tərəfdaş platforma eSteel4U polad distribusiya platformasıdır, bank əməkdaşlığı digər B2B platformalara genişləndirməyi planlaşdırır.",
+   "impact": "Kart ödənişini şirkət kreditləşməsi ilə birləşdirən bu yanaşma B2B ödənişlərində bank məhsulu kimi izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Digital Today",
+    "type": "Xəbər nəşri",
+    "url": "https://www.digitaltoday.co.kr/en/view/123437/shinhan-bank-launches-bankplus-b2b-card-payment-linked-loan"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "sc-hk-tokenised-deposits",
+   "date": "2026-11-02",
+   "co": "Standard Chartered",
+   "type": "bank",
+   "region": "apac",
+   "cat": "Rəqəmsal valyutalar",
+   "short": "Honq Konqda blokçeyn əsaslı depozit",
+   "title": "Standard Chartered Honq Konqda şirkətlər üçün blokçeyn əsaslı depozit xidmətini istifadəyə verib",
+   "what": "Xidmət şirkət müştərilərinə adi bank depozitlərini rəqəmsal xəzinədarlıq və investisiya əməliyyatlarında istifadə etmək imkanı verir.",
+   "summary": "Bank Honq Konqu qrupda bu xidməti təklif edən ilk bazar adlandırır, sonradan digər bazarlara genişləndirmək niyyətindədir. Xidmət bankın öz blokçeyn infrastrukturunda və HKMA-nın EnsembleTX platformasında işləyir. Banklararası hesablaşma həftənin yeddi günü 24 saat mərkəzi bank puluna əsasən aparılır. China AMC, Finloop və PantherTrade artıq real əməliyyatlar həyata keçirib.",
+   "impact": "Depozitlərin blokçeyn üzərində real vaxtda köçürülməsi korporativ ödənişlər üçün istiqamət kimi izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Standard Chartered",
+    "type": "Press-reliz",
+    "url": "https://www.sc.com/en/press-release/standard-chartered-launches-tokenised-deposits-in-hong-kong/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "bochk-xtransfer",
+   "date": "2026-11-02",
+   "co": "Bank of China (Hong Kong)",
+   "type": "bank",
+   "region": "apac",
+   "cat": "Şirkətlərin ödənişləri",
+   "short": "BOCHK və XTransfer əməkdaşlığı",
+   "title": "Bank of China (Hong Kong) və XTransfer xarici ticarət şirkətləri üçün ödəniş xidmətləri üzrə əməkdaşlıq müqaviləsi imzalayıb",
+   "what": "Tərəflər beynəlxalq ticarətlə məşğul olan bizneslərə qlobal toplama, ödəniş və valyuta mübadiləsi xidmətləri təklif etməyi planlaşdırırlar.",
+   "summary": "BOCHK sərhədlərarası hesablaşma və valyuta əməliyyatları imkanlarını (o cümlədən Honq Konqda yuan klirinq bankı rolunu), XTransfer isə B2B hesablaşma şəbəkəsini və risk idarəetmə sistemini təqdim edir. Elan edilən məqsədlər xərcləri azaltmaq, səmərəliliyi və uyğunluğu artırmaqdır. Xidmətlərin hələ istifadəyə verildiyi bildirilmir, əməkdaşlıq planlaşdırılan mərhələdədir.",
+   "impact": "Bank və B2B ödəniş platformasının birgə xidməti sərhədlərarası ticarət ödənişləri üçün model kimi izlənilə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Paypers",
+    "type": "Xəbər nəşri",
+    "url": "https://thepaypers.com/payments/news/xtransfer-and-bank-of-china-hong-kong-partner-on-trade-payments"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "isbank-ispay-renewed",
+   "date": "2026-11-03",
+   "co": "İş Bankası",
+   "type": "bank",
+   "region": "tme",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "short": "İşPay yeniləndi",
+   "title": "İş Bankası İşPay xidmətini yeni imkanlarla yeniləyib",
+   "what": "İş Bankası İşPay xidmətində müştərilərə kredit limitlərini görmək və seçdikləri məbləği İşPay balansına yükləmək imkanı verib.",
+   "summary": "İşCep tətbiqindəki İşPay bölməsində müştərilər alışdan əvvəl İhtiyac Krediti və Taksitli Ek Hesab limitlərinə baxa, uyğun məbləğ və müddət seçərək balansı yükləyə və balansı izləyə bilirlər. İşPay-də Anında Alışveriş Krediti, Taksitli Ek Hesab, kredit kartı və havale seçimləri tərəfdaş onlayn saytlarda və fiziki mağazalarda istifadə olunur. Noyabr ayı üçün seçilmiş sahələrdə xərclənən balansa 25 000 lirəyədək nağd geri ödəmə kampaniyası da var.",
+   "impact": "Alış üçün kredit limitini və ödəniş seçimlərini bir tətbiqdə birləşdirmək ideyası Azərbaycan bazarı üçün də izləməyə dəyər ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "İş Bankası",
+    "type": "Şirkət açıqlaması",
+    "url": "https://www.isbank.com.tr/bankamizi-taniyin/ispay-yenilendi-kasim-alisverisleri-kolaylasti"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "airtel-money-comviva-mw-tz",
+   "date": "2026-11-19",
+   "co": "Airtel Money",
+   "type": "wallet",
+   "region": "af",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "short": "Airtel Money platforması",
+   "title": "Airtel Money Malavi və Tanzaniyada mobil pul platformasını yeniləyib",
+   "what": "Airtel Money Comviva şirkətinin mobiquity Pay həlli əsasında Malavi və Tanzaniyada yenilənmiş mobil pul platformasını istifadəyə verib.",
+   "summary": "Yenilənmiş platforma USSD, mobil tətbiq və tərəfdaş kanalları əhatə edir. Düyməli telefon istifadəçiləri üçün pul göndərmə, hesabı artırma və satıcıya ödəniş kimi əməliyyatlar sadələşdirilmiş USSD menyusu ilə daha tez görülür. Şirkət bu platforma ilə yeni məhsul və təkliflərin daha tez təqdim ediləcəyini bildirib.",
+   "impact": "Düyməli telefonlar üçün sadə menyu yanaşması geniş auditoriyaya çatmaq baxımından izləməyə dəyər ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "PR Newswire (Comviva və Airtel Money)",
+    "type": "Press-reliz",
+    "url": "https://www.prnewswire.com/news-releases/airtel-money-renforce-lexperience-de-paiement-au-malawi-et-en-tanzanie-grace-a-mobiquity-pay-de-comviva-302945315.html"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "miden-visa-commercial-cards",
+   "date": "2026-11-19",
+   "co": "Miden",
+   "type": "other",
+   "region": "af",
+   "cat": "Şirkətlərin ödənişləri",
+   "short": "Miden və Visa kartları",
+   "title": "Miden Afrika şirkətləri üçün virtual Visa korporativ kartları təqdim edib",
+   "what": "Nigeriyanın Miden şirkəti Visa ilə əməkdaşlıq edərək orta və iri bizneslərə virtual Visa korporativ kartları vermək imkanı yaradıb.",
+   "summary": "Miden platforması vasitəsilə şirkətlər işçilər, komandalar, layihələr, təchizatçılar və səyahətlər üçün virtual kart buraxa bilir. Platforma kartların idarə olunmasını, izlənməsini, avtomatik uzlaşdırmanı və xərc limitlərini təmin edir. Kartları iştirakçı maliyyə qurumları buraxır.",
+   "impact": "Korporativ virtual kartların xərc limitləri ilə idarə olunması biznes müştəriləri üçün faydalı istiqamət kimi izlənə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Paypers",
+    "type": "Xəbər nəşri",
+    "url": "https://thepaypers.com/payments/news/miden-partners-with-visa-on-commercial-cards-for-african-businesses"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "opay-shield-pay",
+   "date": "2026-11-23",
+   "co": "OPay",
+   "type": "wallet",
+   "region": "af",
+   "cat": "Təhlükəsizlik xidmətləri",
+   "short": "OPay Shield Pay",
+   "title": "OPay onlayn alışları təhlükəsiz etmək üçün Shield Pay xidmətini istifadəyə verib",
+   "what": "OPay alıcının pulunu satıcı razılaşdırılmış şərtləri yerinə yetirənə qədər saxlayan Shield Pay xidmətini təqdim edib.",
+   "summary": "Xidmətdən istifadə üçün alıcı və satıcının hər ikisinin OPay hesabı olmalıdır. Satıcı ödəniş sorğusu göndərir, vəsait ayrıca Shield Pay balansında saxlanılır və satıcı çatdırılma təsdiqini yüklədikdən sonra alıcı təsdiq verir. Alıcı əməliyyatı tamamlanmış kimi işarələdikdən sonra 15 gün ərzində mübahisə qaldıra bilər.",
+   "impact": "Onlayn alışlarda vəsaitin təsdiq gələnə qədər saxlanması fırıldaqçılığa qarşı model kimi izlənə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Techpoint Africa",
+    "type": "Xəbər nəşri",
+    "url": "https://techpoint.africa/insight/shield-pay-disrupt-escrow-market/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "birbank-cinemastercard",
+   "date": "2026-11-04",
+   "co": "Birbank (Kapital Bank)",
+   "type": "bank",
+   "region": "cis",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "short": "Birbank kino bileti",
+   "title": "Bir ekosistemi və CineMastercard Birbank tətbiqində kino bileti almaq üçün əməkdaşlıq elan edib",
+   "what": "Bir ekosistemi və CineMastercard kino biletlərinin Birbank tətbiqindən alınması üçün əməkdaşlığı elan edib.",
+   "summary": "Elan edilən xidmət çərçivəsində istifadəçilər tətbiqdən çıxmadan filmlərə və seanslara baxa, interaktiv xəritədən yer seçə və ödəniş edə biləcək. Biletlər tətbiqdə dərhal təqdim ediləcək. Xidmət hələ istifadəyə verilməyib: texniki inteqrasiya və sınaqlar başa çatdıqdan sonra 2026-cı ilin sonunadək işə düşməsi planlaşdırılır.",
+   "impact": "Süni intellektin təklifi: kino bileti kimi gündəlik xərcləri tətbiqin içində toplamaq istifadəçilərin tətbiqə qayıtma sayını artıra bilər. Xidmət açılandan sonra istifadəni izləmək məqsədəuyğundur.",
+   "level": "Orta",
+   "source": {
+    "name": "Trend",
+    "type": "Xəbər nəşri",
+    "url": "https://trend.az/azerbaijan/4242605.html"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "birbank-statement",
+   "date": "2026-11-25",
+   "co": "Birbank (Kapital Bank)",
+   "type": "bank",
+   "region": "cis",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "short": "Birbank çıxarış",
+   "title": "Birbank müştərilərə bank çıxarışını tətbiqdən özləri yaratmaq imkanı verib",
+   "what": "Birbank tətbiqində müştərilər bank çıxarışını PDF formatında özləri yarada bilirlər.",
+   "summary": "Çıxarış tətbiqin çat bölməsindən, əməliyyatlar tarixçəsindən və ya kartın menyusundan sifariş edilir. Hesab, 1, 3, 6, 12 və ya 36 aylıq dövr, əməliyyat növü və sənədin dili seçilir. Xidmət pulsuzdur, çıxarış bir neçə dəqiqəyə hazır olur və bankın rəqəmsal möhürü ilə təqdim edilir.",
+   "impact": "Süni intellektin təklifi: filiala getmədən rəsmi çıxarış almaq viza, kredit və hesabat üçün sənəd hazırlayan müştərilərin vaxtına qənaət edir və tətbiqin gündəlik istifadəsini artırır.",
+   "level": "Yüksək",
+   "source": {
+    "name": "Birbank",
+    "type": "Şirkət açıqlaması",
+    "url": "https://birbank.az/en/news/a-new-digital-feature-from-birbank-generate-your-bank-statement-yourself"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "abb-azal-miles-business",
+   "date": "2026-11-17",
+   "co": "ABB",
+   "type": "bank",
+   "region": "cis",
+   "cat": "Kartlar",
+   "short": "ABB biznes kartı",
+   "title": "ABB biznes xərcləri üçün AZAL Miles Business kartlarını təqdim edib",
+   "what": "ABB şirkətlər, fərdi sahibkarlar və onların işçiləri üçün biznes xərclərinə görə AZAL millərini toplayan kartlar buraxıb.",
+   "summary": "Kartlarla ödənilən biznes xərclərinə görə AZAL uçuş milləri şirkətin və ya işçinin AZAL Miles hesabına yazılır. Millər uçuş biletləri, kabinin yüksəldilməsi və digər üstünlüklər üçün istifadə edilə bilər. Kartların müddəti beş ildir, xoş gəldin bonusu 9 000 milə qədərdir, kart kateqoriyasından asılı olaraq sürətli keçid, aeroport transferi və lounge xidməti təqdim edilir.",
+   "impact": "Süni intellektin təklifi: korporativ kartlarda mil mükafatı biznes müştərilərin xərclərini bir bankda cəmləməsi üçün stimul yarada bilər. Rəqiblərin oxşar təkliflərini izləmək məqsədəuyğundur.",
+   "level": "Orta",
+   "source": {
+    "name": "Trend",
+    "type": "Xəbər nəşri",
+    "url": "https://www.trend.az/azerbaijan/4247279.html"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "ameriabank-moneysend",
+   "date": "2026-11-18",
+   "co": "Ameriabank",
+   "type": "bank",
+   "region": "cis",
+   "cat": "Pul köçürmələri",
+   "short": "Ameriabank MoneySend",
+   "title": "Ameriabank xaricdəki banklar tərəfindən buraxılmış Mastercard kartlarına beynəlxalq köçürmə xidmətini təqdim edib",
+   "what": "Ameriabank müştəriləri xaricdəki Mastercard kartlarına kart nömrəsi ilə pul köçürə bilirlər.",
+   "summary": "Tam rəqəmsal xidmət tətbiqdəki “Karta köçürmə” funksiyası vasitəsilə işləyir və Mastercard MoneySend əsasında köçürmələri dəstəkləyir. Bankın elanına görə, xidmətlə bağlı tarif dəyişiklikləri 25 noyabr 2026-cı il tarixindən qüvvəyə minib. Limitlər və komissiyalar elanın əsas mətnində göstərilməyib.",
+   "impact": "Süni intellektin təklifi: kart nömrəsi ilə sərhədlərarası köçürmə bölgədə izlənilə biləcək bir imkandır.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Ameriabank",
+    "type": "Şirkət açıqlaması",
+    "url": "https://ameriabank.am/en/media-room/articleid/9422/moneysend"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "kg-elpay",
+   "date": "2026-11-06",
+   "co": "Qırğızıstan Banklararası Prosessinq Mərkəzi",
+   "type": "other",
+   "region": "cis",
+   "cat": "Mağazada QR kod və telefonla ödəniş",
+   "short": "Elpay sürətli ödəniş",
+   "title": "Qırğızıstan Banklararası Prosessinq Mərkəzi Elpay sürətli ödəniş sistemini təqdim edib",
+   "what": "Elpay sistemi şirkətlər arasında ani köçürmələri, vahid QR kodla ödənişi və telefon nömrəsi ilə köçürməni təmin edir.",
+   "summary": "Sistem 6 noyabr 2026-cı ildə Bişkekdə keçirilən FinConference tədbirində təqdim edilib. Köçürmələr gecə-gündüz, həftə sonları və bayram günləri də mümkündür, telefon nömrəsi ilə köçürmədə göndərməzdən əvvəl alıcının adı göstərilir və bank seçilə bilir; vahid QR kodla ödəniş isə satıcıya xidmət göstərən bankdan asılı olmayaraq mümkündür. Beş kommersiya bankı Elpay mühitinə keçid prosesindədir; Qazaxıstanla QR ödənişlərinin qarşılıqlı qəbulu üzrə işlərin 2026-cı ilin sonunadək tamamlanması, Özbəkistan və Türkiyə ilə isə ödəniş əməkdaşlığının hazırlanması nəzərdə tutulur.",
+   "impact": "Süni intellektin təklifi: regionda milli QR sistemlərinin bir-birinə qoşulması Azərbaycan bazarı üçün də vacibdir. Birləşmə irəlilədikcə izləmək məqsədəuyğundur.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Economist.kg",
+    "type": "Xəbər nəşri",
+    "url": "https://economist.kg/en/kyrgyzstan-unveils-new-elpay-fast-payment-system.md"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
    "id": "cashapp-occupi",
    "date": "2026-11-19",
    "co": "Cash App",
@@ -1184,6 +2145,37 @@ const DATA=
    "title": "Niderlandda iDEAL-dan Wero-ya keçid tamamlanacaq",
    "what": "Təxminən 15 milyon istehlakçını əhatə edən keçidin 2027-ci ilin sonunadək başa çatacağı gözlənilir.",
    "url": "https://wero-wallet.eu/nl-en/news/wero-ecommerce-netherlands"
+  },
+  {
+   "when": "2026-cı ilin sonunadək",
+   "d": "2026-12-31",
+   "co": "Birbank (Kapital Bank)",
+   "title": "Birbank tətbiqində kino bileti satışı başlayacaq",
+   "what": "Bir ekosistemi və CineMastercard texniki inteqrasiya və sınaqdan sonra xidməti 2026-cı ilin sonunadək istifadəyə verməyi planlaşdırır.",
+   "url": "https://trend.az/azerbaijan/4242605.html"
+  },
+  {
+   "when": "2027-ci il fevralın 9-da",
+   "d": "2027-02-09",
+   "co": "American Express",
+   "title": "Kanadada Marriott Bonvoy Bright kartı təqdim olunacaq",
+   "what": "İllik haqqı olmayan yeni kart 2027-ci il fevralın 9-dan istifadəyə veriləcək.",
+   "url": "https://www.cantechletter.com/newswires/american-express-and-marriott-bonvoy-expand-canadian-card-portfolio-with-new-no-annual-fee-card-and-enhanced-benefits/"
+  },
+  {
+   "when": "2027-ci ilin fevralı",
+   "d": "2027-02-28",
+   "co": "NAB",
+   "title": "NAB və Square satıcılara köçürmə vaxtını seçməyə imkan verəcək",
+   "what": "Flexible transfer funksiyası Avstraliyada 2027-ci ilin fevralında açılacaq.",
+   "url": "https://www.nab.com.au/news/nab-updates/nab-and-square-team-up-to-make-business-simpler"
+  },
+  {
+   "when": "2027-ci il",
+   "co": "Adyen",
+   "title": "Visa Payment Passkey xidməti qlobal miqyasda təqdim olunacaq",
+   "what": "Adyen xidməti əvvəlcə Böyük Britaniyada işə salıb, qlobal yayımı 2027-ci il üçün planlaşdırır.",
+   "url": "https://www.adyen.com/de_DE/presse-und-medien/adyen-visa-payment-passkey"
   }
  ],
  "outside": [
@@ -1196,147 +2188,161 @@ const DATA=
   }
  ],
  "story": {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "trends": [
    {
     "tag": "Süni intellektlə ödənişlər",
     "color": "#6D5BD0",
-    "title": "Süni intellekt ödəniş etməyə başlayır",
-    "companies": "Visa, Mastercard",
-    "text": "20 oktyabr 2026 tarixində Visa, BILL və Billtrust süni intellekt köməkçisinin fakturanı müstəqil ödədiyi real sınağa başlayıb. 30 sentyabr 2026 tarixində isə Mastercard ödənişin proqram tərəfindən başladılması ehtimalını göstərən bal təqdim edib (hələlik ABŞ-da sınaq mərhələsindədir).",
-    "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22866.html",
+    "title": "Süni intellekt ödənişlərin içinə daxil olur",
+    "companies": "Visa, JPMorgan, Starling, Square",
+    "text": "Visa 18 noyabr 2026 tarixində Avropada “Agentic Ready” proqramını genişləndirib və iştirakçıların sayı 85-dən çox olub. JPMorgan və Hyundai Card süni intellekt köməkçisinin xəzinədarlıq əməliyyatı apardığı sınağı tamamlayıb (17 noyabr). Starling isə müştərilərə səslə pul göndərmək imkanı verib (13 noyabr).",
+    "url": "https://www.mynewsdesk.com/uk/visa/pressreleases/visa-expands-agentic-ready-to-help-scale-trusted-ai-commerce-across-europe-3478924",
     "cards": [
      {
-      "label": "Visa · 20 oktyabr 2026",
-      "title": "Real sınaq: BILL və Billtrust",
-      "caption": "Köməkçi fakturanı təchizatçının portalında müstəqil ödəyir"
+      "label": "JPMorgan · 17 noyabr 2026",
+      "title": "Xəzinədarlıq əməliyyatı sınağı",
+      "caption": "Köməkçi əvvəlcədən müəyyən edilmiş limitlər daxilində işləyir"
      },
      {
-      "label": "Mastercard · 30 sentyabr 2026",
-      "title": "Süni intellekt balı",
-      "caption": "Ödənişin proqram tərəfindən başladılması ehtimalı (ABŞ-da sınaq)"
+      "label": "Starling · 13 noyabr 2026",
+      "title": "Səslə ödəniş",
+      "caption": "Müştəri göstərişi səslə verir, ekranda toxunaraq təsdiqləyir"
      }
     ],
     "stats": [
      {
-      "value": 14.6,
-      "prefix": "$",
-      "suffix": " trln",
-      "decimals": 1,
-      "caption": "2029-cu ildə korporativ virtual kart ödənişlərinin proqnozlaşdırılan həcmi (Juniper Research, Visa-nın istinadı ilə)"
+      "value": 85,
+      "prefix": "",
+      "suffix": "+",
+      "decimals": 0,
+      "caption": "Visa-nın Avropadakı “Agentic Ready” proqramının iştirakçısı"
      },
      {
-      "value": 10,
-      "prefix": "1/",
-      "suffix": "",
+      "value": 40,
+      "prefix": "",
+      "suffix": "+",
       "decimals": 0,
-      "caption": "2030-cu ilədək hər 10 istehlakçıdan birinin alış-verişdə süni intellekt köməkçisindən istifadə edəcəyi proqnozlaşdırılır (Mastercard-ın istinad etdiyi proqnoz)"
+      "caption": "Avropa emitenti əvvəlki mərhələdə proqramda iştirak edib (Visa)"
      }
     ],
     "chips": [
-     "Visa-nın süni intellekt ödəniş platforması",
-     "Etibarlı köməkçi qaydaları",
-     "Köməkçinin kimliyinin yoxlanılması",
-     "Təhlükəsiz mühit (Cloudflare)"
+     "Visa Agentic Ready Avropada",
+     "Square: Squaremates",
+     "Airwallex: Sentinel",
+     "Starling: səslə ödəniş"
     ]
    },
    {
     "tag": "Stablecoin",
     "color": "#1E6FE8",
-    "title": "Stablecoin gündəlik ödənişlərə daxil olur",
-    "companies": "Stripe, Visa, Mastercard",
-    "text": "Stablecoin dəyəri dollar kimi müəyyən bir valyutaya bağlanan rəqəmsal puldur. Stripe 160 bazarda onun vasitəsilə dərhal pul göndərməyi təklif edir və stablecoin əsaslı kartları Avropa İttifaqının 27 ölkəsində istifadəyə verir. Visa və Mastercard da bu istiqamətdə yeni həllər açıqlayıb.",
-    "url": "https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally",
+    "title": "Stablecoin pul kisəsinə, karta və banka çatır",
+    "companies": "Stripe, SoFi, Standard Chartered",
+    "text": "Stablecoin dəyəri dollar kimi müəyyən bir valyutaya bağlanan rəqəmsal puldur. Stripe Samsung Wallet-də stablecoin alışını təmin edib (5 noyabr) və Deel podratçıları üçün stablecoin balansını xərcləməyə imkan verən kart işə salıb (24 noyabr). SoFi-nin bank tərəfindən buraxılan SoFiUSD-i Polygon şəbəkəsində istifadəyə verilib (12 noyabr).",
+    "url": "https://stripe.com/newsroom/news/stripe-powers-new-deel-card-that-lets-contractors-spend-their-earnings-in-stablecoins-globally",
+    "cards": [
+     {
+      "label": "Stripe · 5 noyabr 2026",
+      "title": "Samsung Wallet-də USDC alışı",
+      "caption": "ABŞ-da uyğun istifadəçilər Samsung Pay, kart və ya ACH ilə ala bilir"
+     },
+     {
+      "label": "Standard Chartered · 2 noyabr 2026",
+      "title": "Blokçeyn əsaslı depozit",
+      "caption": "Honq Konqda şirkət müştəriləri üçün istifadəyə verilib"
+     }
+    ],
     "stats": [
      {
-      "value": 160,
+      "value": 26,
       "prefix": "",
       "suffix": "",
       "decimals": 0,
-      "caption": "bazarda stablecoin ilə dərhal pul göndərmə (Stripe)"
+      "caption": "bazarda Deel stablecoin kartı əlçatandır (Stripe)"
      },
      {
-      "value": 65,
+      "value": 1.5,
       "prefix": "",
-      "suffix": "+",
-      "decimals": 0,
-      "caption": "ölkədə stablecoin əsaslı kart buraxılışı (o cümlədən 27 Aİ ölkəsi)"
+      "suffix": "%",
+      "decimals": 1,
+      "caption": "qədər keşbek Deel kartında (Stripe-ın açıqlaması)"
      },
      {
-      "value": 100,
+      "value": 17,
       "prefix": "",
-      "suffix": "",
-      "decimals": 0,
-      "caption": "ölkə: 2026-cı ilin sonu üçün hədəf (Stripe)"
-     },
-     {
-      "value": 800,
-      "prefix": "$",
       "suffix": "+ mln",
       "decimals": 0,
-      "caption": "OUSD stablecoin-inin dövriyyəsi (Stripe-ın açıqlaması)"
+      "caption": "SoFi üzvü SoFiUSD-i tətbiq vasitəsilə ala bilir"
      }
     ],
     "chips": [
-     "Visa Direct: stablecoin ilə köçürmə (15 oktyabr 2026)",
-     "Mastercard və BVNK platforması (15 oktyabr 2026)"
+     "Stripe və Samsung Wallet",
+     "Stripe və Deel kartı",
+     "SoFiUSD Polygon-da",
+     "Standard Chartered Honq Konqda"
     ]
    },
    {
-    "tag": "Rəqəmsal pul kisələri",
+    "tag": "Sərhədlərarası QR ödənişi",
     "color": "#0E9F8E",
-    "title": "Pul kisələri bir-birinə qoşulur",
-    "companies": "Mastercard, Tencent, Google",
-    "text": "Mastercard-ın “Wallet Pay” xidməti (9 sentyabr 2026) müxtəlif pul kisələrinin təmassız ödənişdə, QR kodla və internetdə eyni qaydada işləməsinə imkan yaradır. Tencent isə 16 ölkə və regiondan 60-dan çox xarici pul kisəsini öz sisteminə qoşub.",
-    "url": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-Launches-Wallet-Pay-to-Scale-Digital-Wallets-Worldwide/default.aspx",
+    "title": "Pul kisələri və banklar xaricdə QR ilə ödəməyə imkan verir",
+    "companies": "DBS, CIMB, Tencent, Ant International",
+    "text": "DBS PayLah! istifadəçiləri Çində Alipay və Weixin Pay satıcılarında QR kodla ödəyə bilir (12 noyabr). CIMB OCTO-da xaricdə DuitNow QR ödənişi doqquz bazara çatıb (2 noyabr). Ant International Alipay+ şlüzünü Braziliyanın Pix sistemi ilə birləşdirib (19 noyabr).",
+    "url": "https://mothership.sg/2026/11/travellers-can-now-use-dbs-paylah-at-over-100-million-merchants-in-china/",
+    "cards": [
+     {
+      "label": "CIMB · 2 noyabr 2026",
+      "title": "OCTO xaricdə doqquz bazarda",
+      "caption": "Ayrıca tətbiq və ya Alipay+ hesabı lazım deyil"
+     },
+     {
+      "label": "Samsung Wallet · 16 noyabr 2026",
+      "title": "Visa ilə QR ödənişi",
+      "caption": "Avstraliya və Sinqapurdan başlayıb, yeni ölkələr gözlənilir"
+     }
+    ],
     "stats": [
-     {
-      "value": 4.3,
-      "prefix": "",
-      "suffix": " mlrd",
-      "decimals": 1,
-      "caption": "dünyada rəqəmsal pul kisəsi istifadəçisi (Mastercard-ın açıqlaması)"
-     },
-     {
-      "value": 3.7,
-      "prefix": "",
-      "suffix": "+ mlrd",
-      "decimals": 1,
-      "caption": "Mastercard kartı rəqəmsal pul kisələrinə əlavə edilə bilər"
-     },
      {
       "value": 60,
       "prefix": "",
       "suffix": "+",
       "decimals": 0,
-      "caption": "xarici pul kisəsi, 16 ölkə və region (Tencent)"
+      "caption": "xarici pul kisəsi Weixin Pay-ə qoşulub, 16 ölkə və region (Tencent)"
      },
      {
-      "value": 290,
-      "prefix": "+",
-      "suffix": "%",
+      "value": 50,
+      "prefix": "",
+      "suffix": "+",
       "decimals": 0,
-      "caption": "Çinə səfər edən MoMo istifadəçilərinin gündəlik əməliyyat artımı (Tencent-in açıqlaması)"
+      "caption": "xarici pul kisəsi və bank tətbiqi Pix-ə qoşulur (Ant International)"
+     },
+     {
+      "value": 9,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "bazarda CIMB OCTO ilə xaricdə QR ödənişi mümkündür"
      }
     ],
     "chips": [
-     "Google Pay Walmart-da (21 avqust 2026)",
-     "Hindistanda UPI ilə təmassız ödəniş (14 sentyabr 2026)"
+     "DBS PayLah! Çində",
+     "CIMB OCTO doqquz bazarda",
+     "Alipay+ və Pix",
+     "CCB və WeChat Pay"
     ]
    }
   ],
   "ideas": [
    {
     "label": "Birbank · fırıldaqçılıqla mübarizə",
-    "text": "Fırıldaqçılıqla mübarizə komandası üçün ödənişi insanın, yoxsa proqramın başlatdığını bilmək yeni və faydalı məlumat ola bilər."
+    "text": "Monzo təmassız ödənişlərdə sabit limit əvəzinə risk əsaslı yoxlamaya keçib, Almaniyada banklar isə fırıldaqçılıq məlumatını bölüşmək üçün birgə şirkət yaradır. Birbank üçün oxşar yanaşmanın nəzərdən keçirilməsi faydalı ola bilər."
    },
    {
-    "label": "M10 · pul kisəsi və dostlar arasında ödəniş",
-    "text": "M10 kimi pul kisəsi tətbiqləri üçün başqa ölkələrin pul kisələri ilə qarşılıqlı işləmək gələcək inkişaf istiqaməti ola bilər. Dostlar arasında hesabın bölüşdürülməsi gündəlik ehtiyacdır. Bu, M10 üçün sadə və faydalı funksiya ideyasıdır."
+    "label": "M10 · pul kisəsi və xaricdə ödəniş",
+    "text": "DBS, CIMB və Samsung Wallet kimi xidmətlər pul kisəsi tətbiqlərini xarici QR şəbəkələrinə qoşur. M10 üçün başqa ölkələrin ödəniş sistemləri ilə qarşılıqlı işləmək gələcək inkişaf istiqaməti ola bilər."
    },
    {
-    "label": "Ekosistem · ani ödənişlər",
-    "text": "Bu addım Azərbaycanın Ani Ödənişlər Sistemi (AÖS) üçün oxşar köməkçi və təhlükəsizlik alətlərinə nümunə ola bilər. Bu, Birbank və M10 üçün də birbaşa müqayisə imkanı yaradır."
+    "label": "Ekosistem · Bir tətbiqində gündəlik xidmətlər",
+    "text": "Birbank-da kino bileti və bank çıxarışı kimi gündəlik xidmətlərin tətbiqdə toplanması, ING və Starling-in tətbiq yeniliklərinə bənzər istiqamətdir. Bu, Bir ekosistemi üçün tətbiqə qayıdış sayını artırmaq ideyasıdır."
    }
   ]
  }
