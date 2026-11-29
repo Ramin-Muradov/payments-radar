@@ -42,7 +42,7 @@ const DATA=
    "impact": "Hissə-hissə ödənişin ödəniş platformasına birbaşa daxil edilməsi satıcılar üçün bu seçimi tətbiq etməyi asanlaşdırır. Bu, Birbank və M10 üçün oxşar tərəfdaşlıq modeli baxımından izlənə bilər.",
    "level": "İzləmə",
    "source": {
-    "name": "Klarna-nın press-relizi və Digital Transactions",
+    "name": "Digital Transactions",
     "type": "Xəbər nəşri",
     "url": "https://www.digitaltransactions.net/a-busy-klarna-announces-a-checkout-deal-with-visa/"
    },
