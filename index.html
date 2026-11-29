@@ -474,8 +474,8 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
     <div>
       <span class="pill"><i></i><span id="asof"></span></span>
       <p class="slogan">Bütün xəbərlər <b>BİR</b> ünvanda</p>
-      <h1 id="h1"><span class="w">Ödənişlər</span> <span class="w">dünyasında</span> <span class="w grad">son 3 ayda</span> <span class="w grad">nə</span> <span class="w grad">dəyişib?</span></h1>
-      <p class="lead">Bu səhifədə Birbank və M10 komandaları üçün bankların, e-cüzdanların və ödəniş şirkətlərinin son üç ayda təqdim etdiyi yeni funksiyalar, innovativ layihələr və sınaqlar toplanıb. Məlumatlar etibarlı mənbələrdən götürülüb.</p>
+      <h1 id="h1"><span class="w">Ödənişlər</span> <span class="w">dünyasında</span> <span class="w grad">son 1 ayda</span> <span class="w grad">nə</span> <span class="w grad">dəyişib?</span></h1>
+      <p class="lead">Bu səhifədə Birbank və M10 komandaları üçün bankların, e-cüzdanların və ödəniş şirkətlərinin son bir ayda təqdim etdiyi yeni funksiyalar, innovativ layihələr və sınaqlar toplanıb. Məlumatlar etibarlı mənbələrdən götürülüb.</p>
       <div class="btns"><a class="btn pri" href="#dashboard">Panelə keçin <svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a><a class="btn" href="#story">Əsas istiqamətlər</a></div>
       <div class="stats" id="hstats"></div>
     </div>
@@ -491,7 +491,7 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
 
 <section class="dash" id="dashboard">
   <div class="wrap">
-    <div class="dash-head rv"><h2>Son üç ayın yenilikləri bir baxışda</h2><p class="lead">Bank, e-cüzdan və ödəniş şirkətlərinin xəbərlərini region, məhsul kateqoriyası və şirkət üzrə araşdırın.</p></div>
+    <div class="dash-head rv"><h2>Son bir ayın yenilikləri bir baxışda</h2><p class="lead">Bank, e-cüzdan və ödəniş şirkətlərinin xəbərlərini region, məhsul kateqoriyası və şirkət üzrə araşdırın.</p></div>
     <div class="app">
       <aside class="side"><div class="side-in">
         <div class="logo"><b><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 19 5"/></svg></b><span>Radar</span></div>
@@ -540,7 +540,7 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
 
 <section class="hs" id="timeline">
   <div class="hs-in">
-    <div class="hs-head"><span class="eyebrow">Ən son yeniliklər</span><h2>Son üç ayın xronologiyası</h2></div>
+    <div class="hs-head"><span class="eyebrow">Ən son yeniliklər</span><h2>Son bir ayın xronologiyası</h2></div>
     <div class="hs-track" id="hsTrack"><div class="hs-line"></div></div>
     <button type="button" class="btn tl-more" id="tlMore">Bütün xronologiyanı göstər</button>
   </div>
@@ -925,7 +925,7 @@ $("#cov").innerHTML=`<div><ul>${srcNames.slice(0,10).map(x=>`<li><span class="ok
 $("#outside").innerHTML=`<h4>Əvvəl açıqlanmış mühüm yenilik</h4><p class="sub">Əhatə dövründən əvvəl elan olunub, lakin hələ də aktualdır</p>`+DATA.outside.map(o=>`<div class="rowitem" style="margin-top:8px"><div class="av" style="background:${CO[o.co].c}">${CO[o.co].code}</div><div><p>${o.title}</p><small>${o.note}</small></div><div class="r"><small class="mono">${fd(o.date)}</small><br><a href="${o.url}" target="_blank" rel="noopener" style="font-size:12px;color:var(--brand-d);font-weight:600">Mənbə</a></div></div>`).join("");
 
 /* flow */
-const FL=[["Dünya üzrə axtarış","Hər gün bütün kateqoriyalar və regionlar üzrə müxtəlif dillərdə yeni ödəniş xəbərləri axtarılır. Axtarış əvvəlcədən seçilmiş şirkətlərlə məhdudlaşmır."],["Mənbənin yoxlanılması","Hər xəbərin mənbəsi açılıb oxunur, sonra ayrıca ikinci dəfə yoxlanılır. Təsdiqlənməyən xəbər sayta əlavə edilmir."],["Süni intellektin izahı","Süni intellekt (Claude) hər xəbər üçün sadə izah hazırlayır, kateqoriyanı və şirkətin adını göstərir, Bir Ekosistemə mümkün təsirini qiymətləndirir."],["Avtomatik yeniləmə","Yoxlamadan keçən yeniliklər avtomatik dərc olunur və sayt həmişə son üç ayı göstərir."],["İdarəetmə paneli","Xəbərlər şirkət növü, region, məhsul kateqoriyası və şirkət üzrə süzülür və təhlil edilir."]];
+const FL=[["Dünya üzrə axtarış","Həftədə iki dəfə bütün kateqoriyalar və regionlar üzrə müxtəlif dillərdə yeni ödəniş xəbərləri axtarılır. Axtarış əvvəlcədən seçilmiş şirkətlərlə məhdudlaşmır."],["Mənbənin yoxlanılması","Hər xəbərin mənbəsi açılıb oxunur, sonra ayrıca ikinci dəfə yoxlanılır. Təsdiqlənməyən xəbər sayta əlavə edilmir."],["Süni intellektin izahı","Süni intellekt (Claude) hər xəbər üçün sadə izah hazırlayır, kateqoriyanı və şirkətin adını göstərir, Bir Ekosistemə mümkün təsirini qiymətləndirir."],["Avtomatik yeniləmə","Yoxlamadan keçən yeniliklər avtomatik dərc olunur və sayt hər yeniləmədə son bir ayı göstərir."],["İdarəetmə paneli","Xəbərlər şirkət növü, region, məhsul kateqoriyası və şirkət üzrə süzülür və təhlil edilir."]];
 $("#fl").insertAdjacentHTML("beforeend",FL.map((f,i)=>`<div class="fs"><div class="n">${i+1}</div><h4>${f[0]}</h4><p>${f[1]}</p></div>`).join(""));
 function flowUpdate(){const fl=$("#fl"),r=fl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.62-r.top)/r.height));$("#flp").style.height=(p*(fl.offsetHeight-20))+"px";
   $$(".fs").forEach(s=>s.classList.toggle("on",s.offsetTop+24<=p*fl.offsetHeight))}

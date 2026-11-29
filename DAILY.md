@@ -1,8 +1,8 @@
-# Gündəlik yeniləmə qaydaları
+# Avtomatik yeniləmə qaydaları
 
-Bu fayl hər gün avtomatik işləyən tapşırığın təlimatıdır. **Heç bir insan dəyişiklikləri yoxlamır**, nəticə birbaşa rəhbərliyin gördüyü sayta düşür. Əmin olmadığınız xəbəri dərc etməyin: səhv xəbər dərc etməkdənsə, heç nə əlavə etməmək daha yaxşıdır.
+Bu fayl həftədə iki dəfə (bazar ertəsi və cümə axşamı, Bakı vaxtı ilə 08:00) avtomatik işləyən tapşırığın təlimatıdır. **Heç bir insan dəyişiklikləri yoxlamır**, nəticə birbaşa rəhbərliyin gördüyü sayta düşür. Əmin olmadığınız xəbəri dərc etməyin: səhv xəbər dərc etməkdənsə, heç nə əlavə etməmək daha yaxşıdır.
 
-Məqsəd: sayt son üç ayda dünyada baş verən ödəniş yeniliklərini mümkün qədər tam əks etdirməlidir.
+Məqsəd: sayt son bir ayda dünyada baş verən ödəniş yeniliklərini mümkün qədər tam əks etdirməlidir.
 
 ## 1. Nəyi dəyişmək olar
 
@@ -13,7 +13,7 @@ Məqsəd: sayt son üç ayda dünyada baş verən ödəniş yeniliklərini mümk
 
 ## 2. Axtarış: şirkət siyahısı yoxdur
 
-Böyük və ya kiçik **istənilən** bank, e-cüzdan və ödəniş şirkətinin yeniliyi sayta düşə bilər. Şirkətləri yox, xəbərləri izləyin. Hər gün:
+Böyük və ya kiçik **istənilən** bank, e-cüzdan və ödəniş şirkətinin yeniliyi sayta düşə bilər. Şirkətləri yox, xəbərləri izləyin. Hər işə düşmədə:
 
 1. 9 kateqoriyanın hər biri üzrə yeni xəbərləri axtarın.
 2. Hər region üzrə ayrıca axtarın: MDB və Qafqaz, Türkiyə və Yaxın Şərq, Asiya-Sakit okean, Avropa, Şimali Amerika, Latın Amerikası, Afrika.
@@ -22,9 +22,9 @@ Böyük və ya kiçik **istənilən** bank, e-cüzdan və ödəniş şirkətinin
 5. Press-reliz yayım xidmətlərinin maliyyə texnologiyaları bölmələrinə baxın (Business Wire, PR Newswire, GlobeNewswire).
 6. Birbank və M10 üçün yaxın bazarlardakı (Azərbaycan, Gürcüstan, Qazaxıstan, Özbəkistan, Türkiyə) bank və cüzdanları ayrıca yoxlayın.
 
-Dövr: `asOf` tarixindən 3 gün əvvəldən bu günə qədər.
+Dövr: hər işə düşmədə **son bir ayın hamısı** axtarılır. Saytda artıq olan xəbəri yenidən açıb oxumayın, yalnız yeni tapılanları oxuyun.
 
-**Tam araşdırma:** `data.js` faylında `fullSweep` sahəsi yoxdursa və ya 30 gündən köhnədirsə, son üç ayın hamısını axtarın, sonra `"fullSweep": "bugünkü tarix"` yazın. Bir dəfəyə sığmırsa, edə bildiyiniz qədərini dərc edin və `fullSweep` yazmayın; növbəti gün davam edin.
+**Limitə qənaət:** bir işə düşmədə ən çox 40 axtarış edin və ən çox 20 yeni xəbər əlavə edin. Daha çox uyğun xəbər varsa, ən vacib və ən yenilərini seçin, qalanını hesabatda qeyd edin.
 
 **İnternet işləmirsə:** axtarış və ya səhifə açmaq alınmırsa, heç nə dəyişdirməyin və dərc etməyin (tarixi də), səbəbini hesabatda yazın.
 
@@ -69,14 +69,14 @@ Mövcud xəbərlərin formatı eynilə saxlanılır: `id, date, co, type, region
 
 ## 7. Tarixlər və planlar
 
-- Hər gün `asOf` və `window.to` bu günün tarixi, `window.from` isə düz üç ay əvvəlki tarix olur (yeni xəbər olmasa da).
+- Hər işə düşmədə `asOf` və `window.to` bu günün tarixi, `window.from` isə düz bir ay əvvəlki tarix olur (yeni xəbər olmasa da).
 - `future` siyahısına yalnız şirkətin özünün açıqladığı planlar mənbə keçidi ilə əlavə edilir. Baş tutmuş və ya vaxtı keçmiş planlar çıxarılır.
 
 ## 8. “Əsas istiqamətlər” bölməsi
 
-`story.updated` tarixindən 7 gün keçibsə, `story` yenilənir:
+`story.updated` tarixindən 7 gün keçibsə və ya hekayədəki hadisələr son bir aydan kənardırsa, `story` yenilənir:
 
-- Düz 3 istiqamət (`trends`): ən çox təkrarlanan və ya ən əhəmiyyətli mövzular, yalnız son üç ayın xəbərləri əsasında.
+- Düz 3 istiqamət (`trends`): ən çox təkrarlanan və ya ən əhəmiyyətli mövzular, yalnız son bir ayın xəbərləri əsasında.
 - Hər birində `tag, color, title, companies, text, url`, 4-ə qədər `stats` (`value, prefix, suffix, decimals, caption`), 2-yə qədər `cards`, 4-ə qədər `chips`. Rəqəm yalnız mənbədə açıq yazılıbsa göstərilir.
 - Rənglər: `#6D5BD0`, `#1E6FE8`, `#0E9F8E`.
 - `ideas`: Bir Ekosistem üçün 3 təklif (`label, text`).

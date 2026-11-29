@@ -91,7 +91,7 @@ if (!isDate(asOf) || asOf > today) fail("asOf tarixi səhvdir: " + asOf);
 if (!span || span.to !== asOf || !isDate(span.from)) fail("window.from / window.to səhvdir");
 else {
   const length = (Date.parse(span.to) - Date.parse(span.from)) / 864e5;
-  if (length < 85 || length > 110) fail("əhatə dövrü təxminən 3 ay olmalıdır, indi " + length + " gündür");
+  if (length < 28 || length > 33) fail("əhatə dövrü bir ay olmalıdır, indi " + length + " gündür");
 }
 
 const seenId = new Set();
