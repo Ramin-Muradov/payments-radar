@@ -38,11 +38,13 @@ Az sayda xəbər tapıldığı kateqoriya və regionları axtarmağa daha çox v
 - Bankların, e-cüzdanların və ödəniş şirkətlərinin **yeni funksiyası, məhsulu və ya layihəsi**. Elan edilmiş əməkdaşlıqlar, sınaqlar və tezliklə açılacaq xidmətlər də daxildir; hələ istifadəyə verilməyibsə, mətndə bu açıq yazılır.
 - Daxil edilmir: tənzimləyici və mərkəzi bank qərarları, şayiələr, rəy yazıları, proqnozlar, maliyyə hesabatları, təyinatlar, ödənişli reklam yazıları.
 - Eyni hadisə yalnız bir dəfə yazılır.
+- Yenilik ödənişlə birbaşa bağlı olmalıdır. Yalnız sərmayə məhsulları, səyahət üstünlükləri və ya loyallıq xalları barədə xəbərlər daxil edilmir.
 
 ## 4. Mənbə və yoxlama
 
 - Üstünlük: şirkətin öz rəsmi səhifəsi. Olmadıqda redaksiyası olan tanınmış xəbər nəşri (o cümlədən Report, APA, Trend, AzərTAc, Banker.az kimi yerli agentliklər). Press-reliz yalnız şirkətin öz açıqlaması kimi qəbul edilir.
-- Heç vaxt: sosial şəbəkələr, forumlar, Vikipediya, şəxsi bloqlar, məzmun yığan saytlar, ödənişli məqalələr.
+- Heç vaxt: sosial şəbəkələr, forumlar, Vikipediya, şəxsi bloqlar, məzmun yığan saytlar (məsələn, birja və xəbər aqreqatorları), ödənişli məqalələr.
+- Elan tarixi səhifədə görünməyən xəbər əlavə edilmir.
 - Nəşri tanımırsınızsa, xəbəri yalnız ikinci müstəqil mənbə və ya şirkətin özü təsdiq edəndə əlavə edin.
 - Məqalə **açılıb oxunmalıdır**. Başlıq və ya axtarış parçası kifayət deyil.
 - `source.name` və `source.url` yalnız açıb oxuduğunuz mənbəni göstərir.

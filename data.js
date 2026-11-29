@@ -157,12 +157,12 @@ const DATA=
    "cat": "Kartlar",
    "short": "Amex: Resy Rewards proqramı",
    "title": "American Express və Resy restoranda ödəniş edən kart sahiblərinə əlavə Membership Rewards xalları verən Resy Rewards proqramını təqdim edib",
-   "what": "ABŞ-da uyğun Amex kartı sahibləri Resy tətbiqi ilə rezervasiya edib iştirakçı restoranlarda ödəniş etdikdə hər dollara 4 əlavə xal qazanırlar.",
+   "what": "ABŞ-da uyğun Amex kartı sahibləri iOS üçün Resy tətbiqində Resy Rewards vasitəsilə rezervasiya edib iştirakçı restoranda ödəniş etdikdə hər dollara 4 əlavə xal qazanırlar; proqram əvvəlcə Nyu-Yorkda başlayır.",
    "summary": "Resy Rewards proqramı ilə uyğun Amex kartı sahibləri Resy iOS tətbiqində Rewards bölməsi vasitəsilə rezervasiya edib hesabı qeydiyyatdan keçmiş kartla ödədikdə hər uyğun dollara 4 əlavə xal qazanır. Proqram əvvəlcə Nyu-Yorkda başlayıb, 2027-ci ildə ABŞ-ın digər şəhərlərinə yayılacaq. Xal limiti və şərtlər tətbiq olunur.",
    "impact": "Kart və restoran tətbiqi arasında bonus əlaqəsi Birbank və M10 üçün tərəfdaş bonus proqramlarının hazırlanmasına nümunə ola bilər.",
    "level": "İzləmə",
    "source": {
-    "name": "Business Wire (Finviz nüsxəsi)",
+    "name": "Resy və American Express-in press-relizi (Business Wire, Finviz)",
     "type": "Press-reliz",
     "url": "https://finviz.com/news/424085/introducing-resy-rewards-a-new-way-for-american-express-card-members-to-earn-membership-rewards-points-when-dining-out"
    },
