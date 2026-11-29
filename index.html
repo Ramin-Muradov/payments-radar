@@ -735,7 +735,7 @@ if(window.d3&&window.topojson){fetch("https://cdn.jsdelivr.net/npm/world-atlas@2
 
 /* product categories: the three groups Visa and Mastercard report, with product lines inside */
 const GROUPS=[
- {n:"Müştəri ödənişləri",cats:[["Mağazada QR kod və telefonla ödəniş","Kassada telefon, QR kod və ya ovuc içi ilə ödəniş"],["Onlayn ödəniş","İnternetdə və tətbiqlərdə alış-verişin ödənilməsi"],["E-cüzdan və tətbiq imkanları","Maaşın qəbulu, ortaq xərcin bölüşdürülməsi, balansın artırılması və digər imkanlar"],["Kartlar","Debet kartı və telefona yapışdırılan kart"]]},
+ {n:"Müştəri ödənişləri",cats:[["Mağazada QR kod və telefonla ödəniş","Kassada telefon, QR kod və ya ovuc içi ilə ödəniş"],["Onlayn ödəniş","İnternetdə və tətbiqlərdə alış-verişin ödənilməsi"],["E-cüzdan və tətbiq imkanları","Maaşın qəbulu, ortaq xərcin bölüşdürülməsi, balansın artırılması və digər imkanlar"],["Kartlar","Debet və kredit kartları, ödəniş üçün aksesuarlar"]]},
  {n:"Biznes ödənişləri və pul hərəkəti",cats:[["Rəqəmsal valyutalar","Rəsmi valyutaya bağlı rəqəmsal pullar və rəqəmsal avro"],["Şirkətlərin ödənişləri","Təchizatçılara ödəniş, biznes kartları, şirkət vəsaitlərinin idarə edilməsi"],["Pul köçürmələri","Ölkə daxilində və xaricə pul göndərilməsi"]]},
  {n:"Əlavə xidmətlər",cats:[["Satıcılar üçün xidmətlər","Satıcının ödəniş qəbulunu və satışını asanlaşdıran xidmətlər"],["Təhlükəsizlik xidmətləri","Şübhəli əməliyyatların aşkar edilməsi və qarşısının alınması"]]}];
 const themes=GROUPS.flatMap(g=>g.cats.map(c=>c[0]));
