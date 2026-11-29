@@ -1,0 +1,41 @@
+# Etibarlı mənbələr. Xəbər yalnız bu ünvanlardan götürülə bilər (alt ünvanlar daxildir).
+# Yeni mənbə əlavə etmək və ya silmək üçün bu siyahını dəyişin.
+
+# Şirkətlərin rəsmi səhifələri
+visa.com
+visa.co.uk
+mastercard.com
+investor.mastercard.com
+s25.q4cdn.com
+newsroom.paypal-corp.com
+paypal.com
+stripe.com
+adyen.com
+blog.google
+nexigroup.com
+wero-wallet.eu
+cash.app
+squareup.com
+airwallex.com
+thunes.com
+eubank.kz
+about.paypay.ne.jp
+mynewsdesk.com
+blik.com
+
+# Tanınmış ödəniş və iş nəşrləri
+thepaypers.com
+pymnts.com
+fintech.global
+medianama.com
+technode.com
+cnbc.com
+spot.uz
+banker.az
+report.az
+sabah.com.tr
+vir.com.vn
+
+# Şirkət press-relizlərinin yayıldığı səhifələr (yalnız şirkətin öz açıqlaması kimi)
+finance.yahoo.com
+manilatimes.net
