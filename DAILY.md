@@ -22,7 +22,11 @@ Böyük və ya kiçik **istənilən** bank, e-cüzdan və ödəniş şirkətinin
 5. Press-reliz yayım xidmətlərinin maliyyə texnologiyaları bölmələrinə baxın (Business Wire, PR Newswire, GlobeNewswire).
 6. Birbank və M10 üçün yaxın bazarlardakı (Azərbaycan, Gürcüstan, Qazaxıstan, Özbəkistan, Türkiyə) bank və cüzdanları ayrıca yoxlayın.
 
-Dövr: `asOf` tarixindən 3 gün əvvəldən bu günə qədər. Tapşırıqda “tam araşdırma” yazılıbsa, son üç ayın hamısı axtarılır.
+Dövr: `asOf` tarixindən 3 gün əvvəldən bu günə qədər.
+
+**Tam araşdırma:** `data.js` faylında `fullSweep` sahəsi yoxdursa və ya 30 gündən köhnədirsə, son üç ayın hamısını axtarın, sonra `"fullSweep": "bugünkü tarix"` yazın. Bir dəfəyə sığmırsa, edə bildiyiniz qədərini dərc edin və `fullSweep` yazmayın; növbəti gün davam edin.
+
+**İnternet işləmirsə:** axtarış və ya səhifə açmaq alınmırsa, heç nə dəyişdirməyin və dərc etməyin (tarixi də), səbəbini hesabatda yazın.
 
 Az sayda xəbər tapıldığı kateqoriya və regionları axtarmağa daha çox vaxt ayırın.
 
@@ -84,7 +88,8 @@ Mövcud xəbərlərin formatı eynilə saxlanılır: `id, date, co, type, region
 ## 10. Yoxlama və dərc
 
 1. `node check-data.js --daily`. Xəta varsa, məlumatı düzəldin. Düzəltmək mümkün deyilsə, heç nə dərc etməyin.
-2. Dəyişikliyi `main` budağında yadda saxlayın və göndərin (`git push origin main`). Mesajda tarix, əlavə edilən xəbərlərin sayı və açılmayan mənbələr yazılır.
+2. Dəyişikliyi `main` budağında yadda saxlayın və göndərin (`git push origin main`). Mesajda tarix, əlavə edilən xəbərlərin sayı və açılmayan mənbələr yazılır. Yadda saxlamazdan əvvəl bu repo üçün müəllif məlumatını belə təyin edin ki, şəxsi e-poçt açıq repoya düşməsin:
+   `git config user.name "Ramin-Muradov"` və `git config user.email "193484786+Ramin-Muradov@users.noreply.github.com"`.
 3. 10 dəqiqəyədək `https://ramin-muradov.github.io/payments-radar/data.js` ünvanında yeni `asOf` tarixinin göründüyünü yoxlayın.
 4. Sonradan səhv aşkar etsəniz: `git revert HEAD` edib göndərin.
 5. Sonda qısa hesabat verin: əlavə edilənlər (mənbə keçidi ilə), rədd edilənlər və səbəbi, açılmayan mənbələr.
