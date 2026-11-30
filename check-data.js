@@ -142,7 +142,14 @@ list(story.trends, "story.trends", 3, 3).forEach((t, k) => {
   if (t.cat !== want.cat) fail(at + "xəbər sayına görə “" + want.cat + "” olmalıdır (node top-categories.js)");
   else if (!want.list.some(i => i.source.url === t.url)) fail(at + "url həmin kateqoriyadakı xəbərlərdən birinin mənbəsi olmalıdır");
 });
-for (const h of list(story.ideas, "story.ideas", 1, 4)) if (!text(h.label) || !text(h.text)) fail("story.ideas səhvdir");
+// every suggestion links to the news it is based on, so those must be news the site is showing
+const own = new RegExp(html.match(/const OWN=\/(.+)\/i;/)[1], "i");
+const onSite = new Set(items.filter(i => span && !own.test(i.co) && i.date >= span.from && i.date <= span.to).map(i => i.id));
+for (const h of list(story.ideas, "story.ideas", 1, 4)) {
+  if (!text(h.label) || !text(h.text)) fail("story.ideas səhvdir");
+  for (const id of list(h.from, "təklif “" + h.label + "”: from (istinad edilən xəbərlərin id-ləri)", 1, 5))
+    if (!onSite.has(id)) fail("təklif “" + h.label + "”: saytda görünən belə xəbər yoxdur (" + id + "), mətni və from siyahısını yeniləyin");
+}
 
 // card market figures
 const months = list(AZ && AZ.months, "az-data months", 25, 25);
@@ -175,6 +182,4 @@ if (daily) {
 }
 
 finish();
-const own = new RegExp(html.match(/const OWN=\/(.+)\/i;/)[1], "i");
-const shown = items.filter(i => !own.test(i.co) && i.date >= span.from && i.date <= span.to).length;
-console.log("OK: " + items.length + " xəbər (saytda görünən " + shown + "), " + future.length + " plan, kart statistikası " + months[months.length - 1].m + "-ə qədər.");
+console.log("OK: " + items.length + " xəbər (saytda görünən " + onSite.size + "), "+ future.length + " plan, kart statistikası " + months[months.length - 1].m + "-ə qədər.");

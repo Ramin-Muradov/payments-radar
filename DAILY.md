@@ -88,7 +88,7 @@ Mövcud xəbərlərin formatı eynilə saxlanılır: `id, date, co, type, region
 - `url` həmin xəbərlərdən birinin mənbəsidir.
 - Xəbər saylarını səhifə özü hesablayır.
 - Hər işə düşmədə kateqoriyalar dəyişibsə və ya mətndəki hadisələr köhnəlibsə, mətnləri yenidən yazın və `story.updated` tarixini yeniləyin.
-- `ideas`: Bir Ekosistem üçün 3 təklif (`label, text`).
+- `ideas`: Bir Ekosistem üçün 3 təklif (`label, text, from`). `from` mətndə adı çəkilən xəbərlərin `id` siyahısıdır (1–5, hər şirkətdən bir xəbər): səhifə onların mənbə keçidlərini təklifin altında göstərir. Mətndə yalnız həmin xəbərlərdəki faktlar işlədilir. Xəbər son bir aylıq dövrdən çıxıbsa, təklifi yeni xəbərlər əsasında yenidən yazın.
 
 ## 9. Kart statistikası
 

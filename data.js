@@ -2330,15 +2330,29 @@ const DATA=
   "ideas": [
    {
     "label": "Birbank · fırıldaqçılıqla mübarizə",
-    "text": "Monzo təmassız ödənişlərdə sabit limit əvəzinə risk əsaslı yoxlamaya keçib, Almaniyada banklar isə fırıldaqçılıq məlumatını bölüşmək üçün birgə şirkət yaradır. Birbank üçün oxşar yanaşmanın nəzərdən keçirilməsi faydalı ola bilər."
+    "text": "Monzo təmassız ödənişlərdə sabit limit əvəzinə risk əsaslı yoxlamaya keçib, Almaniyada banklar isə fırıldaqçılıq məlumatını bölüşmək üçün birgə şirkət yaradır. Birbank üçün oxşar yanaşmanın nəzərdən keçirilməsi faydalı ola bilər.",
+    "from": [
+     "monzo-contactless-limit",
+     "db-commerzbank-dsgv-fraud-jv"
+    ]
    },
    {
     "label": "M10 · pul kisəsi və xaricdə ödəniş",
-    "text": "DBS, CIMB və Samsung Wallet kimi xidmətlər pul kisəsi tətbiqlərini xarici QR şəbəkələrinə qoşur. M10 üçün başqa ölkələrin ödəniş sistemləri ilə qarşılıqlı işləmək gələcək inkişaf istiqaməti ola bilər."
+    "text": "DBS, CIMB və Samsung Wallet kimi xidmətlər pul kisəsi tətbiqlərini xarici QR şəbəkələrinə qoşur. M10 üçün başqa ölkələrin ödəniş sistemləri ilə qarşılıqlı işləmək gələcək inkişaf istiqaməti ola bilər.",
+    "from": [
+     "dbs-paylah-china",
+     "cimb-octo-qr-nine",
+     "samsung-visa-qr"
+    ]
    },
    {
     "label": "Ekosistem · Bir tətbiqində gündəlik xidmətlər",
-    "text": "ING, Starling və Klarna öz tətbiqlərinə yeni gündəlik imkanlar əlavə edir. Bir Ekosistem üçün də tətbiqdə gündəlik xidmətləri artırmaq müştərilərin tətbiqə daha tez-tez qayıtmasına səbəb ola bilər."
+    "text": "ING, Starling və Klarna öz tətbiqlərinə yeni gündəlik imkanlar əlavə edir. Bir Ekosistem üçün də tətbiqdə gündəlik xidmətləri artırmaq müştərilərin tətbiqə daha tez-tez qayıtmasına səbəb ola bilər.",
+    "from": [
+     "ing-nl-app-15",
+     "starling-talk-to-transact",
+     "klarna-ai-concierge"
+    ]
    }
   ]
  }
