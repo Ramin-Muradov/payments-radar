@@ -166,18 +166,34 @@ svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .pc h4{font-size:16px;font-weight:600;margin-bottom:2px}
 .pc .sub{font-size:12px;color:var(--muted);margin-bottom:14px}
 .cv{position:relative;height:260px}
-.tbl{width:100%;border-collapse:collapse;font-size:13px}
-.tbl th{text-align:left;font-weight:600;color:var(--muted);font-size:12px;padding:10px 10px;border-bottom:1px solid var(--line)}
-.tbl td{padding:12px 10px;border-bottom:1px solid #EAF2FB;vertical-align:top}
-.tbl tr.rw{cursor:pointer;transition:background .2s}
-.tbl tr.rw:hover{background:#F2F8FF}
-.tbl .ttl{font-weight:600;max-width:340px}
-.tbl .dt{font-family:var(--mono);font-size:12px;white-space:nowrap;color:var(--muted)}
+#regCard>h4,#companies>h4,#newsCard>h4{margin-bottom:12px}
+/* news list: grouped by day, one company line and one headline per item */
+.nlist{list-style:none}
+.nw-day{font-size:12px;font-weight:600;color:var(--brand-d);padding:18px 0 6px;border-bottom:1px solid var(--line)}
+.nw-day:first-child{padding-top:6px}
+.nw+.nw{border-top:1px solid #EAF2FB}
+.nw-h{display:flex;align-items:center;gap:16px;width:100%;padding:13px 8px;border:0;border-radius:10px;background:none;font:inherit;color:var(--ink);text-align:left;cursor:pointer;transition:background .2s}
+.nw-h:hover{background:#F2F8FF}
+.nw-h>span{flex:1;min-width:0}
+.nw-co{display:block;font-size:12px;color:var(--muted);margin-bottom:2px}
+.nw-co b{font-weight:600;color:var(--ink)}
+.nw-t{display:block;font-size:15px;font-weight:500;line-height:1.45}
+.nw-h svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.nw-h[aria-expanded="true"] .nw-t{font-weight:600}
+.nw-h[aria-expanded="true"] svg{transform:rotate(180deg)}
+.nw-b{padding:2px 42px 18px 8px;max-width:720px}
+.nw-b[hidden]{display:none}
+.nw-b p{font-size:14px;line-height:1.65;margin-bottom:10px}
+.nw-b .nw-lead{font-weight:500}
+.nw-b .nw-why{background:#EEF6FF;border-radius:12px;padding:10px 14px}
+.nw-b .nw-src{font-size:12px;color:var(--muted);margin-bottom:0}
+.nw-src a{color:var(--brand-d);font-weight:600}
+.nw-none{padding:22px 8px;font-size:13px;color:var(--muted)}
+.ncount{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
+.ncount button{border:0;background:none;color:var(--brand-d);font:inherit;font-weight:600;cursor:pointer}
+@media (max-width:600px){.nw-h{padding:12px 0;gap:10px}.nw-t{font-size:14px}.nw-b{padding:2px 0 16px}}
 .badge{display:inline-block;font-size:11px;font-weight:600;padding:3px 10px;border-radius:99px;white-space:nowrap}
 .bg-g{background:#DDF4EA;color:#0B6B49}.bg-a{background:#FCEFD3;color:#8A5A0B}.bg-b{background:#DFEBFF;color:#1556C0}.bg-n{background:#EAF0F7;color:#3D536B}
-.detail td{background:#F7FBFF;padding:16px 18px}
-.detail p{font-size:13px;margin-bottom:8px}
-.detail a{color:var(--brand-d);font-weight:600;font-size:13px;display:inline-flex;gap:6px;align-items:center}
 .ul{list-style:none}
 .ul li{display:flex;gap:12px;align-items:flex-start;padding:12px;border-radius:12px;background:#F5F9FE;margin-bottom:10px}
 .ul .d{font-family:var(--mono);font-size:12px;font-weight:600;width:96px;flex:none;color:var(--brand-d)}
@@ -226,9 +242,7 @@ svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke
   .chip{font-size:11px;padding:4px 9px}.chips{gap:6px;margin-top:8px}
   .track{margin:14px 8px 8px}.node{font-size:10px}
   .foot ol{columns:1}
-  .cov{grid-template-columns:1fr}
-  .tbl .hm{display:none}
-}
+  .cov{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .rv,.hero h1 .w,.fs{opacity:1!important;transform:none!important}
@@ -252,7 +266,7 @@ svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .dash{padding-top:64px}
 .story{padding-top:50px}
 .panel .eyebrow{text-transform:none;letter-spacing:.02em;font-size:13px}
-@media (max-width:980px){.app{grid-template-columns:minmax(0,1fr)}.main{min-width:0;padding:14px}.hero-grid,.row2{grid-template-columns:minmax(0,1fr)!important}.tools{width:100%}.search{min-width:0;flex:1}.user{display:none}.pc{padding:14px}.tbl th,.tbl td{padding:10px 5px}.tbl .dt{white-space:normal}.cov{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:980px){.app{grid-template-columns:minmax(0,1fr)}.main{min-width:0;padding:14px}.hero-grid,.row2{grid-template-columns:minmax(0,1fr)!important}.tools{width:100%}.search{min-width:0;flex:1}.user{display:none}.pc{padding:14px}.cov{grid-template-columns:minmax(0,1fr)}}
 .side-in{position:sticky;top:84px}
 button.nv{width:100%;border:0;background:none;font:inherit;font-size:14px;text-align:left;cursor:pointer}
 button.nv:hover{background:#F2F8FF;color:var(--brand-d)}
@@ -268,9 +282,6 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
 .cob .av{width:32px;height:32px;font-size:11px}
 .cob b{display:block;font-size:13px;line-height:1.3}
 .cob small{font-size:12px;color:var(--muted)}
-.cofilter{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;margin-bottom:12px;padding:8px 12px;background:#E6F1FF;border-radius:12px}
-.cofilter[hidden]{display:none}
-.cofilter button{border:0;background:none;color:var(--brand-d);font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
 @media (max-width:980px){
   .app{display:block}
   .side{position:sticky;top:66px;z-index:4;border-right:0;border-bottom:1px solid var(--line);padding:8px 10px}
@@ -309,18 +320,6 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
   .tl.extra{display:none}
   .hs.all .tl.extra{display:flex}
   .tl-more{display:flex;margin:18px auto 0;justify-content:center}
-
-  /* news table becomes a list of cards */
-  .tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:auto}
-  .tbl thead{display:none}
-  .tbl tr.rw{border:1px solid var(--line);border-radius:14px;background:#fff;padding:12px 14px;margin-top:10px}
-  .tbl td{border:0;padding:0}
-  .tbl td+td{margin-top:8px}
-  .tbl .ttl{max-width:none;font-size:14px;line-height:1.45}
-  .tbl td:nth-child(2) div{display:inline;margin-left:8px}
-  .tbl tr.detail{display:none}
-  .tbl tr.detail[style*="table-row"]{display:block!important}
-  .tbl tr.detail td{padding:14px;border-radius:14px}
 }
 @media (max-width:600px){
   .step .grid2{grid-template-columns:minmax(0,1fr)}
@@ -504,18 +503,18 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
         </div>
         <div class="kpis" id="kpis"></div>
         <div class="types" id="types"></div>
-        <div class="pc" id="regCard"><h4>Regionlar üzrə bölgü</h4><p class="sub">Qlobusu fırladın, regionun üzərinə klikləyin (telefonda toxunun) və maraqlandığınız xəbərlərə keçin</p><div class="globe-wrap"><div class="globe-box" id="globebox"><canvas id="globe" role="img" aria-label="Xəbərlərin regionlar üzrə bölgüsünü göstərən qlobus"></canvas><div class="gtip" id="gtip"></div><p class="note">Dairədəki rəqəm regiondakı xəbərlərin sayıdır. Qlobal xəbərlər xəritədə göstərilmir.</p></div><div class="ginfo" id="ginfo"></div></div><div class="gchips" id="gchips"></div></div>
+        <div class="pc" id="regCard"><h4>Regionlar üzrə bölgü</h4><div class="globe-wrap"><div class="globe-box" id="globebox"><canvas id="globe" role="img" aria-label="Xəbərlərin regionlar üzrə bölgüsünü göstərən qlobus"></canvas><div class="gtip" id="gtip"></div><p class="note">Dairədəki rəqəm regiondakı xəbərlərin sayıdır. Qlobal xəbərlər xəritədə göstərilmir.</p></div><div class="ginfo" id="ginfo"></div></div><div class="gchips" id="gchips"></div></div>
         <div class="row2 pair">
-          <div class="pc" id="catCard"><h4>Məhsul kateqoriyaları: kim nə üzərində işləyir?</h4><p class="sub">Xəbərləri görmək üçün kateqoriyanın üzərinə klikləyin. Hər kvadrat bir xəbərdir, rəngi isə şirkətin növünü göstərir.</p><div class="ct-leg" id="cleg"></div><div id="cats"></div><p class="note">Üç böyük qrup <a href="https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000134/v-20260930.htm" target="_blank" rel="noopener">Visa</a> və <a href="https://s25.q4cdn.com/479285134/files/doc_financials/2025/q4/MA-12-31-2025-10-K-as-filed-with-standard-exhibits.pdf" target="_blank" rel="noopener">Mastercard</a> şirkətlərinin illik hesabatlarındakı bölgü əsasında qurulub, daxili kateqoriyalar isə digər ödəniş şirkətlərinin məhsul siyahılarına uyğunlaşdırılıb. Süni intellekt ayrıca məhsul olmadığı üçün hər kateqoriyanın altında qeyd olunur.</p></div>
+          <div class="pc" id="catCard"><h4>Məhsul kateqoriyaları: kim nə üzərində işləyir?</h4><p class="sub">Hər kvadrat bir xəbərdir, rəngi isə şirkətin növünü göstərir.</p><div class="ct-leg" id="cleg"></div><div id="cats"></div><p class="note">Üç böyük qrup <a href="https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000134/v-20260930.htm" target="_blank" rel="noopener">Visa</a> və <a href="https://s25.q4cdn.com/479285134/files/doc_financials/2025/q4/MA-12-31-2025-10-K-as-filed-with-standard-exhibits.pdf" target="_blank" rel="noopener">Mastercard</a> şirkətlərinin illik hesabatlarındakı bölgü əsasında qurulub, daxili kateqoriyalar isə digər ödəniş şirkətlərinin məhsul siyahılarına uyğunlaşdırılıb. Süni intellekt ayrıca məhsul olmadığı üçün hər kateqoriyanın altında qeyd olunur.</p></div>
           <div class="pc" id="azCard"><h4>Bazarımız: Azərbaycanda kart ödənişləri</h4><p class="sub" id="azsub"></p><div class="az-kpi" id="azkpi"></div><div class="dd-bar"><div class="seg" id="azseg" role="group" aria-label="Göstərici"><button type="button" data-m="v" class="on" aria-pressed="true">Dövriyyə</button><button type="button" data-m="n" aria-pressed="false">Əməliyyat sayı</button><button type="button" data-m="s" aria-pressed="false">Nağdsız pay</button></div></div><div class="dd-plot" id="azplot"><svg id="azsvg" role="img"></svg><div class="dd-tip" id="aztip"></div></div><div class="az-leg" id="azleg"></div><p class="dd-ai az-key" id="azkey"></p><h5 class="az-h">Kart dövriyyəsinin hər 100 manatı hara gedir?</h5><div id="azhund"></div><p class="az-cav">Qeyd: <a href="https://uploads.cbar.az/assets/4b03440d5e80a48c2e7430c1f.pdf" target="_blank" rel="noopener">Mərkəzi Bankın 2025-ci il icmalına</a> görə, ölkə daxilində kartla nağdsız ödənişlərin 70,9%-i maliyyə xidmətlərinə (pul köçürməsi, kredit ödənişi və s.), yalnız 11,7%-i pərakəndə ticarətə aiddir. Yəni “internet ödənişi” təkcə onlayn alış-veriş deyil.</p><h5 class="az-h">Bir il ərzində nə dəyişib?</h5><table class="az-tab" id="aztab"></table><p class="dd-ai" id="azai"></p><p class="note" id="aznote"></p></div>
         </div>
         <div class="pc" id="bmCard"><h4>Benchmark: istiqamətlər üzrə dünya praktikası</h4><p class="sub">Başqa bazarlarda təsdiqlənmiş göstəricilər, Azərbaycandakı vəziyyət və süni intellektin təklifi. Ölkələr fərqli göstəriciləri ölçür, buna görə rəqəmlər birbaşa müqayisə edilməməlidir.</p><div class="seg" id="bmseg" role="group" aria-label="İstiqamət"></div><div id="bmbody"></div></div>
         <div class="pc"><h4>Diqqət tələb edən yeniliklər</h4><p class="sub">Bir Ekosistem üçün yüksək əhəmiyyətli sayılanlar (süni intellektin qiymətləndirməsi)</p><ul class="prio" id="prio"></ul></div>
-        <div class="pc" id="companies"><h4>Şirkətlər</h4><p class="sub">Şirkətin üzərinə klikləyin, yalnız onun xəbərləri göstəriləcək</p><div class="cos" id="cos"></div><button type="button" class="more" id="coMore"></button></div>
-        <div class="pc" id="newsCard"><h4>Xəbərlər</h4><p class="sub">Ətraflı məlumat üçün xəbərin üzərinə klikləyin</p>
+        <div class="pc" id="companies"><h4>Şirkətlər</h4><div class="cos" id="cos"></div><button type="button" class="more" id="coMore"></button></div>
+        <div class="pc" id="newsCard"><h4>Xəbərlər</h4>
           <div class="filters"><select id="fType" aria-label="Şirkət növü"></select><select id="fRegion" aria-label="Region"></select><select id="fCat" aria-label="Kateqoriya"></select></div>
-          <div class="cofilter" id="cofilter" hidden></div>
-          <div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Xəbər və mənbə</th><th>Şirkət və region</th><th>Tarix</th></tr></thead><tbody id="tb"></tbody></table></div>
+          <div class="ncount" id="cofilter"></div>
+          <ul class="nlist" id="tb"></ul>
           <button type="button" class="more" id="more">Daha çox göstər</button>
         </div>
         <div class="row2" style="grid-template-columns:repeat(2,minmax(0,1fr))">
@@ -569,7 +568,7 @@ DATA.future=DATA.future.filter(f=>!f.d||f.d>=DATA.asOf);
 const LV={"Yüksək":"yüksək","Orta":"orta","İzləmə":"aşağı"};
 const CO={Visa:{c:"#1E6FE8",code:"VI"},Mastercard:{c:"#D9622B",code:"MC"},Stripe:{c:"#6D5BD0",code:"ST"},PayPal:{c:"#0E9F8E",code:"PP"},Google:{c:"#3A8F5C",code:"GO"},Tencent:{c:"#B0568F",code:"TC"},NPCI:{c:"#B7791F",code:"NP"},Apple:{c:"#52667F",code:"AP"},NOW:{c:"#0A2540",code:"•"}};
 const TYPE={bank:{n:"Banklar",one:"Bank",c:"#1E6FE8"},wallet:{n:"E-cüzdanlar",one:"E-cüzdan",c:"#0E9F8E"},other:{n:"Digər ödəniş şirkətləri",one:"Ödəniş şirkəti",c:"#6D5BD0"}};
-const RG={cis:"MDB və Qafqaz",tme:"Türkiyə və Yaxın Şərq",apac:"Asiya-Sakit okean",eu:"Avropa",na:"Şimali Amerika",latam:"Latın Amerikası",af:"Afrika",global:"Qlobal (bir neçə region)"};
+const RG={cis:"MDB və Qafqaz",tme:"Türkiyə və Yaxın Şərq",apac:"Asiya",eu:"Avropa",na:"Şimali Amerika",latam:"Latın Amerikası",af:"Afrika",global:"Qlobal (bir neçə region)"};
 DATA.all.forEach(i=>{if(!CO[i.co])CO[i.co]={c:TYPE[i.type].c,code:i.co.replace(/[^A-Za-z0-9]/g,"").slice(0,2).toUpperCase()||"•"}});
 const MON=["yanvar","fevral","mart","aprel","may","iyun","iyul","avqust","sentyabr","oktyabr","noyabr","dekabr"];
 const fd=s=>{const p=s.split("-").map(Number);return p.length===2?MON[p[1]-1]+" "+p[0]:p[2]+" "+MON[p[1]-1]+" "+p[0]};
@@ -885,20 +884,23 @@ const fill=(id,all,pairs)=>{$(id).innerHTML=`<option value="all">${all}</option>
 fill("#fType","Bütün şirkət növləri",Object.entries(TYPE).map(([k,t])=>[k,t.n]));
 fill("#fRegion","Bütün regionlar",regs.map(r=>[r.k,RG[r.k]]));
 fill("#fCat","Bütün kateqoriyalar",themes.map(c=>[c,c]));
+const dayMonth=s=>fd(s).replace(/ \d{4}$/,"");
+const newsItem=i=>{const o=open.has(i.id);return `<li class="nw" data-id="${i.id}"><button type="button" class="nw-h" aria-expanded="${o}"><span><span class="nw-co"><b>${i.co}</b> · ${RG[i.region]}</span><span class="nw-t">${i.title}</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+  <div class="nw-b"${o?"":" hidden"}><p class="nw-lead">${i.what}</p><p>${i.summary}</p><p class="nw-why"><b>Bir Ekosistem üçün əhəmiyyəti</b> (dərəcə: ${LV[i.level]}): ${i.impact}</p><p class="nw-src">Mənbə: <a href="${i.source.url}" target="_blank" rel="noopener">${i.source.name}</a> (${i.source.type}) · Kateqoriya: ${i.cat}</p></div></li>`};
 function renderTable(){
-  const rows=items.filter(i=>["type","region","cat","co"].every(k=>st[k]==="all"||i[k]===st[k]));
-  $("#tb").innerHTML=rows.length?rows.slice(0,st.n).map(i=>`<tr class="rw" data-id="${i.id}"><td class="ttl">${i.title}<div style="font-weight:400;font-size:12px;color:var(--muted);margin-top:4px">${i.source.name} · <span class="badge bg-n" style="font-size:10px;padding:1px 8px">${i.source.type}</span></div></td><td><span class="badge" style="background:${CO[i.co].c}1F;color:${CO[i.co].c}">${i.co}</span><div style="font-size:12px;color:var(--muted);margin-top:6px">${TYPE[i.type].one} · ${RG[i.region]}</div></td><td class="dt">${fd(i.date)}</td></tr>
-  <tr class="detail" data-for="${i.id}" style="display:${open.has(i.id)?"table-row":"none"}"><td colspan="3"><p><b>Kateqoriya:</b> ${i.cat}</p><p><b>Nə baş verib?</b> ${i.what}</p><p><b>Ətraflı:</b> ${i.summary}</p><p><b>Bir Ekosistem üçün əhəmiyyəti</b> (dərəcə: ${LV[i.level]}): ${i.impact}</p><a href="${i.source.url}" target="_blank" rel="noopener">${ico("ext")} ${i.source.name}</a></td></tr>`).join(""):`<tr><td colspan="3" style="padding:24px;color:var(--muted)">Uyğun xəbər tapılmadı.</td></tr>`;
+  const rows=items.filter(i=>["type","region","cat","co"].every(k=>st[k]==="all"||i[k]===st[k])),shown=rows.slice(0,st.n);
+  $("#tb").innerHTML=rows.length?shown.map((i,k)=>(k&&shown[k-1].date===i.date?"":`<li class="nw-day">${dayMonth(i.date)}</li>`)+newsItem(i)).join(""):`<li class="nw-none">Uyğun xəbər tapılmadı.</li>`;
   $("#more").hidden=rows.length<=st.n;
-  const on=[st.type!=="all"?TYPE[st.type].n:"",st.region!=="all"?RG[st.region]:"",st.cat!=="all"?st.cat:"",st.co!=="all"?st.co:""].filter(Boolean),f=$("#cofilter");
-  f.hidden=!on.length;f.innerHTML=on.length?`<span>Seçim: <b>${on.join(" · ")}</b> (${rows.length} xəbər)</span><button type="button">Filtri ləğv edin</button>`:"";
+  $("#more").textContent=`Daha çox göstər (${rows.length-shown.length} xəbər qalıb)`;
+  const filtered=["type","region","cat","co"].some(k=>st[k]!=="all");
+  $("#cofilter").innerHTML=`<span>${st.co!=="all"?`<b>${st.co}</b>: `:""}${rows.length} xəbər</span>${filtered?'<button type="button">Filtri ləğv edin</button>':""}`;
   $("#fType").value=st.type;$("#fRegion").value=st.region;$("#fCat").value=st.cat;
   $$(".cob").forEach(b=>{const s=b.dataset.co===st.co;b.classList.toggle("on",s);b.setAttribute("aria-pressed",s)})}
 function setFilter(next,jump){Object.assign(st,{type:"all",region:"all",cat:"all",co:"all",n:10},next);renderTable();if(jump)goTo("news")}
 ["Type","Region","Cat"].forEach(k=>$("#f"+k).addEventListener("change",e=>{st[k.toLowerCase()]=e.target.value;st.co="all";st.n=10;renderTable()}));
 $("#more").addEventListener("click",()=>{st.n+=10;renderTable()});
 $("#cofilter").addEventListener("click",e=>{if(e.target.closest("button"))setFilter({})});
-$("#tb").addEventListener("click",e=>{if(e.target.closest("a"))return;const r=e.target.closest("tr.rw");if(!r)return;const id=r.dataset.id,d=$(`tr.detail[data-for="${id}"]`);const show=d.style.display==="none";d.style.display=show?"table-row":"none";show?open.add(id):open.delete(id)});
+$("#tb").addEventListener("click",e=>{const h=e.target.closest(".nw-h");if(!h)return;const li=h.closest(".nw"),body=li.querySelector(".nw-b"),show=body.hidden;body.hidden=!show;h.setAttribute("aria-expanded",show);show?open.add(li.dataset.id):open.delete(li.dataset.id)});
 
 /* companies */
 const byCo=ranked(countBy(DATA.items,i=>i.co));

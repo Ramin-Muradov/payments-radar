@@ -16,7 +16,7 @@ Məqsəd: sayt son bir ayda dünyada baş verən ödəniş yeniliklərini mümk�
 Böyük və ya kiçik **istənilən** bank, e-cüzdan və ödəniş şirkətinin yeniliyi sayta düşə bilər. Şirkətləri yox, xəbərləri izləyin. Hər işə düşmədə:
 
 1. 9 kateqoriyanın hər biri üzrə yeni xəbərləri axtarın.
-2. Hər region üzrə ayrıca axtarın: MDB və Qafqaz, Türkiyə və Yaxın Şərq, Asiya-Sakit okean, Avropa, Şimali Amerika, Latın Amerikası, Afrika.
+2. Hər region üzrə ayrıca axtarın: MDB və Qafqaz, Türkiyə və Yaxın Şərq, Asiya (Avstraliya və Yeni Zelandiya daxil), Avropa, Şimali Amerika, Latın Amerikası, Afrika.
 3. İngilis dili ilə kifayətlənməyin: rus, türk, Azərbaycan, ispan, portuqal və lazım olduqda digər dillərdə də axtarın.
 4. Ödəniş nəşrlərinin son xəbərlər səhifələrinə baxın (məsələn, The Paypers, PYMNTS, Finextra, FinTech Futures, Payments Dive; siyahı məhdudlaşdırıcı deyil).
 5. Press-reliz yayım xidmətlərinin maliyyə texnologiyaları bölmələrinə baxın (Business Wire, PR Newswire, GlobeNewswire).
