@@ -12,7 +12,9 @@ function topCategories(DATA, root) {
     .map(name => name.replace(/\(.*?\)/g, "").split(" və ")[0].trim().toLowerCase())
     .filter(name => name.length > 1);
   const isLeader = item => leaders.some(name => item.co.toLowerCase().includes(name));
-  const inWindow = DATA.items.filter(i => i.date >= DATA.window.from && i.date <= DATA.window.to);
+  // our own companies are not shown on the site: the pattern lives in the page
+  const own = new RegExp(fs.readFileSync(path.join(root, "index.html"), "utf8").match(/const OWN=\/(.+)\/i;/)[1], "i");
+  const inWindow = DATA.items.filter(i => !own.test(i.co) && i.date >= DATA.window.from && i.date <= DATA.window.to);
   const groups = new Map();
   for (const item of inWindow) groups.set(item.cat, (groups.get(item.cat) || []).concat(item));
   return [...groups]

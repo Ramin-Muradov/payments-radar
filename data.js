@@ -2309,16 +2309,16 @@ const DATA=
   "updated": "2026-11-30",
   "trends": [
    {
-    "cat": "E-cüzdan və tətbiq imkanları",
-    "title": "Pul kisələri və bank tətbiqləri yeni xidmətlər əlavə edir",
-    "text": "Tətbiqlərdə ödənişlə yanaşı gündəlik imkanlar genişlənir. Starling səsli göstərişlə ödəniş hazırlamağa, PayPay ödəniş zamanı bank hesabından yalnız çatışmayan məbləği götürməyə, Venmo isə ortaq xərci çek əsasında bölməyə imkan verib. Birbank tətbiqindən kino bileti alınması üçün əməkdaşlıq elan edilib, Google Wallet isə ABŞ-da iPhone istifadəçiləri üçün əlçatan olub. Klarna isə rezervasiya və alış-verişdə kömək edən şəxsi süni intellekt köməkçisini gözləmə siyahısı ilə təqdim edib.",
-    "url": "https://www.starlingbank.com/news/-talk-to-transact-starling-customers-can-use-their-voice-to-send-money"
-   },
-   {
     "cat": "Mağazada QR kod və telefonla ödəniş",
     "title": "QR kod və telefonla ödəniş ölkə sərhədlərini aşır",
     "text": "Alipay+ ilə bağlı 50-dən çox xarici pul kisəsi və bank tətbiqinin istifadəçiləri Braziliyada Pix QR kodu ilə ödəyə bilir. Çində isə xarici qonaqlar öz rəqəmsal pul kisələri ilə satıcının QR kodunu oxudub ödəniş edə bilirlər. Özbəkistanda Octobank və Xalq Bankın milli kartları Apple Pay-ə əlavə olunur.",
     "url": "https://via.tt.se/pressmeddelande/4648422/ant-internationals-alipay-to-connect-over-50-global-e-wallets-with-pix-of-brazil?publisherId=259167"
+   },
+   {
+    "cat": "E-cüzdan və tətbiq imkanları",
+    "title": "Pul kisələri və bank tətbiqləri yeni xidmətlər əlavə edir",
+    "text": "Tətbiqlərdə ödənişlə yanaşı gündəlik imkanlar genişlənir. Starling səsli göstərişlə ödəniş hazırlamağa, PayPay ödəniş zamanı bank hesabından yalnız çatışmayan məbləği götürməyə, Venmo isə ortaq xərci çek əsasında bölməyə imkan verib. Google Wallet ABŞ-da iPhone istifadəçiləri üçün əlçatan olub, Klarna isə rezervasiya və alış-verişdə kömək edən şəxsi süni intellekt köməkçisini gözləmə siyahısı ilə təqdim edib.",
+    "url": "https://www.starlingbank.com/news/-talk-to-transact-starling-customers-can-use-their-voice-to-send-money"
    },
    {
     "cat": "Kartlar",
@@ -2338,7 +2338,7 @@ const DATA=
    },
    {
     "label": "Ekosistem · Bir tətbiqində gündəlik xidmətlər",
-    "text": "Birbank-da kino bileti və bank çıxarışı kimi gündəlik xidmətlərin tətbiqdə toplanması, ING və Starling-in tətbiq yeniliklərinə bənzər istiqamətdir. Bu, Bir ekosistemi üçün tətbiqə qayıdış sayını artırmaq ideyasıdır."
+    "text": "ING, Starling və Klarna öz tətbiqlərinə yeni gündəlik imkanlar əlavə edir. Bir Ekosistem üçün də tətbiqdə gündəlik xidmətləri artırmaq müştərilərin tətbiqə daha tez-tez qayıtmasına səbəb ola bilər."
    }
   ]
  }

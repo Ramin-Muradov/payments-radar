@@ -38,6 +38,7 @@ Az sayda xəbər tapıldığı kateqoriya və regionları axtarmağa daha çox v
 - Bankların, e-cüzdanların və ödəniş şirkətlərinin **yeni funksiyası, məhsulu və ya layihəsi**. Elan edilmiş əməkdaşlıqlar, sınaqlar və tezliklə açılacaq xidmətlər də daxildir; hələ istifadəyə verilməyibsə, mətndə bu açıq yazılır.
 - Daxil edilmir: tənzimləyici və mərkəzi bank qərarları, şayiələr, rəy yazıları, proqnozlar, maliyyə hesabatları, təyinatlar, ödənişli reklam yazıları.
 - Eyni hadisə yalnız bir dəfə yazılır.
+- **Öz şirkətlərimiz daxil edilmir:** Birbank və M10 Bir Ekosistemin şirkətləridir. Onların xəbərləri və planları əlavə edilmir, sayt yalnız başqa şirkətlərin yeniliklərini göstərir. Əvvəl yazılmış qeydlər silinmir, səhifə onları özü gizlədir. “Əsas istiqamətlər” və təklif mətnlərində də onların xəbərlərinə istinad edilmir.
 - Yenilik ödənişlə birbaşa bağlı olmalıdır. Yalnız sərmayə məhsulları, səyahət üstünlükləri və ya loyallıq xalları barədə xəbərlər daxil edilmir.
 
 ## 4. Mənbə və yoxlama

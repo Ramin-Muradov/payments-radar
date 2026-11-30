@@ -175,5 +175,6 @@ if (daily) {
 }
 
 finish();
-const shown = items.filter(i => i.date >= span.from && i.date <= span.to).length;
+const own = new RegExp(html.match(/const OWN=\/(.+)\/i;/)[1], "i");
+const shown = items.filter(i => !own.test(i.co) && i.date >= span.from && i.date <= span.to).length;
 console.log("OK: " + items.length + " xəbər (saytda görünən " + shown + "), " + future.length + " plan, kart statistikası " + months[months.length - 1].m + "-ə qədər.");

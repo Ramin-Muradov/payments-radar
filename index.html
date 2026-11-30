@@ -562,9 +562,13 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
 <script src="az-data.js"></script>
 <script>
 /* only confirmed news inside the coverage window is shown; older items stay in data.js for the story links */
-DATA.all=DATA.items.filter(i=>i.status==="Təsdiqlənib");
+/* our own companies (Birbank and M10 are part of Bir Ekosistem) are not shown: the radar is about others */
+const OWN=/birbank|\bm10\b|bir ?ekosistem|^kapital bank$/i;
+const others=x=>!OWN.test(x.co);
+DATA.all=DATA.items.filter(i=>i.status==="Təsdiqlənib"&&others(i));
 DATA.items=DATA.all.filter(i=>i.date>=DATA.window.from&&i.date<=DATA.window.to);
-DATA.future=DATA.future.filter(f=>!f.d||f.d>=DATA.asOf);
+DATA.future=DATA.future.filter(f=>others(f)&&(!f.d||f.d>=DATA.asOf));
+DATA.outside=DATA.outside.filter(others);
 const LV={"Yüksək":"yüksək","Orta":"orta","İzləmə":"aşağı"};
 const CO={Visa:{c:"#1E6FE8",code:"VI"},Mastercard:{c:"#D9622B",code:"MC"},Stripe:{c:"#6D5BD0",code:"ST"},PayPal:{c:"#0E9F8E",code:"PP"},Google:{c:"#3A8F5C",code:"GO"},Tencent:{c:"#B0568F",code:"TC"},NPCI:{c:"#B7791F",code:"NP"},Apple:{c:"#52667F",code:"AP"},NOW:{c:"#0A2540",code:"•"}};
 const TYPE={bank:{n:"Banklar",one:"Bank",c:"#1E6FE8"},wallet:{n:"E-cüzdanlar",one:"E-cüzdan",c:"#0E9F8E"},other:{n:"Digər ödəniş şirkətləri",one:"Ödəniş şirkəti",c:"#6D5BD0"}};

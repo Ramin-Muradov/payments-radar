@@ -41,5 +41,5 @@ Emirates NBD, First Abu Dhabi Bank, Mashreq, Al Rajhi Bank, Saudi National Bank,
 Standard Bank, FirstRand (FNB), Equity Bank, KCB, Access Bank, GTBank
 
 ## Banklar: MDB və Qafqaz
-Kapital Bank (Birbank), ABB, PAŞA Bank, Unibank, Xalq Bank
+ABB, PAŞA Bank, Unibank, Xalq Bank
 TBC Bank, Bank of Georgia, TBC Uzbekistan, Uzum Bank, Halyk Bank, Freedom Bank, Ameriabank
