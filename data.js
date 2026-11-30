@@ -2,10 +2,10 @@
    Bu faylda yalnız məlumat (JSON) ola bilər. Qaydalar: DAILY.md. Yoxlama: node check-data.js */
 const DATA=
 {
- "asOf": "2026-11-29",
+ "asOf": "2026-11-30",
  "window": {
-  "from": "2026-10-29",
-  "to": "2026-11-29"
+  "from": "2026-10-30",
+  "to": "2026-11-30"
  },
  "items": [
   {
@@ -2041,6 +2041,109 @@ const DATA=
     "url": "https://www.spot.uz/ru/2026/09/07/stablecoin-humo/"
    },
    "status": "Təsdiqlənib"
+  },
+  {
+   "id": "mastercard-travelport-agentic-flight",
+   "date": "2026-11-12",
+   "co": "Mastercard",
+   "type": "other",
+   "region": "global",
+   "cat": "Onlayn ödəniş",
+   "ai": true,
+   "short": "Mastercard: süni intellektlə aviabilet alışı",
+   "title": "Mastercard və Travelport süni intellekt vasitəsilə aviabiletin axtarışını və ödənişini canlı sınaqda tamamlayıb",
+   "what": "Süni intellekt köməkçisi müştərinin təsdiqi ilə uçuşu seçib, ödənişi edib və bileti verib; kart nömrəsini görməyib.",
+   "summary": "Sınaqda Travelport aviaşirkətin canlı təklifini təqdim edib, Mastercard ödənişi şifrələnmiş əvəzedici kodla təsdiqləyib, Basis Theory isə kart məlumatlarını təhlükəsiz saxlayıb. Müştərinin təsdiq etdiyi uçuş və qiymət ödənişlə əlaqələndirilib: məlumatlar uyğun gəlməsəydi, ödəniş icra olunmayacaqdı. Aviaşirkət satıcı qismində qalıb. Geniş istifadəyə verilmə tarixi açıqlanmayıb.",
+   "impact": "Süni intellekt vasitəsilə ödənişlərdə müştərinin razılığının yoxlanılması Birbank və M10 üçün gələcəkdə nəzərdən keçirilə biləcək təhlükəsizlik yanaşmasıdır.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Paypers",
+    "type": "Xəbər nəşri",
+    "url": "https://thepaypers.com/payments/news/travelport-and-mastercard-complete-live-agentic-flight-booking"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "klarna-ai-concierge",
+   "date": "2026-11-17",
+   "co": "Klarna",
+   "type": "other",
+   "region": "global",
+   "cat": "E-cüzdan və tətbiq imkanları",
+   "ai": true,
+   "short": "Klarna şəxsi süni intellekt köməkçisi təqdim edib",
+   "title": "Klarna alış-veriş və gündəlik işlərdə kömək edən şəxsi süni intellekt köməkçisini təqdim edib",
+   "what": "Köməkçi rezervasiya edir, məktub cavabları hazırlayır, alış-verişdə kömək edir və ad günlərini xatırladır.",
+   "summary": "Klarna köməkçini rübün nəticələrini açıqladığı çıxışda elan edib. Xidmətlə mətn mesajı, WhatsApp və iMessage vasitəsilə yazışmaq olar. Köməkçi alışı özü tamamlamır: hər ödənişi insan təsdiqləməlidir, ödəniş Klarna üsulu və ya debet kartla aparılır. Xidmət hələlik gözləmə siyahısı ilə dəvət əsasında açılır, geniş istifadə tarixi açıqlanmayıb.",
+   "impact": "Tətbiqdə ödənişdən əlavə gündəlik işlərdə kömək edən köməkçi Birbank və M10 üçün istifadəçinin tətbiqə qayıtma sayını artıran istiqamət ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Banking Dive",
+    "type": "Xəbər nəşri",
+    "url": "https://www.bankingdive.com/news/klarna-launches-ai-concierge/875099/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "frasers-plus-virtual-visa",
+   "date": "2026-11-27",
+   "co": "Frasers Group və Visa",
+   "type": "other",
+   "region": "eu",
+   "cat": "Kartlar",
+   "short": "Frasers Plus virtual Visa kartı",
+   "title": "Frasers Group və Visa Böyük Britaniyada Frasers Plus virtual Visa kartını təqdim edib",
+   "what": "Kart ödənişi, hissə-hissə ödəniş və bal toplamanı bir hesabda birləşdirir; Apple Wallet və Google Wallet ilə də işləyir.",
+   "summary": "Müştərilər Visa qəbul edilən hər yerdə kartla ödəyib bal qazana bilir, balları Frasers qrupunun mağazalarında və tərəfdaşlarında istifadə edə bilir. Uyğun müştərilər kartı ayrıca müraciət etmədən Frasers Plus tətbiqində şərtləri qəbul etməklə aktivləşdirəcək. İlk mərhələnin 2027-ci ilin əvvəlində başlaması gözlənilir, yəni kart hələ istifadəyə verilməyib.",
+   "impact": "Kartı, hissə-hissə ödənişi və bal sistemini bir tətbiqdə birləşdirmək Birbank və M10 üçün oxşar təklif modeli baxımından izlənə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Paypers",
+    "type": "Xəbər nəşri",
+    "url": "https://thepaypers.com/payments/news/frasers-group-and-visa-launch-frasers-plus-virtual-visa-card"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "pine-labs-ai-assistants",
+   "date": "2026-11-27",
+   "co": "Pine Labs",
+   "type": "other",
+   "region": "apac",
+   "cat": "Satıcılar üçün xidmətlər",
+   "ai": true,
+   "short": "Pine Labs satıcılar üçün süni intellekt köməkçiləri",
+   "title": "Pine Labs Hindistanda kiçik satıcılar üçün iki süni intellekt köməkçisini təqdim edib",
+   "what": "Satıcı satış və ödəniş məlumatları barədə suallara cavab ala, reklam kampaniyasını təsdiq edərək işə sala bilir.",
+   "summary": "Pine Labs One tətbiqinə əlavə edilən “Guide” satış, ödəniş, qaytarma və hesablaşma məlumatlarını bir yerdə göstərir. “Marketer Agent” isə satıcının məqsədinə görə reklam kampaniyası hazırlayır və pul xərclənməzdən əvvəl təsdiq tələb edir. Xidmət Hindistanda milyonlarla satıcı üçün tədricən açılır.",
+   "impact": "Satıcılara ödəniş məlumatlarını sadə dildə izah edən köməkçi Birbank və M10 üçün satıcı xidmətlərini inkişaf etdirmək baxımından faydalı ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Paypers",
+    "type": "Xəbər nəşri",
+    "url": "https://thepaypers.com/payments/news/pine-labs-launches-guide-and-marketer-agent-ai-agents-for-smbs"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "remitly-global-card-domestic",
+   "date": "2026-11-04",
+   "co": "Remitly",
+   "type": "other",
+   "region": "na",
+   "cat": "Pul köçürmələri",
+   "short": "Remitly Global Card ABŞ-da pul göndərmə və tələb etmə",
+   "title": "Remitly Global Card-ı ABŞ-da bütün uyğun müştərilərə açıb və ölkə daxilində pul göndərmə və tələb etmə imkanı əlavə edib",
+   "what": "Müştərilər kartın balansından digər Global Card sahiblərinə pul göndərə və ya onlardan pul tələb edə bilir.",
+   "summary": "Pul mətn mesajı ilə də göndərilə bilir; tələb keçidini Global Card müştərisi olmayan şəxsə də göndərmək olar, o, qeydiyyatdan keçərək ödənişi tamamlayır. Kart əvvəl dəvət əsasında verilirdi, indi ABŞ-da bütün uyğun müştərilər üçün əlçatandır.",
+   "impact": "Kart daxilində pul göndərmə və tələb etmə imkanı Birbank və M10 üçün istifadəçilərin ayrıca tətbiqə ehtiyacını azaldan funksiya baxımından izlənə bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Remitly",
+    "type": "Şirkət açıqlaması",
+    "url": "https://ir.remitly.com/news-releases/news-release-details/remitly-global-card-expands-nationwide-adds-ability-send-and"
+   },
+   "status": "Təsdiqlənib"
   }
  ],
  "future": [
@@ -2176,6 +2279,21 @@ const DATA=
    "title": "Visa Payment Passkey xidməti qlobal miqyasda təqdim olunacaq",
    "what": "Adyen xidməti əvvəlcə Böyük Britaniyada işə salıb, qlobal yayımı 2027-ci il üçün planlaşdırır.",
    "url": "https://www.adyen.com/de_DE/presse-und-medien/adyen-visa-payment-passkey"
+  },
+  {
+   "when": "2027-ci ilin əvvəli",
+   "co": "Frasers Group və Visa",
+   "title": "Frasers Plus virtual Visa kartının ilk mərhələsi başlayacaq",
+   "what": "Kartın ilk mərhələsinin 2027-ci ilin əvvəlində başlaması gözlənilir.",
+   "url": "https://thepaypers.com/payments/news/frasers-group-and-visa-launch-frasers-plus-virtual-visa-card"
+  },
+  {
+   "when": "2026-cı il dekabrın 15-dək",
+   "d": "2026-12-15",
+   "co": "Pine Labs",
+   "title": "Pine Labs Hindistanda süni intellekt köməkçiləri mağazasını açacaq",
+   "what": "Şirkət ixtisaslaşmış köməkçilər üçün mağazanı Sinqapurda, Hindistanda isə 2026-cı il dekabrın 15-dək açmağı planlaşdırır.",
+   "url": "https://thepaypers.com/payments/news/pine-labs-launches-guide-and-marketer-agent-ai-agents-for-smbs"
   }
  ],
  "outside": [
@@ -2188,12 +2306,12 @@ const DATA=
   }
  ],
  "story": {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "trends": [
    {
     "cat": "E-cüzdan və tətbiq imkanları",
     "title": "Pul kisələri və bank tətbiqləri yeni xidmətlər əlavə edir",
-    "text": "Tətbiqlərdə ödənişlə yanaşı gündəlik imkanlar genişlənir. Starling səsli göstərişlə ödəniş hazırlamağa, PayPay ödəniş zamanı bank hesabından yalnız çatışmayan məbləği götürməyə, Venmo isə ortaq xərci çek əsasında bölməyə imkan verib. Birbank tətbiqindən kino bileti alınması üçün əməkdaşlıq elan edilib, Google Wallet isə ABŞ-da iPhone istifadəçiləri üçün əlçatan olub.",
+    "text": "Tətbiqlərdə ödənişlə yanaşı gündəlik imkanlar genişlənir. Starling səsli göstərişlə ödəniş hazırlamağa, PayPay ödəniş zamanı bank hesabından yalnız çatışmayan məbləği götürməyə, Venmo isə ortaq xərci çek əsasında bölməyə imkan verib. Birbank tətbiqindən kino bileti alınması üçün əməkdaşlıq elan edilib, Google Wallet isə ABŞ-da iPhone istifadəçiləri üçün əlçatan olub. Klarna isə rezervasiya və alış-verişdə kömək edən şəxsi süni intellekt köməkçisini gözləmə siyahısı ilə təqdim edib.",
     "url": "https://www.starlingbank.com/news/-talk-to-transact-starling-customers-can-use-their-voice-to-send-money"
    },
    {
@@ -2205,7 +2323,7 @@ const DATA=
    {
     "cat": "Kartlar",
     "title": "Kartlar müxtəlif müştəri qrupları üçün yenilənir",
-    "text": "Stripe podratçılara stablecoin balansını xərcləməyə imkan verən Deel kartını işə salıb. ABB biznes xərclərinə görə AZAL milləri toplayan kartlar buraxıb. Starling keşbekli biznes kredit kartı elan edib, Crédit Agricole isə Almaniyada hesaba bağlı Visa debet kartı təklif edir.",
+    "text": "Stripe podratçılara stablecoin balansını xərcləməyə imkan verən Deel kartını işə salıb. ABB biznes xərclərinə görə AZAL milləri toplayan kartlar buraxıb. Starling keşbekli biznes kredit kartı elan edib, Crédit Agricole Almaniyada hesaba bağlı Visa debet kartı təklif edir, Frasers Group və Visa isə Böyük Britaniyada bal və hissə-hissə ödənişi birləşdirən virtual kart təqdim edib.",
     "url": "https://stripe.com/newsroom/news/stripe-powers-new-deel-card-that-lets-contractors-spend-their-earnings-in-stablecoins-globally"
    }
   ],
