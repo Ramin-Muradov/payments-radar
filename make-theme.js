@@ -1,5 +1,6 @@
-// Builds korporativ.html: the same site in the corporate colours (red, dark grey, light grey).
-// index.html is not touched. Run again after any change to index.html:   node make-theme.js
+// Record of the move from the blue design to the corporate colours (2026-12-01).
+// index.html now has these colours; the blue version is in git history (commit f703f02).
+// On a page that is already recoloured this script does nothing.
 const fs = require("fs");
 const path = require("path");
 
@@ -34,6 +35,10 @@ const EXTRA = `
 
 const root = __dirname;
 let html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+if (!html.toUpperCase().includes("#1E6FE8")) {
+  console.log("index.html already has the corporate colours: nothing to do");
+  process.exit(0);
+}
 html = html.replace(/#[0-9a-fA-F]{6}(?![0-9a-zA-Z_-])/g, m => HEX[m.toUpperCase()] || m);
 // colours with an alpha suffix added by the script, e.g. "#1E6FE81F"
 html = html.replace(/#[0-9a-fA-F]{8}(?![0-9a-zA-Z_-])/g, m => (HEX[m.slice(0, 7).toUpperCase()] ? HEX[m.slice(0, 7).toUpperCase()] + m.slice(7) : m));
