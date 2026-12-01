@@ -515,6 +515,15 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
 /* korporativ */
 .btn.pri,.logo b,.slogan b{background:#FF0038}
 .grad{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#FF0038}
+/* benchmark: one plain table */
+#bmCard>h4{margin-bottom:12px}
+.bmt{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.5}
+.bmt th{background:#1E2938;color:#fff;font-size:12px;text-align:left;vertical-align:top;padding:10px 12px}
+.bmt td{border:1px solid var(--line);padding:12px;vertical-align:middle}
+.bmt td:first-child{font-weight:700;white-space:nowrap}
+.bmt td:last-child{white-space:nowrap}
+.bmt a{color:#D40030;font-weight:600}
+@media (max-width:700px){.bmt,.bmt tbody,.bmt tr,.bmt td{display:block;width:auto}.bmt thead{display:none}.bmt tr{border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden}.bmt td{border:0;border-bottom:1px solid var(--line);padding:8px 12px}.bmt td::before{content:attr(data-l);display:block;font-size:11px;font-weight:600;color:var(--muted)}}
 </style>
 </head>
 <body>
@@ -567,7 +576,7 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
         <div class="pc" id="regCard"><h4>Regionlar üzrə bölgü</h4><div class="globe-wrap"><div class="globe-box" id="globebox"><canvas id="globe" role="img" aria-label="Xəbərlərin regionlar üzrə bölgüsünü göstərən qlobus"></canvas><div class="gtip" id="gtip"></div><p class="note">Dairədəki rəqəm regiondakı xəbərlərin sayıdır. Qlobal xəbərlər xəritədə göstərilmir.</p></div><div class="ginfo" id="ginfo"></div></div><div class="gchips" id="gchips"></div></div>
         <div class="pc" id="catCard"><h4>Məhsul kateqoriyaları: kim nə üzərində işləyir?</h4><p class="sub">Son bir ayın xəbər sayı, şirkət növünə görə</p><div class="ct-leg" id="cleg"></div><div class="cbars" id="cats"></div></div>
         <div class="pc" id="azCard"><h4>Bazarımız: Azərbaycanda kart ödənişləri</h4><p class="sub" id="azsub"></p><div class="az-cols"><div><div class="az-kpi" id="azkpi"></div><div class="dd-bar"><div class="seg" id="azseg" role="group" aria-label="Göstərici"><button type="button" data-m="v" class="on" aria-pressed="true">Dövriyyə</button><button type="button" data-m="n" aria-pressed="false">Əməliyyat sayı</button><button type="button" data-m="s" aria-pressed="false">Nağdsız pay</button></div></div><div class="dd-plot" id="azplot"><svg id="azsvg" role="img"></svg><div class="dd-tip" id="aztip"></div></div><div class="az-leg" id="azleg"></div><p class="dd-ai az-key" id="azkey"></p></div><div><h5 class="az-h">Kart dövriyyəsinin hər 100 manatı hara gedir?</h5><div id="azhund"></div><p class="az-cav">Qeyd: <a href="https://uploads.cbar.az/assets/4b03440d5e80a48c2e7430c1f.pdf" target="_blank" rel="noopener">Mərkəzi Bankın 2025-ci il icmalına</a> görə, ölkə daxilində kartla nağdsız ödənişlərin 70,9%-i maliyyə xidmətlərinə (pul köçürməsi, kredit ödənişi və s.), yalnız 11,7%-i pərakəndə ticarətə aiddir. Yəni “internet ödənişi” təkcə onlayn alış-veriş deyil.</p><h5 class="az-h">Bir il ərzində nə dəyişib?</h5><table class="az-tab" id="aztab"></table><p class="dd-ai" id="azai"></p><p class="note" id="aznote"></p></div></div></div>
-        <div class="pc" id="bmCard"><h4>Benchmark: istiqamətlər üzrə dünya praktikası</h4><p class="sub">Başqa bazarlarda təsdiqlənmiş göstəricilər, Azərbaycandakı vəziyyət və süni intellektin təklifi. Ölkələr fərqli göstəriciləri ölçür, buna görə rəqəmlər birbaşa müqayisə edilməməlidir.</p><div class="seg" id="bmseg" role="group" aria-label="İstiqamət"></div><div id="bmbody"></div></div>
+        <div class="pc" id="bmCard"><h4>Benchmark</h4><table class="bmt"><thead><tr><th>Sub-vertikal</th><th>Metrika (KPI)</th><th>Qlobal/Regional Benchmark (Mənbə)</th><th>m10/Birbank Cari (nümunə)</th><th>Delta (Fərq)</th></tr></thead><tbody><tr><td data-l="Sub-vertikal">E-commerce</td><td data-l="Metrika (KPI)">Checkout Drop-off Rate (Tərk edilmiş səbət faizi)</td><td data-l="Qlobal/Regional Benchmark (Mənbə)">70,2% (<a href="https://baymard.com/lists/cart-abandonment-rate" target="_blank" rel="noopener">Baymard</a>: orta səbət tərketmə)</td><td data-l="m10/Birbank Cari (nümunə)">76%</td><td data-l="Delta (Fərq)">+5,8 bənd</td></tr><tr><td data-l="Sub-vertikal">QR Ödənişlər</td><td data-l="Metrika (KPI)">Aktiv istifadəçilər arası aylıq QR penetrasiyası</td><td data-l="Qlobal/Regional Benchmark (Mənbə)">93% (<a href="https://ir.kaspi.kz/media/4Q__FY_2025_Presentation.pdf" target="_blank" rel="noopener">Kaspi</a>, 2025 sonu: QR və kart ödənişləri)</td><td data-l="m10/Birbank Cari (nümunə)">15%</td><td data-l="Delta (Fərq)">-78 bənd</td></tr><tr><td data-l="Sub-vertikal">mPOS</td><td data-l="Metrika (KPI)">SME (KOB) Onboarding Time (Qoşulma müddəti)</td><td data-l="Qlobal/Regional Benchmark (Mənbə)">5 dəq. (<a href="https://guide.kaspi.kz/partner/ru/kaspi_pay/conditions/q1372" target="_blank" rel="noopener">Kaspi Pay</a>)</td><td data-l="m10/Birbank Cari (nümunə)">48 saat</td><td data-l="Delta (Fərq)">~ +48 saat</td></tr><tr><td data-l="Sub-vertikal">Köçürmələr</td><td data-l="Metrika (KPI)">Cross-bank A2A köçürmə dəqiqəbaşı həcmi (1 mln nəfərə)</td><td data-l="Qlobal/Regional Benchmark (Mənbə)">≈566 (Pix, Braziliya, 2024; <a href="https://data.bis.org/topics/CPMI_CT" target="_blank" rel="noopener">BIS</a>)</td><td data-l="m10/Birbank Cari (nümunə)">30</td><td data-l="Delta (Fərq)">≈19 dəfə az</td></tr></tbody></table></div>
         <div class="pc"><h4>Diqqət tələb edən yeniliklər</h4><p class="sub">Bir Ekosistem üçün yüksək əhəmiyyətli sayılanlar (süni intellektin qiymətləndirməsi)</p><ul class="prio" id="prio"></ul></div>
         <div class="pc" id="companies"><h4>Şirkətlər</h4><div class="cos" id="cos"></div><button type="button" class="more" id="coMore"></button></div>
         <div class="pc" id="newsCard"><div class="nhead"><h4>Xəbərlər</h4><button type="button" class="savedbtn" id="savedBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"/></svg>Saxlanılanlar <b data-savedn>0</b></button></div>
@@ -884,99 +893,6 @@ $("#azseg").addEventListener("click",e=>{const b=e.target.closest("button");if(!
 $("#azsvg").addEventListener("pointerleave",()=>$("#aztip").classList.remove("on"));
 let azWidth=0;new ResizeObserver(()=>{const w=$("#azplot").clientWidth;if(w&&w!==azWidth){azWidth=w;$("#aztip").classList.remove("on");drawAz()}}).observe($("#azplot"));
 renderAzText();drawAz();
-
-/* benchmarks by sub-vertical: every figure was read on the linked page */
-const RBA="https://www.rba.gov.au/publications/bulletin/2026/may/pdf/consumer-payment-behaviour-in-australia.pdf",
- BLIK="https://www.blik.com/en/blik-records-over-800-m-transactions-in-the-third-quarter",
- CBREV="https://uploads.cbar.az/assets/4b03440d5e80a48c2e7430c1f.pdf",CBSTAT="https://www.cbar.az/page-45/payment-system-indicators",
- ECB="https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html",
- UKF="https://www.ukfinance.org.uk/system/files/2026-08/PaymentMarketsReport_2026Summary.pdf",
- QRAZ="https://report.az/en/ict/azerbaijan-s-qr-payment-systems-to-be-integrated-with-foreign-platforms",
- FINDEX="https://www.worldbank.org/en/publication/globalfindex",BIS="https://data.bis.org/topics/CPMI_CT";
-const BENCH=[
- {k:"ecom",n:"E-ticarət",use:"Onlayn alışda kart məlumatını yazmadan telefon tətbiqi ilə ödəniş",
-  trend:"Onlayn ödənişlərdə telefon tətbiqləri və e-cüzdanlar getdikcə daha böyük yer tutur: Avstraliyada mobil tətbiqlərin payı üç ildə 37%-dən 46%-ə, Avrozonada e-cüzdan və tətbiqlərin payı isə iki ildə 26%-dən 29%-ə qalxıb.",
-  items:[
-   {v:"46%",t:"Avstraliyada onlayn ödənişlərin hər 100-dən 46-sı mobil tətbiq vasitəsilə aparılıb; 2022-ci ildə bu 37 idi. Hesab ödənişlərin sayı üzrədir, abunə kimi avtomatik ödənişlər daxil deyil.",m:"Avstraliya · 2025",src:"Avstraliya Ehtiyat Bankı",url:RBA},
-   {v:"29%",t:"Avrozonada onlayn ödənişlərin sayca 29%-i elektron pul kisəsi və mobil tətbiqlərlə edilib (2022-ci ildə 26%). Eyni dövrdə kartların payı 51%-dən 48%-ə düşüb.",m:"Avrozona · 2024",src:"Avropa Mərkəzi Bankı",url:ECB},
-   {v:"58%",t:"Böyük Britaniyada yetkinlərin 58%-i ayda ən azı bir dəfə telefon və ya ağıllı saatla ödəniş edib; 37,6 mln nəfər mobil pul kisəsinə qoşulub. Mağazadakı ödənişlər də daxildir.",m:"Böyük Britaniya · 2025",src:"UK Finance",url:UKF},
-   {v:"384,3 mln",t:"Polşada BLIK (bank tətbiqi ilə ödəniş sistemi) ilə onlayn mağazalarda üç ayda edilən ödənişlərin sayı; bir il əvvəlki dövrdən 10% çoxdur.",m:"Polşa · 2026, III rüb",src:"BLIK",url:BLIK}],
-  peer:{title:"Telefon və ya internetlə onlayn alış edənlər",what:"15 yaşdan yuxarı əhalinin payı, 2024-cü il sorğusu",unit:"%",
-   rows:[["Polşa",49.9],["Qazaxıstan",42.8],["Braziliya",41.7],["Türkiyə",41.6],["Gürcüstan",26.9],["Azərbaycan",12.1],["Özbəkistan",9.0]],
-   note:"Hər ölkədə eyni sual verilib. Azərbaycanda bu pay 2022-ci ildə 9,5% idi.",sources:[{n:"Dünya Bankı, Global Findex 2025",url:FINDEX}]},
-  az:[
-   {t:"2025-ci ildə kart əməliyyatlarında internet ödənişlərinin payı say üzrə 61,2%, məbləğ üzrə 58,9% olub.",src:"Mərkəzi Bankın icmalı",url:CBREV},
-   {t:"Bu, yalnız onlayn alış-veriş deyil: ölkə daxilində kartla nağdsız ödənişlərin 70,9%-i maliyyə xidmətlərinə (pul köçürməsi, kredit ödənişi və s.), 11,7%-i pərakəndə ticarətə aiddir.",src:"Mərkəzi Bankın icmalı",url:CBREV},
-   {t:"2025-ci ildə POS-terminallarda hər iki təmassız ödənişdən biri telefon və ya ağıllı saat kimi cihazla edilib.",src:"Mərkəzi Bankın icmalı",url:CBREV}],
-  ai:"onlayn pərakəndə alışlar ayrıca ölçülsün və Birbank ilə m10 vasitəsilə kart məlumatı yazmadan bir toxunuşla ödəniş onlayn mağazalarda genişləndirilsin. Dünya ilə birbaşa müqayisə üçün onlayn ödənişlərdə telefonla ödənişin payı daxildə hesablanıb izlənsin."},
- {k:"qr",n:"QR ödənişlər",use:"Kiçik biznesin POS aparatı olmadan dinamik QR ilə ödəniş qəbul etməsi",
-  trend:"Hər ödəniş üçün məbləği ilə birlikdə ayrıca yaradılan dinamik QR kod ticarətdə sürətlə yayılır: Braziliyada Pix əməliyyatlarının 40%-i belə kodla başladılır, halbuki 2021-ci ildə bu 5% idi.",
-  items:[
-   {v:"96%",t:"Braziliyada kiçik müəssisələrin 96%-i Pix ani ödəniş sistemi ilə ödəniş qəbul edir; sorğuya görə, təxminən hər 10 sahibkardan 6-sı üçün bu, əsas qəbul üsuludur.",m:"Braziliya · 2026",src:"Sebrae",url:"https://agenciasebrae.com.br/economia-e-politica/pix-e-a-principal-forma-de-pagamento-adotada-pelos-pequenos-negocios/"},
-   {v:"40%",t:"Pix əməliyyatlarının 40%-i dinamik QR kodla başladılıb. 2021-ci ildə bu göstərici cəmi 5% idi, yəni müştəri məbləği özü yazmır, kodu oxudur.",m:"Braziliya · 2025",src:"Braziliya Mərkəzi Bankı",url:"https://www.bcb.gov.br/content/estabilidadefinanceira/pix/relatorio_de_gestao_pix/relatorio_gestao_pix_2026.pdf"},
-   {v:"+71%",t:"İndoneziyanın milli QR sistemi QRIS-də əməliyyatlar bir ildə 71% artıb. Sistemin 71,9 mln istifadəçisi və 51,3 mln satıcısı var.",m:"İndoneziya · oktyabr 2026",src:"İndoneziya Bankı",url:"https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx"}],
-  peer:{title:"Mağazada kart və ya telefonla ödəyənlər",what:"15 yaşdan yuxarı əhalinin payı, 2024-cü il sorğusu",unit:"%",
-   rows:[["Polşa",76.2],["Qazaxıstan",69.5],["Braziliya",57.7],["Türkiyə",47.8],["Gürcüstan",47.1],["Özbəkistan",37.9],["Azərbaycan",34.0]],
-   note:"Yalnız QR üzrə ölkələrarası göstərici yoxdur: bu, mağazada kart və ya telefonla ödəyənlərin ümumi payıdır. Azərbaycanda 2022-ci ildə 16,5% idi.",sources:[{n:"Dünya Bankı, Global Findex 2025",url:FINDEX}]},
-  az:[
-   {t:"QR ödənişlərinin dövriyyəsi 22 mln manata çatıb (Mərkəzi Bankın nümayəndəsi, iyun 2026).",src:"Report",url:QRAZ},
-   {t:"Azərbaycan ərazisində QR kodla ödənişlər üçün vahid AZQR standartı 2025-ci ildə qüvvəyə minib.",src:"Mərkəzi Bankın icmalı",url:CBREV}],
-  ai:"kiçik satıcılara aparat tələb etməyən, telefonda dinamik QR ilə ödəniş qəbulu təklif edilsin və əvvəlcə bir neçə ticarət nöqtəsində sınaqdan keçirilsin. Müqayisə üçün QR ödənişlərində dinamik kodun payı daxildə ölçülsün."},
- {k:"mpos",n:"mPOS",use:"Kiçik sahibkarın smartfonunun ödəniş terminalı kimi işləməsi (SoftPOS, “Tap to Phone”)",
-  trend:"Satıcının telefonu ayrıca aparat olmadan ödəniş terminalına çevrilir və bu üsul sürətlə artır, amma ümumi terminallar içində payı hələ kiçikdir: İtaliyada 3,6 mln terminaldan 165 mini proqram əsaslıdır.",
-  items:[
-   {v:"3,5 mln",t:"Braziliyada 3,5 mln cihazda “Tap to Phone” (kartı telefona toxundurmaqla ödəniş qəbulu) aktivdir; 2026-cı ilin birinci yarısında əməliyyat sayı 165% artıb (Visa-nın açıqlaması).",m:"Braziliya · 2026",src:"Mobile Time",url:"https://www.mobiletime.com.br/noticias/26/11/2026/visa-esforcos-agenticos/"},
-   {v:"165 min",t:"İtaliyada 165 min proqram əsaslı terminal var, yəni ödəniş qəbulu ayrıca aparatla yox, proqramla işləyir. Ümumi POS-terminal sayı 3,6 mln-dur.",m:"İtaliya · 2025",src:"Politecnico di Milano",url:"https://www.osservatori.net/comunicato/innovative-payments/pagamenti-digitali-in-italia-mercato/"},
-   {v:"+200%",t:"Visa-ya görə, dünyada “Tap to Phone” istifadəsi bir ildə 200% artıb; bu üsuldan istifadə edən satıcıların təxminən 30%-i yeni kiçik müəssisələrdir.",m:"Dünya üzrə · mart 2025",src:"Visa",url:"https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21271.html"},
-   {v:"20 dəfə",t:"Özbəkistanda UZCARD kartları ilə SoftPOS (telefonda terminal) ödənişləri 20 dəfə artıb, həcmi 9 mlrd sumu keçib.",m:"Özbəkistan · 2025",src:"UZCARD",url:"https://api.uzcard.uz/en/?p=20872"}],
-  peer:{title:"1000 nəfərə düşən ödəniş terminalı",what:"POS-terminalların sayı, 2024-cü ilin sonu",unit:"",
-   rows:[["Braziliya",166.1],["İtaliya",56.5],["Türkiyə",39.4],["Böyük Britaniya",29.3],["Almaniya",14.3],["Azərbaycan",11.6]],
-   note:"Telefonda terminal ayrıca sayılmır: bu, bütün POS-terminallardır. Azərbaycanda 2026-cı ilin oktyabrında 13,2 olub.",
-   sources:[{n:"BIS, ödəniş statistikası",url:BIS},{n:"Mərkəzi Bank (Azərbaycan)",url:CBSTAT}]},
-  az:[
-   {t:"2026-cı ilin əvvəlinə POS-terminalların 99%-i təmassız ödənişi dəstəkləyib (cəmi 184,2 min terminal).",src:"Mərkəzi Bankın icmalı",url:CBREV},
-   {t:"POS-terminalların sayı 2025-ci ilin sentyabrında 161,9 min, 2026-cı ilin sentyabrında isə 135,2 min olub.",src:"Banker.az",url:"https://banker.az/az%C9%99rbaycanda-pos-terminallarin-sayi-bir-ild%C9%99-27-min%C9%99-yaxin-azalib/"},
-   {t:"Bu müddətdə say əvvəlcə artıb, 2026-cı ilin aprelində isə 184 mindən 160 minə düşüb: əsas səbəb dövriyyəsi olmayan mobil POS-terminalların istifadədən çıxarılmasıdır (Mərkəzi Bankın izahı).",src:"Muhasibat.az",url:"https://www.muhasibat.az/azerbaycanda-pos-terminallarin-sayi/"}],
-  ai:"təkcə terminal paylanması deyil, aktiv istifadə də izlənsin və kiçik satıcılara aparatsız SoftPOS və dinamik QR təklif edilsin. Müqayisə üçün telefonunu terminal kimi işlədən satıcıların sayı daxildə ölçülsün."},
- {k:"p2p",n:"Köçürmələr",use:"Kart nömrəsi və ya IBAN yazmadan telefon nömrəsi ilə pul köçürməsi",
-  trend:"Pul göndərəndə uzun hesab nömrəsi əvəzinə telefon nömrəsi, e-poçt kimi sadə “açar”lar üstünlük qazanır: Braziliyada şəxslərarası Pix köçürmələrinin 67,3%-i belə başladılır.",
-  items:[
-   {v:"67,3%",t:"Braziliyada şəxslərarası Pix köçürmələrinin 67,3%-i “açar”la (telefon, e-poçt, vergi nömrəsi və ya kod) başladılıb; rekvizitin əl ilə yazıldığı köçürmələrin payı bir ildə 20,2%-dən 15,4%-ə düşüb.",m:"Braziliya · oktyabr 2026",src:"Braziliya Mərkəzi Bankının açıq məlumatı",url:"https://dadosabertos.bcb.gov.br/dataset/pix"},
-   {v:"206,5 mln",t:"Polşada BLIK ilə üç ayda telefon nömrəsinə edilən köçürmələrin sayı; bir il əvvəlki dövrdən 11% çoxdur.",m:"Polşa · 2026, III rüb",src:"BLIK",url:BLIK},
-   {v:"50%",t:"Avstraliyada sorğu iştirakçılarının yarısı son bir ildə PayID-dən (telefon və ya e-poçtla köçürmə) istifadə edib; 2022-ci ildə bu 32% idi.",m:"Avstraliya · 2025",src:"Avstraliya Ehtiyat Bankı",url:RBA},
-   {v:"$1,2 trln",t:"ABŞ-da Zelle ilə e-poçt və ya mobil nömrəyə bir ildə göndərilən ümumi məbləğ; əvvəlki ildən 20% çoxdur.",m:"ABŞ · 2025",src:"Early Warning",url:"https://www.earlywarning.com/press-release/zelle-posts-20-growth-12-trillion-sent-far-outpacing-consumer-spending-and-cementing"}],
-  peer:{title:"Ölkə daxilində pul göndərəndə hesabdan istifadə edənlər",what:"Pul göndərən və ya alanlar içində payı, 2024-cü il sorğusu",unit:"%",
-   rows:[["Türkiyə",78.5],["Qazaxıstan",78.3],["Braziliya",75.4],["Gürcüstan",64.3],["Azərbaycan",57.3],["Polşa",57.1]],
-   note:"Qalanları nağd və ya başqa üsulla göndərib və ya alıb. Telefon nömrəsi ilə köçürmənin payı ayrıca ölçülmür.",sources:[{n:"Dünya Bankı, Global Findex 2025",url:FINDEX}]},
-  az:[
-   {t:"Ani Ödənişlər Sistemi mobil nömrə, FİN kodu, VÖEN və e-poçt ilə köçürməyə imkan verir.",src:"Mərkəzi Bank",url:"https://www.cbar.az/page-479/instant-payments-system-ips"},
-   {t:"2026-cı ilin sentyabrında sistemdə 28,7 mln ödəniş aparılıb (bir il əvvəl 1,4 mln), məbləği 2,13 mlrd manat olub. Telefon nömrəsi ilə köçürmələrin ayrıca sayı açıqlanmır.",src:"Mərkəzi Bankın statistikası",url:CBSTAT},
-   {t:"2025-ci ildə bank müştərilərinin hesabdan köçürmələrinin say üzrə 94,4%-i internet və mobil bankçılıq vasitəsilə aparılıb.",src:"Mərkəzi Bankın icmalı",url:CBREV}],
-  ai:"Birbank və m10-da köçürmə zamanı ilk seçim telefon kitabçasındakı kontakt olsun, telefon nömrəsi ilə köçürmələrin payı ölçülüb hədəf qoyulsun və dünya göstəriciləri ilə müqayisə edilsin."}];
-let bmKey=BENCH[0].k;
-const bmLink=(u,s)=>`<a href="${u}" target="_blank" rel="noopener">${s}</a>`;
-/* one measure, one unit, one year for every country: bar length is the value itself */
-const ORD={1:"ci",2:"ci",3:"cü",4:"cü",5:"ci",6:"cı",7:"ci",8:"ci"};
-const num=v=>v.toFixed(1).replace(".",",");
-function peerChart(p){const share=p.unit==="%",rows=p.rows.slice().sort((x,y)=>y[1]-x[1]),full=share?100:rows[0][1];
-  const at=rows.findIndex(r=>r[0]==="Azərbaycan"),az=rows[at][1],tr=rows.find(r=>r[0]==="Türkiyə")[1];
-  const gap=share?[`${num(Math.abs(tr-az))} bənd`,`Türkiyədən ${az<tr?"geridə":"irəlidə"} (faiz bəndi ilə)`]:[`${num(Math.max(tr,az)/Math.min(tr,az))} dəfə`,`Türkiyədən ${az<tr?"az":"çox"}`];
-  return `<div class="peer"><div class="peer-head"><b>${p.title}</b><span>${p.what}</span></div>
-  <div class="peer-sum"><span><strong>${num(az)}${p.unit}</strong>Azərbaycan</span><span><strong>${at+1}-${ORD[at+1]}</strong>${rows.length} ölkə arasında yer</span><span><strong>${gap[0]}</strong>${gap[1]}</span></div>
-  <ul class="peer-bars">${rows.map(([c,v])=>`<li class="${c==="Azərbaycan"?"me":""}"><span>${c}</span><i><em style="width:${(v/full*100).toFixed(2)}%"></em></i><b>${num(v)}${p.unit}</b></li>`).join("")}</ul>
-  <p class="peer-note">${p.note} Mənbə: ${p.sources.map(x=>bmLink(x.url,x.n)).join(" · ")}</p></div>`}
-function renderBench(){const b=BENCH.find(x=>x.k===bmKey);
-  $("#bmseg").innerHTML=BENCH.map(x=>`<button type="button" data-k="${x.k}" class="${x.k===bmKey?"on":""}" aria-pressed="${x.k===bmKey}">${x.n}</button>`).join("");
-  $("#bmbody").innerHTML=`<div class="bm-trend"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><div><small>AŞKARLANAN TREND</small><b>${b.trend}</b></div></div>
-  <div class="bm-use"><p><span>İstifadə ssenarisi</span><b>${b.use}</b></p></div>
-  <h5 class="bm-h">Azərbaycan başqa ölkələrlə müqayisədə</h5>
-  ${peerChart(b.peer)}
-  <h5 class="bm-h">Dünya praktikası: ətraflı</h5>
-  <div class="bm-grid">${b.items.map(i=>`<div class="bm-item"><b>${i.v}</b><p>${i.t}</p><small>${i.m}<br>${bmLink(i.url,i.src)}</small></div>`).join("")}</div>
-  <div class="bm-az"><h5>Azərbaycan üzrə digər faktlar</h5><ul>${b.az.map(a=>`<li>${a.t} ${bmLink(a.url,a.src)}</li>`).join("")}</ul></div>
-  <p class="dd-ai"><b>Süni intellektin təklifi:</b> ${b.ai}</p>`}
-$("#bmseg").addEventListener("click",e=>{const t=e.target.closest("button[data-k]");if(!t)return;bmKey=t.dataset.k;renderBench()});
-renderBench();
 
 /* what deserves attention */
 $("#prio").innerHTML=items.filter(i=>i.level==="Yüksək").slice(0,6).map(i=>`<li><span class="badge" style="background:${TYPE[i.type].c}1F;color:${TYPE[i.type].c}">${TYPE[i.type].one}</span><b>${i.title}</b><small>${i.co} · ${RG[i.region]} · ${fd(i.date)}</small><p>${i.impact}</p><a href="${i.source.url}" target="_blank" rel="noopener">Mənbəyə baxın</a></li>`).join("");
