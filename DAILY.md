@@ -20,7 +20,7 @@ Böyük və ya kiçik **istənilən** bank, e-cüzdan və ödəniş şirkətinin
 3. İngilis dili ilə kifayətlənməyin: rus, türk, Azərbaycan, ispan, portuqal və lazım olduqda digər dillərdə də axtarın.
 4. Ödəniş nəşrlərinin son xəbərlər səhifələrinə baxın (məsələn, The Paypers, PYMNTS, Finextra, FinTech Futures, Payments Dive; siyahı məhdudlaşdırıcı deyil).
 5. Press-reliz yayım xidmətlərinin maliyyə texnologiyaları bölmələrinə baxın (Business Wire, PR Newswire, GlobeNewswire).
-6. Birbank və M10 üçün yaxın bazarlardakı (Azərbaycan, Gürcüstan, Qazaxıstan, Özbəkistan, Türkiyə) bank və cüzdanları ayrıca yoxlayın.
+6. Birbank və m10 üçün yaxın bazarlardakı (Azərbaycan, Gürcüstan, Qazaxıstan, Özbəkistan, Türkiyə) bank və cüzdanları ayrıca yoxlayın.
 7. `COVERAGE.md` faylındakı aparıcı şirkətlərin **hər birini** yoxlayın (bir axtarışda 4–6 ad). Siyahı məhdudiyyət deyil. Aparıcı şirkətlərin son bir aydakı bütün uyğun yenilikləri sayta düşməlidir.
 
 Dövr: hər işə düşmədə **son bir ayın hamısı** axtarılır. Saytda artıq olan xəbəri yenidən açıb oxumayın, yalnız yeni tapılanları oxuyun.
@@ -38,7 +38,7 @@ Az sayda xəbər tapıldığı kateqoriya və regionları axtarmağa daha çox v
 - Bankların, e-cüzdanların və ödəniş şirkətlərinin **yeni funksiyası, məhsulu və ya layihəsi**. Elan edilmiş əməkdaşlıqlar, sınaqlar və tezliklə açılacaq xidmətlər də daxildir; hələ istifadəyə verilməyibsə, mətndə bu açıq yazılır.
 - Daxil edilmir: tənzimləyici və mərkəzi bank qərarları, şayiələr, rəy yazıları, proqnozlar, maliyyə hesabatları, təyinatlar, ödənişli reklam yazıları.
 - Eyni hadisə yalnız bir dəfə yazılır.
-- **Öz şirkətlərimiz daxil edilmir:** Birbank və M10 Bir Ekosistemin şirkətləridir. Onların xəbərləri və planları əlavə edilmir, sayt yalnız başqa şirkətlərin yeniliklərini göstərir. Əvvəl yazılmış qeydlər silinmir, səhifə onları özü gizlədir. “Əsas istiqamətlər” və təklif mətnlərində də onların xəbərlərinə istinad edilmir.
+- **Öz şirkətlərimiz daxil edilmir:** Birbank və m10 Bir Ekosistemin şirkətləridir. Onların xəbərləri və planları əlavə edilmir, sayt yalnız başqa şirkətlərin yeniliklərini göstərir. Əvvəl yazılmış qeydlər silinmir, səhifə onları özü gizlədir. “Əsas istiqamətlər” və təklif mətnlərində də onların xəbərlərinə istinad edilmir.
 - Yenilik ödənişlə birbaşa bağlı olmalıdır. Yalnız sərmayə məhsulları, səyahət üstünlükləri və ya loyallıq xalları barədə xəbərlər daxil edilmir.
 
 ## 4. Mənbə və yoxlama
@@ -62,16 +62,17 @@ Mövcud xəbərlərin formatı eynilə saxlanılır: `id, date, co, type, region
 - `region`: `cis`, `tme`, `apac`, `eu`, `na`, `latam`, `af` və ya `global`.
 - `cat`: “Mağazada QR kod və telefonla ödəniş”, “Onlayn ödəniş”, “E-cüzdan və tətbiq imkanları”, “Kartlar”, “Rəqəmsal valyutalar”, “Şirkətlərin ödənişləri”, “Pul köçürmələri”, “Satıcılar üçün xidmətlər”, “Təhlükəsizlik xidmətləri”.
 - `ai: true` yalnız xəbər süni intellektlə bağlı olduqda yazılır, əks halda bu sahə yazılmır.
-- `level`: `Yüksək`, `Orta` və ya `İzləmə`. `Yüksək` yalnız Birbank və M10 üçün birbaşa əhəmiyyətli xəbərlərə verilir.
+- `level`: `Yüksək`, `Orta` və ya `İzləmə`. `Yüksək` yalnız Birbank və m10 üçün birbaşa əhəmiyyətli xəbərlərə verilir.
 - `source.type`: `Şirkət açıqlaması`, `Şirkətin bloqu`, `Xəbər nəşri` və ya `Press-reliz`.
 - `status`: `Təsdiqlənib`.
 
 ## 6. Dil
 
 - Rəsmi, sadə və səhvsiz Azərbaycan dili. Oxucu texniki mütəxəssis deyil.
+- Brendin adı həmişə kiçik hərflə yazılır: “m10” (cümlənin əvvəlində və başlıqda da).
 - “AI” yazılmır, “süni intellekt” yazılır. “Agent”, “pilot”, “token”, “payout” kimi sözlər işlədilmir.
 - Başlıq tam cümlədir, xəbər “-ib” zamanında yazılır, ay adları tam yazılır.
-- `impact` süni intellektin təklifidir. Birbank və M10 haqqında yoxlanılmamış fakt yazılmır. Heç yerdə insanın yoxladığı iddia edilmir.
+- `impact` süni intellektin təklifidir. Birbank və m10 haqqında yoxlanılmamış fakt yazılmır. Heç yerdə insanın yoxladığı iddia edilmir.
 - Bitirməzdən əvvəl yeni mətnləri ayrıca bir dəfə orfoqrafiya və üslub baxımından yoxlayın.
 
 ## 7. Tarixlər və planlar

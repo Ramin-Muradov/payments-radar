@@ -56,6 +56,7 @@ try {
 const walk = (value, at) => {
   if (typeof value === "string") {
     if (/[<>]/.test(value)) fail(at + ": “<” və “>” işarələri olmaz");
+    if (/\bM10\b/.test(value) && !at.endsWith(".url")) fail(at + ": brendin adı kiçik hərflə yazılır: m10");
     if (value.length > 1500) fail(at + ": mətn həddən artıq uzundur");
   } else if (value && typeof value === "object") for (const key of Object.keys(value)) walk(value[key], at + "." + key);
 };

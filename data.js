@@ -19,7 +19,7 @@ const DATA=
    "title": "Adyen Visa Payment Passkey xidmətini Böyük Britaniyada onlayn ödənişlərin təsdiqi üçün təqdim edib",
    "what": "Adyen Authenticate modulu vasitəsilə alıcılar onlayn ödənişi telefonun barmaq izi və ya üz tanıma kimi kilid açma üsulu ilə təsdiqləyə biləcək.",
    "summary": "Adyen Visa Payment Passkey xidmətini Adyen Uplift paketinin Authenticate modulu üzərindən təqdim edib. Kartı verən bank şəxsiyyəti təsdiqlədikdən və alıcı parol açarı yaratdıqdan sonra növbəti uyğun ödənişlər cihazın kilid açma üsulu ilə təsdiqlənir. Xidmət əvvəlcə Böyük Britaniyada işə düşür, əlavə təkmilləşdirmələr və qlobal yayım 2027-ci il üçün planlaşdırılır.",
-   "impact": "Birbank və M10 üçün onlayn ödənişlərdə birdəfəlik kod əvəzinə cihazın kilid açma üsulundan istifadənin nəzərdən keçirilməsi faydalı ola bilər.",
+   "impact": "Birbank və m10 üçün onlayn ödənişlərdə birdəfəlik kod əvəzinə cihazın kilid açma üsulundan istifadənin nəzərdən keçirilməsi faydalı ola bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Adyen",
@@ -39,7 +39,7 @@ const DATA=
    "title": "Checkout.com Visa Payment Passkey xidmətini Böyük Britaniya və Avropadakı seçilmiş satıcılar üçün işə salıb",
    "what": "Alıcılar onlayn ödənişi birdəfəlik kod əvəzinə telefonun barmaq izi və ya üz tanıma kimi kilid açma üsulu ilə təsdiqləyə bilirlər.",
    "summary": "Checkout.com Visa Payment Passkey xidmətinin işə düşdüyünü açıqlayıb. Yayım mərhələlərlə aparılır və ilk olaraq Böyük Britaniya və Avropada seçilmiş satıcılarla başlayır. Satıcılar xidmətdən Checkout.com-un mövcud autentifikasiya infrastrukturu vasitəsilə yeni ödəniş səhifəsi qurmadan istifadə edə bilir, parol açarı mümkün olmadıqda isə mövcud təsdiq üsulları işlədilir.",
-   "impact": "Onlayn ödənişlərdə təsdiq mərhələsinin sadələşdirilməsi Birbank və M10 üçün istifadəçi rahatlığı baxımından izlənilə bilər.",
+   "impact": "Onlayn ödənişlərdə təsdiq mərhələsinin sadələşdirilməsi Birbank və m10 üçün istifadəçi rahatlığı baxımından izlənilə bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Checkout.com",
@@ -59,7 +59,7 @@ const DATA=
    "title": "Thunes və UnionPay International Çinin materik hissəsindəki UnionPay kartlarına ani və yüksək limitli köçürmələri işə salıb",
    "what": "Thunes şəbəkəsinin üzvləri tək proqram interfeysi vasitəsilə Çindəki UnionPay kartlarına ani köçürmə göndərə bilirlər.",
    "summary": "Thunes və UnionPay International ittifaqı genişləndirərək Çinin materik hissəsindəki UnionPay kartlarına ani ölkələrarası köçürmələri təqdim edib. Hər alıcı kart sahibinə gündə 10 000 ABŞ dollarına qədər köçürmək mümkündür, xidmət 79 Çin bankının kart sahiblərini əhatə edir. Genişlənmə üçün hədəf istiqamətlər sırasında Afrika, Avstraliya, İndoneziya, Yeni Zelandiya, Tailand və ABŞ göstərilib.",
-   "impact": "Kart nömrəsinə ani ölkələrarası köçürmə modeli Birbank və M10 üçün pul köçürmələri xidmətlərinin inkişafında nümunə ola bilər.",
+   "impact": "Kart nömrəsinə ani ölkələrarası köçürmə modeli Birbank və m10 üçün pul köçürmələri xidmətlərinin inkişafında nümunə ola bilər.",
    "level": "İzləmə",
    "source": {
     "name": "The Paypers",
@@ -79,7 +79,7 @@ const DATA=
    "title": "Stripe Samsung Wallet-in yeni stablecoin hesabında USDC alışını təmin edib",
    "what": "Samsung Wallet istifadəçiləri Stripe Crypto Onramp vasitəsilə Samsung Pay, kart və ya ACH ilə USDC ala bilirlər.",
    "summary": "Stripe-ın Crypto Onramp xidməti Samsung Wallet-in yeni Stablecoin Account bölməsində stablecoin alışını təmin edib. Alıcılar USDC-ni Samsung Pay, kredit və debet kartları və ya ACH ilə ala bilir, şəxsiyyətin təsdiqi, qaydalara uyğunluq və fırıldaqçılığın qarşısının alınması Stripe tərəfindən həyata keçirilir. Xidmət ABŞ-da uyğun istifadəçilər üçün nəzərdə tutulub və Samsung Pay Crypto Onramp işlədən şirkətlər üçün də əlçatan olub.",
-   "impact": "Mobil cüzdanda stablecoin alışı imkanı Birbank və M10 üçün rəqəmsal aktivlərə yanaşmanın izlənməsi baxımından maraqlı ola bilər.",
+   "impact": "Mobil cüzdanda stablecoin alışı imkanı Birbank və m10 üçün rəqəmsal aktivlərə yanaşmanın izlənməsi baxımından maraqlı ola bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Stripe",
@@ -99,7 +99,7 @@ const DATA=
    "title": "Stripe və HSBC UK Böyük Britaniyada kiçik bizneslər üçün telefonla təmassız ödəniş qəbulunu təqdim edib",
    "what": "HSBC UK-un uyğun kiçik biznes müştəriləri ayrıca kart terminalı olmadan telefonla təmassız ödəniş qəbul edə bilirlər.",
    "summary": "HSBC UK Stripe-ın ödəniş infrastrukturu ilə Tap to Pay xidmətini təqdim edib. Uyğun biznes müştərilər xidməti HSBC Business Banking tətbiqində qura bilir və uyğun smartfonla dəstəklənən təmassız ödənişləri qəbul edir. Xidmət Böyük Britaniyada uyğun kiçik biznes müştərilər üçün nəzərdə tutulub.",
-   "impact": "Bank tətbiqi içində telefonla ödəniş qəbulu Birbank və M10 üçün sahibkarlara yönəlmiş xidmətlər baxımından nümunə ola bilər.",
+   "impact": "Bank tətbiqi içində telefonla ödəniş qəbulu Birbank və m10 üçün sahibkarlara yönəlmiş xidmətlər baxımından nümunə ola bilər.",
    "level": "Orta",
    "source": {
     "name": "Stripe",
@@ -119,7 +119,7 @@ const DATA=
    "title": "Wise ABŞ müştərilərinə dollar balansı üzərində gəlir əldə etmək üçün Wise Interest və Stocks məhsullarını təqdim edib",
    "what": "ABŞ müştəriləri mövcud dollar balansından başlayaraq pul bazarı fonduna və S&P 500 indeks fonduna sərmayə qoya bilirlər.",
    "summary": "Wise ilk dəfə ABŞ broker-diler lisenziyasından istifadə edərək Wise Interest və Stocks məhsullarını təqdim edib. Wise Interest balansı dövlət təminatlı aktivlərə yatıran pul bazarı fonduna yönəldir, Stocks isə S&P 500 indeks fonduna sərmayə imkanı verir. Müştərilər məhsulları öz seçimi ilə aktivləşdirir və eyni balansdan pul göndərmək və xərcləmək imkanını saxlayır, gəlir isə zəmanətli deyil.",
-   "impact": "Balans üzərində gəlir imkanı Birbank və M10 üçün e-cüzdan xidmətlərinin zənginləşdirilməsi baxımından izlənilə bilər.",
+   "impact": "Balans üzərində gəlir imkanı Birbank və m10 üçün e-cüzdan xidmətlərinin zənginləşdirilməsi baxımından izlənilə bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Wise",
@@ -139,7 +139,7 @@ const DATA=
    "title": "American Express Kanadada illik haqqı olmayan Marriott Bonvoy Bright kartını elan edib",
    "what": "Yeni kart 2027-ci il fevralın 9-dan istifadəyə veriləcək, mövcud Marriott Bonvoy kartlarının imkanları isə yenilənəcək.",
    "summary": "American Express Kanada üçün illik haqqı olmayan Marriott Bonvoy Bright kartını elan edib, kart hələ istifadəyə verilməyib və 2027-ci il fevralın 9-da təqdim olunacaq. Yeni kart iştirakçı otellərdə 3 qat, uyğun restoran xərclərində 2 qat bonus xal qazandırır və Silver Elite statusunu pulsuz verir. Mövcud Marriott Bonvoy kartlarında da imkanlar genişlənir, fərdi kartın illik haqqı 120 dollardan 150 dollara qalxacaq.",
-   "impact": "Tərəfdaş brendlə birgə kart və bonus proqramı modeli Birbank və M10 üçün kart təkliflərinin hazırlanmasında nümunə ola bilər.",
+   "impact": "Tərəfdaş brendlə birgə kart və bonus proqramı modeli Birbank və m10 üçün kart təkliflərinin hazırlanmasında nümunə ola bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Cantech Letter (Amex Canada press-relizi)",
@@ -159,7 +159,7 @@ const DATA=
    "title": "American Express və Resy restoranda ödəniş edən kart sahiblərinə əlavə Membership Rewards xalları verən Resy Rewards proqramını təqdim edib",
    "what": "ABŞ-da uyğun Amex kartı sahibləri iOS üçün Resy tətbiqində Resy Rewards vasitəsilə rezervasiya edib iştirakçı restoranda ödəniş etdikdə hər dollara 4 əlavə xal qazanırlar; proqram əvvəlcə Nyu-Yorkda başlayır.",
    "summary": "Resy Rewards proqramı ilə uyğun Amex kartı sahibləri Resy iOS tətbiqində Rewards bölməsi vasitəsilə rezervasiya edib hesabı qeydiyyatdan keçmiş kartla ödədikdə hər uyğun dollara 4 əlavə xal qazanır. Proqram əvvəlcə Nyu-Yorkda başlayıb, 2027-ci ildə ABŞ-ın digər şəhərlərinə yayılacaq. Xal limiti və şərtlər tətbiq olunur.",
-   "impact": "Kart və restoran tətbiqi arasında bonus əlaqəsi Birbank və M10 üçün tərəfdaş bonus proqramlarının hazırlanmasına nümunə ola bilər.",
+   "impact": "Kart və restoran tətbiqi arasında bonus əlaqəsi Birbank və m10 üçün tərəfdaş bonus proqramlarının hazırlanmasına nümunə ola bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Resy və American Express-in press-relizi (Business Wire, Finviz)",
@@ -179,7 +179,7 @@ const DATA=
    "title": "Stripe Deel platformasının podratçılara stablecoin balansını xərcləməyə imkan verən kartını təmin edib",
    "what": "Deel podratçıları öz gəlirlərini stablecoin balansında saxlayıb Visa ödəniş kartı ilə dünyanın hər yerində xərcləyə bilirlər.",
    "summary": "Stripe Issuing kart funksiyasını, Bridge isə Deel-in yaratdığı DLUSD stablecoin-ini təmin edir, pul kisəsini Privy idarə edir. Kart Latın Amerikası, Karib hövzəsi və Afrikada 26 bazarda əlçatandır və 1,5 faizə qədər keşbek verir. Kart Lead Bank tərəfindən buraxılan ön ödənişli Visa debet kartıdır, Deel isə bank deyil, maliyyə texnologiyası platformasıdır.",
-   "impact": "Stablecoin balansını kartla xərcləmək modeli Birbank və M10 üçün rəqəmsal valyuta ilə gündəlik ödəniş imkanlarının izlənməsi baxımından maraqlı ola bilər.",
+   "impact": "Stablecoin balansını kartla xərcləmək modeli Birbank və m10 üçün rəqəmsal valyuta ilə gündəlik ödəniş imkanlarının izlənməsi baxımından maraqlı ola bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Stripe",
@@ -1000,7 +1000,7 @@ const DATA=
    "title": "Klarna və Visa satıcılara Klarna ödəniş seçimini əlavə inteqrasiyasız təklif etmək imkanı yaradıb",
    "what": "Visa Acceptance Platform-dan istifadə edən satıcılar ABŞ, Kanada, Böyük Britaniya və Avropada kassada Klarna-nı təklif edə bilir.",
    "summary": "Satıcılar tam ödəniş, faizsiz hissə-hissə ödəniş və daha uzunmüddətli maliyyələşdirmə seçimlərini təklif edə bilir. Şirkətlərin məlumatına görə, ayrıca inteqrasiya qurmaq və ya saxlamaq tələb olunmur.",
-   "impact": "Hissə-hissə ödənişin ödəniş platformasına birbaşa daxil edilməsi satıcılar üçün bu seçimi tətbiq etməyi asanlaşdırır. Bu, Birbank və M10 üçün oxşar tərəfdaşlıq modeli baxımından izlənə bilər.",
+   "impact": "Hissə-hissə ödənişin ödəniş platformasına birbaşa daxil edilməsi satıcılar üçün bu seçimi tətbiq etməyi asanlaşdırır. Bu, Birbank və m10 üçün oxşar tərəfdaşlıq modeli baxımından izlənə bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Digital Transactions",
@@ -1062,7 +1062,7 @@ const DATA=
    "title": "Visa Direct xidmətində stablecoin ilə pul köçürməsi sınaq mərhələsindən real istifadəyə keçib",
    "what": "Visa-nın pul köçürmə xidməti stablecoin ilə işləməyə başlayıb: şirkətlər ölkələrarası ödənişlər üçün vəsaiti USDC stablecoin-i vasitəsilə, əvvəlcədən və demək olar ki, dərhal yerləşdirə bilirlər.",
    "summary": "Bu imkanı ilk olaraq Visa Direct-in tərəfdaşı Inyo Global tətbiq edib. Inyo pul köçürmə şirkətləri, fintex şirkətləri və banklarla əməkdaşlıq edir; onun platforması 180-dən çox ölkəyə yerli və beynəlxalq ödənişlər göndərir. Əvvəllər vəsaiti yalnız standart maliyyələşdirmə saatları çərçivəsində yerləşdirmək mümkün idi. Xidmətin əlçatanlığı müştərinin tələblərə uyğunluğundan və ölkədən asılıdır.",
-   "impact": "Stablecoin vasitəsilə ölkələrarası köçürmələr gələcəkdə Birbank və M10 üçün tərəfdaşlıq imkanı yarada bilər. Bu sahə tənzimləmə baxımından da diqqətdə saxlanılmalıdır.",
+   "impact": "Stablecoin vasitəsilə ölkələrarası köçürmələr gələcəkdə Birbank və m10 üçün tərəfdaşlıq imkanı yarada bilər. Bu sahə tənzimləmə baxımından da diqqətdə saxlanılmalıdır.",
    "level": "Orta",
    "source": {
     "name": "Visa-nın xəbər mərkəzi",
@@ -1143,7 +1143,7 @@ const DATA=
    "title": "Mastercard rəqəmsal pul kisələrinin qarşılıqlı işləməsi üçün “Wallet Pay” xidmətini istifadəyə verib",
    "what": "“Wallet Pay” müxtəlif ölkələrin rəqəmsal pul kisələrinin (telefondakı ödəniş tətbiqlərinin) təmassız ödənişdə, QR kodla və internetdə eyni qaydada işləməsinə imkan yaradır.",
    "summary": "Tərəfdaşlar arasında Alipay+ və ona qoşulmuş pul kisələri (AlipayHK, GCash, KakaoPay, TrueMoney), həmçinin Mercado Pago, MTN və TenPay Global var. Mastercard-ın açıqlamasına görə, dünyada 4,3 milyarddan çox insan rəqəmsal pul kisəsindən istifadə edir və 2030-cu ilədək bu göstəricinin 6 milyardı keçəcəyi gözlənilir.",
-   "impact": "M10 kimi pul kisəsi tətbiqləri üçün başqa ölkələrin pul kisələri ilə qarşılıqlı işləmək gələcək inkişaf istiqaməti ola bilər.",
+   "impact": "m10 kimi pul kisəsi tətbiqləri üçün başqa ölkələrin pul kisələri ilə qarşılıqlı işləmək gələcək inkişaf istiqaməti ola bilər.",
    "level": "Yüksək",
    "source": {
     "name": "Mastercard-ın investor səhifəsi",
@@ -1223,7 +1223,7 @@ const DATA=
    "title": "PayPal əməkdaşlara maaşlarını birbaşa PayPal hesabına yönəltmək imkanı verib",
    "what": "Workday sistemindən istifadə edən ABŞ şirkətlərinin əməkdaşları maaşlarını PayPal hesabına yönəldə bilərlər. Vəsait hesaba iki günədək daha tez daxil ola bilər.",
    "summary": "Xidmət artıq aktivdir və işəgötürən üçün əlavə xərc yaratmır. PayPal Debit Mastercard kartı ilə seçilmiş kateqoriyada ayda 1000 dollaradək xərcin 5%-i geri qaytarılır.",
-   "impact": "Maaşın rəqəmsal pul kisəsinə köçürülməsi M10 üçün korporativ müştərilərlə əməkdaşlıq ideyası ola bilər.",
+   "impact": "Maaşın rəqəmsal pul kisəsinə köçürülməsi m10 üçün korporativ müştərilərlə əməkdaşlıq ideyası ola bilər.",
    "level": "Orta",
    "source": {
     "name": "PayPal-ın xəbər mərkəzi",
@@ -1243,7 +1243,7 @@ const DATA=
    "title": "Venmo çeki skan edərək ortaq hesabı məhsullar üzrə bölmək imkanı yaradıb",
    "what": "İstifadəçi çekin fotosunu çəkir və ya yükləyir, hər məhsulu müvafiq şəxsə təyin edir. Venmo vergi və xidmət haqqını hesablayaraq ödəniş sorğularını göndərir.",
    "summary": "Funksiya mərhələlərlə istifadəyə verilir; onun yaxın həftələrdə hamı üçün əlçatan olacağı bildirilir.",
-   "impact": "Dostlar arasında hesabın bölüşdürülməsi gündəlik ehtiyacdır. Bu, M10 üçün sadə və faydalı funksiya ideyasıdır.",
+   "impact": "Dostlar arasında hesabın bölüşdürülməsi gündəlik ehtiyacdır. Bu, m10 üçün sadə və faydalı funksiya ideyasıdır.",
    "level": "Orta",
    "source": {
     "name": "PayPal-ın xəbər mərkəzi",
@@ -1323,7 +1323,7 @@ const DATA=
    "title": "Tencent xarici turistlərin Çində öz pul kisələrindən istifadə imkanlarını genişləndirib",
    "what": "Çinə səfər edən turistlər öz ölkələrinin pul kisəsi tətbiqindən çıxmadan yemək sifariş edə, taksi çağıra, təyyarə və qatar bileti ala bilirlər (“Pay in China 2.0”).",
    "summary": "Tencent-in ödəniş xidməti Weixin Pay 16 ölkə və regiondan 60-dan çox xarici pul kisəsi ilə əlaqələndirilib. Şirkətin məlumatına görə, Vyetnamın MoMo pul kisəsinin Çinə səfər edən istifadəçiləri üzrə gündəlik əməliyyatlar orta hesabla 290% artıb. Tencent, həmçinin Mastercard və UnionPay International ilə anlaşma memorandumu imzalayıb. Mənbə ödənişli press-relizdir, rəqəmlər şirkətin öz açıqlamasına əsaslanır.",
-   "impact": "Səyahət edən müştərilər baxımından pul kisələrinin ölkələrarası işləməsi M10 üçün uzunmüddətli ideya ola bilər.",
+   "impact": "Səyahət edən müştərilər baxımından pul kisələrinin ölkələrarası işləməsi m10 üçün uzunmüddətli ideya ola bilər.",
    "level": "Orta",
    "source": {
     "name": "PR Newswire (Yahoo Finance, ödənişli press-reliz)",
@@ -1344,7 +1344,7 @@ const DATA=
    "title": "Hindistanın UPI sistemində təmassız ödəniş və süni intellekt dəstəyi istifadəyə verilib",
    "what": "Hindistanın ani ödəniş sistemi UPI-ni idarə edən NPCI iki yenilik təqdim edib: telefonu terminala yaxınlaşdırmaqla ödəniş və süni intellekt əsaslı dəstək xidməti (MyUPI).",
    "summary": "Telefonla ödəniş üçün mobil internet tələb olunmur, terminalın bağlantısından istifadə edilir. Kiçik məbləğlərdə PIN kodu daxil etmək lazım deyil. MyUPI bütün banklar və tətbiqlər üzrə UPI əməliyyatlarını və avtomatik ödəniş icazələrini bir yerdə göstərir, şübhəli hallarda hesabdan vəsait silinməsinin dayandırılmasını istəməyə imkan verir və uyğun əməliyyatlarda vəsaiti avtomatik geri qaytarır.",
-   "impact": "Bu addım Azərbaycanın Ani Ödənişlər Sistemi (AÖS) üçün oxşar köməkçi və təhlükəsizlik alətlərinə nümunə ola bilər. Bu, Birbank və M10 üçün də birbaşa müqayisə imkanı yaradır.",
+   "impact": "Bu addım Azərbaycanın Ani Ödənişlər Sistemi (AÖS) üçün oxşar köməkçi və təhlükəsizlik alətlərinə nümunə ola bilər. Bu, Birbank və m10 üçün də birbaşa müqayisə imkanı yaradır.",
    "level": "Yüksək",
    "source": {
     "name": "The Paypers (ödəniş sahəsi üzrə nəşr)",
@@ -1464,7 +1464,7 @@ const DATA=
    "title": "ABB onlayn alışlarda kart məlumatı daxil etmədən ödəniş üçün “ABB Pay”i istifadəyə verib",
    "what": "Müştərilər onlayn mağazalarda kart məlumatlarını yenidən daxil etmədən ABB tətbiqi vasitəsilə ödəniş edə bilirlər.",
    "summary": "Xidmət Payriff vasitəsilə 20-dən çox onlayn mağazada işləyir. Ödənişi tətbiqdə dinamik QR kodu skan etməklə, tətbiq keçidi ilə və ya bildirişlə təsdiqləmək olar. Xidmətin digər fintex şirkətlərində də tətbiq ediləcəyi bildirilir.",
-   "impact": "Bu, yerli rəqibin birbaşa addımıdır. M10 və Birbank üçün onlayn ödəniş təcrübəsini müqayisə etmək vacibdir.",
+   "impact": "Bu, yerli rəqibin birbaşa addımıdır. m10 və Birbank üçün onlayn ödəniş təcrübəsini müqayisə etmək vacibdir.",
    "level": "Yüksək",
    "source": {
     "name": "Banker.az",
@@ -1525,7 +1525,7 @@ const DATA=
    "title": "Abu Dhabi Islamic Bank Visa Direct vasitəsilə Misirə real vaxt rejimində köçürmə imkanı yaradıb",
    "what": "Müştərilər ADIB tətbiqindən Misir funtu ilə Misirdəki bank hesablarına istənilən vaxt pul göndərə bilirlər.",
    "summary": "Köçürmələr istirahət və bayram günlərində də həyata keçirilir. Xidmət 2025-ci ilin avqustunda Visa ilə birgə yaradılmış ADIB Remit-in tərkib hissəsidir.",
-   "impact": "Əsas əmək miqrasiyası marşrutlarında ani köçürmə xidməti M10 üçün imkan sahəsidir.",
+   "impact": "Əsas əmək miqrasiyası marşrutlarında ani köçürmə xidməti m10 üçün imkan sahəsidir.",
    "level": "İzləmə",
    "source": {
     "name": "The Paypers",
@@ -1626,7 +1626,7 @@ const DATA=
    "title": "Turkcell-in Paycell pul kisəsi telefona yapışdırılan təmassız kart təqdim edib",
    "what": "İstifadəçilər telefonun arxasına yapışdırılan kartla təmassız ödəniş edə bilirlər.",
    "summary": "Kart təmassız terminallarda və internetdə işləyir, bank və ya kredit kartından doldurulur. Başlanğıc kampaniyasında 250 lirə və daha çox məbləğdə xərcə görə 50 lirə keşbek verilib.",
-   "impact": "Sadə fiziki ödəniş aksesuarı gənc istifadəçilər üçün M10 məhsulu ideyası ola bilər.",
+   "impact": "Sadə fiziki ödəniş aksesuarı gənc istifadəçilər üçün m10 məhsulu ideyası ola bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Sabah",
@@ -1646,7 +1646,7 @@ const DATA=
    "title": "PayPay bank hesabından yalnız çatışmayan məbləği avtomatik doldurmaqla ödəniş imkanı yaradıb",
    "what": "Pul PayPay Bank hesabında qalır, ödəniş zamanı yalnız çatışmayan hissə avtomatik əlavə olunur.",
    "summary": "Çatışmayan məbləğ 1 yenlik addımlarla doldurulur, xidmətə altı toxunuşla qoşulmaq olur. İstifadə olunmayan vəsait gündə bir dəfə pulsuz banka qaytarılır. Əmanət üzrə ümumilikdə 0,8%-dək gəlir hesablanır.",
-   "impact": "Pul kisəsini bank hesabı ilə avtomatik balanslaşdırmaq M10 və Birbank arasında birgə funksiya ideyasıdır.",
+   "impact": "Pul kisəsini bank hesabı ilə avtomatik balanslaşdırmaq m10 və Birbank arasında birgə funksiya ideyasıdır.",
    "level": "Orta",
    "source": {
     "name": "PayPay-in press-relizi",
@@ -1706,7 +1706,7 @@ const DATA=
    "title": "PhonePe və Visa üç yeni kartsız ödəniş funksiyası təqdim edib",
    "what": "Hindistanda PhonePe istifadəçiləri telefonla təmassız ödəniş və xaricdə QR ilə ödəniş imkanı əldə edirlər.",
    "summary": "Android-də tokenləşdirilmiş Visa kartı ilə telefonu toxundurmaqla ödəniş mərhələlərlə istifadəyə verilir. Visa QR kodları ilə Sinqapur, Tailand, Yaponiya və Cənubi Koreya da daxil olmaqla 14 bazarda ödəniş mümkündür. Kiçik satıcılar ayrıca terminal olmadan smartfonla kart qəbul edə bilirlər.",
-   "impact": "Telefonu terminala çevirmək və xaricdə QR ödənişi M10 üçün ideya mənbəyidir.",
+   "impact": "Telefonu terminala çevirmək və xaricdə QR ödənişi m10 üçün ideya mənbəyidir.",
    "level": "Orta",
    "source": {
     "name": "MediaNama",
@@ -1748,7 +1748,7 @@ const DATA=
    "title": "Alipay etibarlı süni intellekt ödənişləri üçün pul kisəsi agentini istifadəyə verəcəyini açıqlayıb",
    "what": "Alipay Şanxayda keçirilən tədbirdə süni intellektli pul kisəsi agentini elan edib.",
    "summary": "Agentin avtomatik təkrarlanan alışları, köməkçi vasitəsilə alışı və rezervasiyanı dəstəkləyəcəyi bildirilir. İstifadəyə veriləcəyi tarix açıqlanmayıb.",
-   "impact": "Süni intellektli pul kisəsi funksiyaları M10 yol xəritəsində uzunmüddətli ideya ola bilər.",
+   "impact": "Süni intellektli pul kisəsi funksiyaları m10 yol xəritəsində uzunmüddətli ideya ola bilər.",
    "level": "İzləmə",
    "source": {
     "name": "TechNode",
@@ -1769,7 +1769,7 @@ const DATA=
    "title": "Braziliyanın PicPay xidməti bank sualları üçün Claude süni intellekti ilə inteqrasiya qurub",
    "what": "İstifadəçilər balans, hesab-fakturalar, Pix kontaktları və kart çıxarışı barədə süni intellektdən məlumat ala bilirlər.",
    "summary": "Xidmət pulsuzdur, ilkin istifadəçi siyahısı ilə mərhələlərlə yayılır və yalnız məlumat verir, əməliyyat aparmır.",
-   "impact": "Yalnız məlumat verən süni intellekt köməkçisi Birbank və M10 üçün aşağı riskli ilk addım ola bilər.",
+   "impact": "Yalnız məlumat verən süni intellekt köməkçisi Birbank və m10 üçün aşağı riskli ilk addım ola bilər.",
    "level": "Orta",
    "source": {
     "name": "PYMNTS",
@@ -1870,7 +1870,7 @@ const DATA=
    "title": "Thunes Butana real vaxt rejimində pul köçürmələrini işə salıb",
    "what": "Xaricdə yaşayanlar Butandakı bütün lisenziyalı banklara ani köçürmə edə bilirlər.",
    "summary": "Xaricdə 70 mindən çox Butan vətəndaşı yaşayır (əhalinin təxminən 10%-i). Pul köçürmələri 2024–2025-ci illərdə 69% artıb.",
-   "impact": "Yeni miqrasiya marşrutlarında ani köçürmə tərəfdaşlıqları M10 üçün nümunədir.",
+   "impact": "Yeni miqrasiya marşrutlarında ani köçürmə tərəfdaşlıqları m10 üçün nümunədir.",
    "level": "İzləmə",
    "source": {
     "name": "Thunes-in xəbər səhifəsi",
@@ -1952,7 +1952,7 @@ const DATA=
    "title": "EBANX Nigeriyada OPay pul kisəsi ilə təkrarlanan abunə ödənişlərini əlavə edib",
    "what": "Nigeriyada istifadəçilər abunə xidmətlərini bank kartı olmadan OPay pul kisəsindən ödəyə bilirlər.",
    "summary": "OPay-in 40 milyon aylıq aktiv istifadəçisi var. Nigeriyada yetkin əhalinin cəmi 5%-inin kredit kartı var. EBANX 13 inkişaf etməkdə olan bazarda təkrarlanan alternativ ödənişlər təklif edir.",
-   "impact": "Kartsız istifadəçilər üçün pul kisəsindən abunə ödənişi M10 üçün tərəfdaşlıq imkanıdır.",
+   "impact": "Kartsız istifadəçilər üçün pul kisəsindən abunə ödənişi m10 üçün tərəfdaşlıq imkanıdır.",
    "level": "İzləmə",
    "source": {
     "name": "PYMNTS",
@@ -2054,7 +2054,7 @@ const DATA=
    "title": "Mastercard və Travelport süni intellekt vasitəsilə aviabiletin axtarışını və ödənişini canlı sınaqda tamamlayıb",
    "what": "Süni intellekt köməkçisi müştərinin təsdiqi ilə uçuşu seçib, ödənişi edib və bileti verib; kart nömrəsini görməyib.",
    "summary": "Sınaqda Travelport aviaşirkətin canlı təklifini təqdim edib, Mastercard ödənişi şifrələnmiş əvəzedici kodla təsdiqləyib, Basis Theory isə kart məlumatlarını təhlükəsiz saxlayıb. Müştərinin təsdiq etdiyi uçuş və qiymət ödənişlə əlaqələndirilib: məlumatlar uyğun gəlməsəydi, ödəniş icra olunmayacaqdı. Aviaşirkət satıcı qismində qalıb. Geniş istifadəyə verilmə tarixi açıqlanmayıb.",
-   "impact": "Süni intellekt vasitəsilə ödənişlərdə müştərinin razılığının yoxlanılması Birbank və M10 üçün gələcəkdə nəzərdən keçirilə biləcək təhlükəsizlik yanaşmasıdır.",
+   "impact": "Süni intellekt vasitəsilə ödənişlərdə müştərinin razılığının yoxlanılması Birbank və m10 üçün gələcəkdə nəzərdən keçirilə biləcək təhlükəsizlik yanaşmasıdır.",
    "level": "İzləmə",
    "source": {
     "name": "The Paypers",
@@ -2075,7 +2075,7 @@ const DATA=
    "title": "Klarna alış-veriş və gündəlik işlərdə kömək edən şəxsi süni intellekt köməkçisini təqdim edib",
    "what": "Köməkçi rezervasiya edir, məktub cavabları hazırlayır, alış-verişdə kömək edir və ad günlərini xatırladır.",
    "summary": "Klarna köməkçini rübün nəticələrini açıqladığı çıxışda elan edib. Xidmətlə mətn mesajı, WhatsApp və iMessage vasitəsilə yazışmaq olar. Köməkçi alışı özü tamamlamır: hər ödənişi insan təsdiqləməlidir, ödəniş Klarna üsulu və ya debet kartla aparılır. Xidmət hələlik gözləmə siyahısı ilə dəvət əsasında açılır, geniş istifadə tarixi açıqlanmayıb.",
-   "impact": "Tətbiqdə ödənişdən əlavə gündəlik işlərdə kömək edən köməkçi Birbank və M10 üçün istifadəçinin tətbiqə qayıtma sayını artıran istiqamət ola bilər.",
+   "impact": "Tətbiqdə ödənişdən əlavə gündəlik işlərdə kömək edən köməkçi Birbank və m10 üçün istifadəçinin tətbiqə qayıtma sayını artıran istiqamət ola bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Banking Dive",
@@ -2095,7 +2095,7 @@ const DATA=
    "title": "Frasers Group və Visa Böyük Britaniyada Frasers Plus virtual Visa kartını təqdim edib",
    "what": "Kart ödənişi, hissə-hissə ödəniş və bal toplamanı bir hesabda birləşdirir; Apple Wallet və Google Wallet ilə də işləyir.",
    "summary": "Müştərilər Visa qəbul edilən hər yerdə kartla ödəyib bal qazana bilir, balları Frasers qrupunun mağazalarında və tərəfdaşlarında istifadə edə bilir. Uyğun müştərilər kartı ayrıca müraciət etmədən Frasers Plus tətbiqində şərtləri qəbul etməklə aktivləşdirəcək. İlk mərhələnin 2027-ci ilin əvvəlində başlaması gözlənilir, yəni kart hələ istifadəyə verilməyib.",
-   "impact": "Kartı, hissə-hissə ödənişi və bal sistemini bir tətbiqdə birləşdirmək Birbank və M10 üçün oxşar təklif modeli baxımından izlənə bilər.",
+   "impact": "Kartı, hissə-hissə ödənişi və bal sistemini bir tətbiqdə birləşdirmək Birbank və m10 üçün oxşar təklif modeli baxımından izlənə bilər.",
    "level": "İzləmə",
    "source": {
     "name": "The Paypers",
@@ -2116,7 +2116,7 @@ const DATA=
    "title": "Pine Labs Hindistanda kiçik satıcılar üçün iki süni intellekt köməkçisini təqdim edib",
    "what": "Satıcı satış və ödəniş məlumatları barədə suallara cavab ala, reklam kampaniyasını təsdiq edərək işə sala bilir.",
    "summary": "Pine Labs One tətbiqinə əlavə edilən “Guide” satış, ödəniş, qaytarma və hesablaşma məlumatlarını bir yerdə göstərir. “Marketer Agent” isə satıcının məqsədinə görə reklam kampaniyası hazırlayır və pul xərclənməzdən əvvəl təsdiq tələb edir. Xidmət Hindistanda milyonlarla satıcı üçün tədricən açılır.",
-   "impact": "Satıcılara ödəniş məlumatlarını sadə dildə izah edən köməkçi Birbank və M10 üçün satıcı xidmətlərini inkişaf etdirmək baxımından faydalı ola bilər.",
+   "impact": "Satıcılara ödəniş məlumatlarını sadə dildə izah edən köməkçi Birbank və m10 üçün satıcı xidmətlərini inkişaf etdirmək baxımından faydalı ola bilər.",
    "level": "İzləmə",
    "source": {
     "name": "The Paypers",
@@ -2136,7 +2136,7 @@ const DATA=
    "title": "Remitly Global Card-ı ABŞ-da bütün uyğun müştərilərə açıb və ölkə daxilində pul göndərmə və tələb etmə imkanı əlavə edib",
    "what": "Müştərilər kartın balansından digər Global Card sahiblərinə pul göndərə və ya onlardan pul tələb edə bilir.",
    "summary": "Pul mətn mesajı ilə də göndərilə bilir; tələb keçidini Global Card müştərisi olmayan şəxsə də göndərmək olar, o, qeydiyyatdan keçərək ödənişi tamamlayır. Kart əvvəl dəvət əsasında verilirdi, indi ABŞ-da bütün uyğun müştərilər üçün əlçatandır.",
-   "impact": "Kart daxilində pul göndərmə və tələb etmə imkanı Birbank və M10 üçün istifadəçilərin ayrıca tətbiqə ehtiyacını azaldan funksiya baxımından izlənə bilər.",
+   "impact": "Kart daxilində pul göndərmə və tələb etmə imkanı Birbank və m10 üçün istifadəçilərin ayrıca tətbiqə ehtiyacını azaldan funksiya baxımından izlənə bilər.",
    "level": "İzləmə",
    "source": {
     "name": "Remitly",
@@ -2337,8 +2337,8 @@ const DATA=
     ]
    },
    {
-    "label": "M10 · pul kisəsi və xaricdə ödəniş",
-    "text": "DBS, CIMB və Samsung Wallet kimi xidmətlər pul kisəsi tətbiqlərini xarici QR şəbəkələrinə qoşur. M10 üçün başqa ölkələrin ödəniş sistemləri ilə qarşılıqlı işləmək gələcək inkişaf istiqaməti ola bilər.",
+    "label": "m10 · pul kisəsi və xaricdə ödəniş",
+    "text": "DBS, CIMB və Samsung Wallet kimi xidmətlər pul kisəsi tətbiqlərini xarici QR şəbəkələrinə qoşur. m10 üçün başqa ölkələrin ödəniş sistemləri ilə qarşılıqlı işləmək gələcək inkişaf istiqaməti ola bilər.",
     "from": [
      "dbs-paylah-china",
      "cimb-octo-qr-nine",
