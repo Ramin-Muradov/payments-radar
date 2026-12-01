@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Bir Ekosistem · Payments Radar</title>
+<script>
+/* a refresh always starts at the top: the browser must not bring back the old position, nor jump to a #section left in the address */
+history.scrollRestoration="manual";
+if((performance.getEntriesByType("navigation")[0]||{}).type==="reload"){
+  if(location.hash)history.replaceState(null,"",location.pathname+location.search);
+  addEventListener("load",()=>scrollTo({top:0,behavior:"instant"}));
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
