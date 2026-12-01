@@ -1,7 +1,6 @@
 /* Azərbaycan kart bazarı: Mərkəzi Bankın 4.5 və 4.6 cədvəlləri. Yalnız update-az.py yazır. */
 const AZDATA=
-{"updated":"2026-10-27","months":[
-{"m":"2024-09","cards":18923,"contactless":15455,"credit":2273,"ecomV":6069.4,"ecomN":94654,"posV":1076.1,"posN":55557,"othV":8.6,"othN":104,"cashV":3724.1,"perPos":0.099},
+{"updated":"2026-11-30","months":[
 {"m":"2024-10","cards":19162,"contactless":15753,"credit":2227,"ecomV":6358.6,"ecomN":103172,"posV":1138.8,"posN":59771,"othV":8.3,"othN":102,"cashV":3822.3,"perPos":0.095},
 {"m":"2024-11","cards":19463,"contactless":16030,"credit":2248,"ecomV":5978.2,"ecomN":96213,"posV":956.9,"posN":49337,"othV":4.1,"othN":72,"cashV":3543.9,"perPos":0.095},
 {"m":"2024-12","cards":19899,"contactless":16271,"credit":2256,"ecomV":7360.3,"ecomN":115571,"posV":1120.9,"posN":56795,"othV":5.0,"othN":90,"cashV":4387.6,"perPos":0.086},
@@ -25,5 +24,6 @@ const AZDATA=
 {"m":"2026-06","cards":22798,"contactless":18573,"credit":2045,"ecomV":8574.9,"ecomN":158025,"posV":1324.6,"posN":108229,"othV":2.5,"othN":45,"cashV":4261.7,"perPos":0.064},
 {"m":"2026-07","cards":22785,"contactless":18524,"credit":2024,"ecomV":8457.9,"ecomN":149722,"posV":1251.9,"posN":101119,"othV":2.4,"othN":49,"cashV":4117.9,"perPos":0.064},
 {"m":"2026-08","cards":22974,"contactless":18662,"credit":2022,"ecomV":7682.6,"ecomN":136854,"posV":1203.7,"posN":97832,"othV":2.0,"othN":46,"cashV":3933.3,"perPos":0.07},
-{"m":"2026-09","cards":23388,"contactless":19044,"credit":2035,"ecomV":7755.4,"ecomN":138437,"posV":1219.7,"posN":105037,"othV":1.9,"othN":45,"cashV":3940.6,"perPos":0.076}
+{"m":"2026-09","cards":23388,"contactless":19044,"credit":2035,"ecomV":7755.4,"ecomN":138437,"posV":1219.7,"posN":105037,"othV":1.9,"othN":45,"cashV":3940.6,"perPos":0.076},
+{"m":"2026-10","cards":23543,"contactless":19182,"credit":1991,"ecomV":7777.1,"ecomN":141413,"posV":1139.8,"posN":102182,"othV":1.7,"othN":41,"cashV":3948.5,"perPos":0.076}
 ]};

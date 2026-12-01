@@ -21,7 +21,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "az-data.js")
 PAGE = "https://www.cbar.az/page-45/payment-system-indicators?language=az"
 FILES = {
-    "4.5": "Debet və kredit kartları ilə aparılan əməliyyatlar",
+    # renamed by the bank on 30.11.2026 (before: "Debet və kredit kartları ilə aparılan əməliyyatlar")
+    "4.5": "Rezident statistik vahidlərin emissiya etdiyi ödəniş kartları vasitəsilə aparılan əməliyyatlar",
     "4.6": "Ödəniş kartları və terminallardan istifadə göstəriciləri",
 }
 NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
@@ -106,16 +107,18 @@ def build(cards, usage):
     for key in keys:
         row = cards[key]
         get = lambda column: row.get(column, 0.0)
+        # table layout since 30.11.2026: K, M cash (ATM, POS); non-cash O ATM, Q POS, U internet and mobile,
+        # AC self-service terminals; AE operations abroad; I everything. V-AA are parts of U, not added again.
         cash = get("K") + get("M")
-        noncash = get("O") + get("Q") + get("U") + get("W")
-        if abs(cash + noncash + get("Y") - get("I")) >= 1.0:
+        noncash = get("O") + get("Q") + get("U") + get("AC")
+        if abs(cash + noncash + get("AE") - get("I")) >= 1.0:
             raise ValueError("parts do not add up to the total in " + key)
         month = {
             "m": key,
             "cards": round(get("B")), "contactless": round(get("C")), "credit": round(get("G")),
             "ecomV": round(get("U"), 1), "ecomN": round(get("T")),
             "posV": round(get("Q"), 1), "posN": round(get("P")),
-            "othV": round(get("O") + get("W"), 1), "othN": round(get("N") + get("V")),
+            "othV": round(get("O") + get("AC"), 1), "othN": round(get("N") + get("AB")),
             "cashV": round(cash, 1),
             "perPos": round(usage[key]["C"], 4),
         }
@@ -140,6 +143,12 @@ def main():
     months = build(monthly(fetch(links["4.5"][0]), "4.5"), monthly(fetch(links["4.6"][0]), "4.6"))
     if months[-1]["m"] < old["months"][-1]["m"]:
         raise ValueError("the downloaded files are older than what the site already shows")
+    # months already on the site must come out almost the same: otherwise the table's columns have moved
+    before = {m["m"]: m for m in old["months"]}
+    moved = [(m["m"], k) for m in months if m["m"] in before for k, v in m.items()
+             if k != "m" and abs(v - before[m["m"]][k]) > 0.05 * abs(before[m["m"]][k]) + 0.5]
+    if len(moved) > 5:
+        raise ValueError("%d earlier figures changed by more than 5%%, for example %s" % (len(moved), moved[:3]))
     with open(OUT, "w", encoding="utf-8") as out:
         out.write("/* Azərbaycan kart bazarı: Mərkəzi Bankın 4.5 və 4.6 cədvəlləri. Yalnız update-az.py yazır. */\n")
         out.write('const AZDATA=\n{"updated":%s,"months":[\n' % json.dumps(published))
