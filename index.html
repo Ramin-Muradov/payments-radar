@@ -305,8 +305,9 @@ a.rowitem:hover p{color:var(--brand-d)}
 button.nv{width:100%;border:0;background:none;font:inherit;font-size:14px;text-align:left;cursor:pointer}
 button.nv:hover{background:#F7F7F9;color:var(--brand-d)}
 button.nv.on{background:#FFE9EE;color:var(--brand-d);font-weight:600}
+@media (min-width:981px) and (max-height:720px){.side .logo{padding-bottom:12px}button.nv{padding:7px 12px;margin-bottom:2px}}
 button.bell{font:inherit;color:inherit;cursor:pointer}
-#kpis,#newsCard,#companies,#plansCard,#srcCard{scroll-margin-top:84px;border-radius:18px}
+#kpis,#catCard,#azCard,#prioCard,#newsCard,#companies,#plansCard,#srcCard{scroll-margin-top:84px;border-radius:18px}
 .flash{animation:flash 1.8s ease}
 @keyframes flash{0%,60%{box-shadow:0 0 0 4px rgba(255,0,56,.45)}100%{box-shadow:0 0 0 4px rgba(255,0,56,0)}}
 .cos{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
@@ -322,14 +323,14 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
   .side .logo{display:none}
   .side-in{position:static;display:flex;gap:4px;overflow-x:auto}
   button.nv{width:auto;flex:none;white-space:nowrap;margin:0;padding:8px 11px;font-size:13px}
-  #kpis,#newsCard,#companies,#plansCard,#srcCard{scroll-margin-top:136px}
+  #kpis,#catCard,#azCard,#prioCard,#newsCard,#companies,#plansCard,#srcCard{scroll-margin-top:136px}
 }
 .tl-more{display:none}
 @media (max-width:980px){
   .nav{background:#F7F7F9;backdrop-filter:none}
   .rv,.fs{opacity:1!important;transform:none!important;transition:none!important}
   .app .side{position:static}
-  #kpis,#newsCard,#companies,#plansCard,#srcCard{scroll-margin-top:80px}
+  #kpis,#catCard,#azCard,#prioCard,#newsCard,#companies,#plansCard,#srcCard{scroll-margin-top:80px}
   .tools{width:auto;margin-left:auto}
 
   /* story: plain top-to-bottom reading */
@@ -572,7 +573,7 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
     <div class="app">
       <aside class="side"><div class="side-in">
         <div class="logo"><b><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12 19 5"/></svg></b><span>Radar</span></div>
-        <button type="button" class="nv on" data-ic="grid" data-go="panel">Panel</button><button type="button" class="nv" data-ic="pin" data-go="regions">Regionlar</button><button type="button" class="nv" data-ic="bars" data-go="bench">Benchmark</button><button type="button" class="nv" data-ic="pulse" data-go="news">Xəbərlər</button><button type="button" class="nv" data-ic="mark" data-go="saved">Saxlanılanlar<em class="nv-n" data-savedn hidden></em></button><button type="button" class="nv" data-ic="globe" data-go="companies">Şirkətlər</button><button type="button" class="nv" data-ic="bolt" data-go="plans">Planlar</button><button type="button" class="nv" data-ic="file" data-go="sources">Mənbələr</button>
+        <button type="button" class="nv on" data-ic="grid" data-go="panel">Panel</button><button type="button" class="nv" data-ic="pin" data-go="regions">Regionlar</button><button type="button" class="nv" data-ic="layers" data-go="cats">Kateqoriyalar</button><button type="button" class="nv" data-ic="card" data-go="az">Azərbaycan</button><button type="button" class="nv" data-ic="bars" data-go="bench">Benchmark</button><button type="button" class="nv" data-ic="alert" data-go="prio">Vacib yeniliklər</button><button type="button" class="nv" data-ic="globe" data-go="companies">Şirkətlər</button><button type="button" class="nv" data-ic="pulse" data-go="news">Xəbərlər</button><button type="button" class="nv" data-ic="mark" data-go="saved">Saxlanılanlar<em class="nv-n" data-savedn hidden></em></button><button type="button" class="nv" data-ic="bolt" data-go="plans">Planlar</button><button type="button" class="nv" data-ic="file" data-go="sources">Mənbələr</button>
       </div></aside>
       <div class="main">
         <div class="topbar">
@@ -585,7 +586,7 @@ button.bell{font:inherit;color:inherit;cursor:pointer}
         <div class="pc" id="catCard"><h4>Məhsul kateqoriyaları: kim nə üzərində işləyir?</h4><p class="sub">Son bir ayın xəbər sayı, şirkət növünə görə</p><div class="ct-leg" id="cleg"></div><div class="cbars" id="cats"></div></div>
         <div class="pc" id="azCard"><h4>Bazarımız: Azərbaycanda kart ödənişləri</h4><p class="sub" id="azsub"></p><div class="az-cols"><div><div class="az-kpi" id="azkpi"></div><div class="dd-bar"><div class="seg" id="azseg" role="group" aria-label="Göstərici"><button type="button" data-m="v" class="on" aria-pressed="true">Dövriyyə</button><button type="button" data-m="n" aria-pressed="false">Əməliyyat sayı</button><button type="button" data-m="s" aria-pressed="false">Nağdsız pay</button></div></div><div class="dd-plot" id="azplot"><svg id="azsvg" role="img"></svg><div class="dd-tip" id="aztip"></div></div><div class="az-leg" id="azleg"></div><p class="dd-ai az-key" id="azkey"></p></div><div><h5 class="az-h">Kart dövriyyəsinin hər 100 manatı hara gedir?</h5><div id="azhund"></div><p class="az-cav">Qeyd: <a href="https://uploads.cbar.az/assets/4b03440d5e80a48c2e7430c1f.pdf" target="_blank" rel="noopener">Mərkəzi Bankın 2025-ci il icmalına</a> görə, ölkə daxilində kartla nağdsız ödənişlərin 70,9%-i maliyyə xidmətlərinə (pul köçürməsi, kredit ödənişi və s.), yalnız 11,7%-i pərakəndə ticarətə aiddir. Yəni “internet ödənişi” təkcə onlayn alış-veriş deyil.</p><h5 class="az-h">Bir il ərzində nə dəyişib?</h5><table class="az-tab" id="aztab"></table><p class="dd-ai" id="azai"></p><p class="note" id="aznote"></p></div></div></div>
         <div class="pc" id="bmCard"><h4>Benchmark</h4><table class="bmt"><thead><tr><th>Sub-vertikal</th><th>Metrika (KPI)</th><th>Qlobal/Regional Benchmark (Mənbə)</th><th>m10/Birbank Cari (nümunə)</th><th>Delta (Fərq)</th></tr></thead><tbody><tr><td data-l="Sub-vertikal">E-commerce</td><td data-l="Metrika (KPI)">Checkout Drop-off Rate (Tərk edilmiş səbət faizi)</td><td data-l="Qlobal/Regional Benchmark (Mənbə)">70,2% (<a href="https://baymard.com/lists/cart-abandonment-rate" target="_blank" rel="noopener">Baymard</a>: orta səbət tərketmə)</td><td data-l="m10/Birbank Cari (nümunə)">76%</td><td data-l="Delta (Fərq)">+5,8%</td></tr><tr><td data-l="Sub-vertikal">QR Ödənişlər</td><td data-l="Metrika (KPI)">Aktiv istifadəçilər arası aylıq QR penetrasiyası</td><td data-l="Qlobal/Regional Benchmark (Mənbə)">93% (<a href="https://ir.kaspi.kz/media/4Q__FY_2025_Presentation.pdf" target="_blank" rel="noopener">Kaspi</a>, 2025 sonu: QR və kart ödənişləri)</td><td data-l="m10/Birbank Cari (nümunə)">15%</td><td data-l="Delta (Fərq)">-78%</td></tr><tr><td data-l="Sub-vertikal">mPOS</td><td data-l="Metrika (KPI)">SME (KOB) Onboarding Time (Qoşulma müddəti)</td><td data-l="Qlobal/Regional Benchmark (Mənbə)">5 dəq. (<a href="https://guide.kaspi.kz/partner/ru/kaspi_pay/conditions/q1372" target="_blank" rel="noopener">Kaspi Pay</a>)</td><td data-l="m10/Birbank Cari (nümunə)">48 saat</td><td data-l="Delta (Fərq)">~ +48 saat</td></tr><tr><td data-l="Sub-vertikal">Köçürmələr</td><td data-l="Metrika (KPI)">Cross-bank A2A köçürmə dəqiqəbaşı həcmi (1 mln nəfərə)</td><td data-l="Qlobal/Regional Benchmark (Mənbə)">≈566 (Pix, Braziliya, 2024; <a href="https://data.bis.org/topics/CPMI_CT" target="_blank" rel="noopener">BIS</a>)</td><td data-l="m10/Birbank Cari (nümunə)">30</td><td data-l="Delta (Fərq)">≈19 dəfə az</td></tr></tbody></table></div>
-        <div class="pc"><h4>Diqqət tələb edən yeniliklər</h4><p class="sub">Bir Ekosistem üçün yüksək əhəmiyyətli sayılanlar (süni intellektin qiymətləndirməsi)</p><ul class="prio" id="prio"></ul></div>
+        <div class="pc" id="prioCard"><h4>Diqqət tələb edən yeniliklər</h4><p class="sub">Bir Ekosistem üçün yüksək əhəmiyyətli sayılanlar (süni intellektin qiymətləndirməsi)</p><ul class="prio" id="prio"></ul></div>
         <div class="pc" id="companies"><h4>Şirkətlər</h4><div class="cos" id="cos"></div><button type="button" class="more" id="coMore"></button></div>
         <div class="pc" id="newsCard"><div class="nhead"><h4>Xəbərlər</h4><button type="button" class="savedbtn" id="savedBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"/></svg>Saxlanılanlar <b data-savedn>0</b></button></div>
           <div class="filters"><select id="fType" aria-label="Şirkət növü"></select><select id="fRegion" aria-label="Region"></select><select id="fCat" aria-label="Kateqoriya"></select><select id="fLevel" aria-label="Bir Ekosistem üçün əhəmiyyət dərəcəsi"></select></div>
@@ -656,7 +657,7 @@ const nf=(n,d=0)=>n.toFixed(d).replace(".",",");
 const mq=matchMedia("(max-width:980px)");
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const days=(a,b)=>{const p=s=>{const[y,m,d]=s.split("-").map(Number);return Date.UTC(y,m-1,d)};return Math.round((p(b)-p(a))/864e5)};
-const IC={mark:'<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"/>',bars:'<path d="M5 21V11M12 21V4M19 21v-7M3 21h18"/>',grid:'<rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/>',pulse:'<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',globe:'<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',file:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/>',shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',sliders:'<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',ext:'<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/>',check:'<path d="M20 6 9 17l-5-5"/>',x:'<path d="M18 6 6 18M6 6l12 12"/>',bolt:'<path d="M13 2 3 14h9l-1 8 10-12h-9z"/>'};
+const IC={layers:'<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',card:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',alert:'<path d="M12 4 2.5 20h19z"/><path d="M12 10v4M12 17v.5"/>',mark:'<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"/>',bars:'<path d="M5 21V11M12 21V4M19 21v-7M3 21h18"/>',grid:'<rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/>',pulse:'<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',globe:'<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',file:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/>',shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',sliders:'<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',ext:'<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/>',check:'<path d="M20 6 9 17l-5-5"/>',x:'<path d="M18 6 6 18M6 6l12 12"/>',bolt:'<path d="M13 2 3 14h9l-1 8 10-12h-9z"/>'};
 const ico=n=>`<svg class="i" viewBox="0 0 24 24">${IC[n]}</svg>`;
 const items=DATA.items.slice().sort((a,b)=>b.date.localeCompare(a.date));
 const companies=[...new Set(DATA.items.map(i=>i.co))];
@@ -960,9 +961,26 @@ $("#cats").addEventListener("click",e=>{const b=e.target.closest("button[data-ca
 renderTable();
 
 /* panel menu */
-const GO={panel:"#kpis",regions:"#regCard",bench:"#bmCard",news:"#newsCard",saved:"#newsCard",companies:"#companies",plans:"#plansCard",sources:"#srcCard"};
+const GO={panel:"#kpis",regions:"#regCard",cats:"#catCard",az:"#azCard",bench:"#bmCard",prio:"#prioCard",news:"#newsCard",saved:"#newsCard",companies:"#companies",plans:"#plansCard",sources:"#srcCard"};
 const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
-function goTo(key){const el=$(GO[key]);$$(".nv").forEach(b=>b.classList.toggle("on",b.dataset.go===key));
+const markNav=key=>$$(".nv").forEach(b=>b.classList.toggle("on",b.dataset.go===key));
+/* the menu follows the reading: "where we are" is the last panel whose top has passed a line below the header */
+const SPOTS=["panel","regions","cats","az","bench","prio","companies","news","plans","sources"];
+let rowKey="plans",held=false,holdT=0;
+function spy(){
+  if(held)return;
+  const line=Math.min(Math.max(innerHeight*.35,200),320),top=k=>$(GO[k]).getBoundingClientRect().top;
+  let key="panel";
+  for(const k of SPOTS)if(top(k)<=line)key=k;
+  if((key==="plans"||key==="sources")&&Math.abs(top("plans")-top("sources"))<5)key=rowKey; /* side by side on wide screens */
+  if(key==="news"&&st.saved)key="saved";
+  markNav(key);
+}
+/* after a menu click the chosen item stays lit while the page glides there */
+function hold(){held=true;clearTimeout(holdT);holdT=setTimeout(()=>{held=false},200)}
+addEventListener("scroll",()=>{if(held)hold()},{passive:true});
+["wheel","touchstart"].forEach(n=>addEventListener(n,()=>{held=false},{passive:true}));
+function goTo(key){const el=$(GO[key]);if(key==="plans"||key==="sources")rowKey=key;markNav(key);hold();
   el.scrollIntoView({behavior:calm?"auto":"smooth",block:"start"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")}
 $$("[data-go]").forEach(b=>b.addEventListener("click",()=>{const key=b.dataset.go;
   if(key==="saved"||(key==="news"&&st.saved))setFilter({saved:key==="saved"});goTo(key)}));
@@ -991,7 +1009,7 @@ const blobs=$$(".blob[data-speed]");let tick=false;
 function onScroll(){if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;
   const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;$("#bar").style.width=(y/h*100)+"%";
   if(y<innerHeight*1.6)blobs.forEach(b=>b.style.transform=`translateY(${y*+b.dataset.speed}px)`);
-  hsUpdate();flowUpdate()})}
+  hsUpdate();flowUpdate();spy()})}
 addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",()=>{hsLayout();onScroll()});
 addEventListener("load",()=>{hsLayout();onScroll()});hsLayout();onScroll();
 </script>
