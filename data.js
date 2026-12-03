@@ -2,10 +2,10 @@
    Bu faylda yalnız məlumat (JSON) ola bilər. Qaydalar: DAILY.md. Yoxlama: node check-data.js */
 const DATA=
 {
- "asOf": "2026-11-30",
+ "asOf": "2026-12-03",
  "window": {
-  "from": "2026-10-30",
-  "to": "2026-11-30"
+  "from": "2026-11-03",
+  "to": "2026-12-03"
  },
  "items": [
   {
@@ -2144,6 +2144,87 @@ const DATA=
     "url": "https://ir.remitly.com/news-releases/news-release-details/remitly-global-card-expands-nationwide-adds-ability-send-and"
    },
    "status": "Təsdiqlənib"
+  },
+  {
+   "id": "visa-recurrent-kiwibank",
+   "date": "2026-11-19",
+   "co": "Visa və Kiwibank",
+   "type": "other",
+   "region": "apac",
+   "cat": "Kartlar",
+   "short": "Visa Recurrent: abunələrin idarəsi",
+   "title": "Visa abunə ödənişlərinin bank tətbiqində idarə olunması üçün Visa Recurrent xidmətini təqdim edib",
+   "what": "Müştərilər kartla təkrarlanan ödənişlərini bankın rəqəmsal kanallarında bir yerdə görə və idarə edə biləcək.",
+   "summary": "Visa Recurrent xidməti müştəriyə bankın mobil tətbiqində və internet bankçılıqda təkrarlanan ödənişləri görməyə və dəstəklənən əməliyyatları etməyə imkan verir. Satıcılar müştəri əməliyyat apardıqda vaxtında bildiriş ala və onu birbaşa öz səhifəsinə yönləndirə bilir. Yeni Zelandiyanın Kiwibank bankı xidməti mobil tətbiqinə və internet bankçılığa əlavə edib. Visa tərəfindən dünyada ilk buraxılış bankı seçilib. Xidmət 19 noyabr 2026-cı il tarixindən Asiya-Sakit okean regionunda iştirak edən maliyyə qurumları üçün əlçatandır.",
+   "impact": "Birbank və m10 üçün müştərilərə abunə ödənişlərini tətbiqdə bir yerdə göstərmək imkanının nəzərdən keçirilməsi faydalı ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Fintech News Singapore",
+    "type": "Xəbər nəşri",
+    "url": "https://fintechnews.sg/141734/singapore-fintech-festival-2026/visa-recurrent-subscription-management-kiwibank/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "adyen-klarna-agentic-checkout",
+   "date": "2026-11-23",
+   "co": "Adyen və Klarna",
+   "type": "other",
+   "region": "eu",
+   "cat": "Onlayn ödəniş",
+   "ai": true,
+   "short": "Adyen: süni intellektlə alışda Klarna",
+   "title": "Adyen satıcılarına süni intellektin etdiyi alışlarda Klarna ilə ödəniş imkanı verib",
+   "what": "Alıcı üçün süni intellekt alış edəndə Klarna ilə ödəmək mümkün olub; alıcı hər alışı özü təsdiqləyir.",
+   "summary": "Adyen Agentic xidməti vasitəsilə süni intellekt alıcı adından alış edəndə alıcı Klarna ilə ödəməyi seçə bilir. Klarna bu xidmətdə kartdan başqa ilk ödəniş üsuludur. Satıcı Klarnanı Adyen vasitəsilə artıq qəbul edirsə, əlavə inteqrasiya olmadan onu yandıra bilər. Alıcı satıcının təklif etdiyi eyni seçimləri, yəni tam ödənişi, faizsiz hissə-hissə ödənişi və ya kreditləşməni görür. Adyen Klarnanın açıq spesifikasiyası əsasında bu imkanı işə salan ilk ödəniş xidməti təminatçısıdır.",
+   "impact": "Birbank və m10 üçün süni intellektlə alışlarda kartdan başqa ödəniş üsullarının da təklif oluna bilməsi izləmək üçün faydalı ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Paypers",
+    "type": "Xəbər nəşri",
+    "url": "https://thepaypers.com/payments/news/adyen-adds-klarna-as-a-non-card-method-for-ai-agent-checkout"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "visa-dtcpay-stablecoin-prefunding",
+   "date": "2026-11-18",
+   "co": "Visa və dtcpay",
+   "type": "other",
+   "region": "apac",
+   "cat": "Rəqəmsal valyutalar",
+   "short": "Visa: stablecoin ilə sərhəddən kənar köçürmə",
+   "title": "Visa Asiya-Sakit okean regionunda Visa Direct ilə köçürmələrin stablecoin ilə maliyyələşdirilməsini sınaqdan keçirir",
+   "what": "dtcpay şirkəti dəstəklənən stablecoin-lərdən Visa Direct ilə sərhəddən kənar köçürmələrə əvvəlcədən vəsait ayırmaq üçün istifadə edəcək.",
+   "summary": "Visa uyğun gələn Asiya-Sakit okean müştərilərinə Visa Direct vasitəsilə sərhəddən kənar köçürmələri stablecoin ilə maliyyələşdirməyə imkan verməyi planlaşdırır. Sınaq tərəfdaşı dtcpay şirkətidir. Köçürmənin alıcısı vəsaiti yenə də adi pulla alır. Xidmətin 2026-cı ilin oktyabrında ABŞ-da Inyo Global ilə kommersiya istifadəsinə keçdiyi bildirilir. Asiya-Sakit okeanda xidmət dtcpay ilə sınaq şəklində başlayır.",
+   "impact": "Birbank və m10 üçün xaricə köçürmələrdə stablecoin ilə maliyyələşdirmənin yayılmasının izlənməsi faydalı ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "Fintech News Singapore",
+    "type": "Xəbər nəşri",
+    "url": "https://fintechnews.sg/141598/digitalassets/visa-stablecoin-prefunding-asia-pacific/"
+   },
+   "status": "Təsdiqlənib"
+  },
+  {
+   "id": "uob-tmrw-china-qr",
+   "date": "2026-11-13",
+   "co": "UOB",
+   "type": "bank",
+   "region": "apac",
+   "cat": "Mağazada QR kod və telefonla ödəniş",
+   "short": "UOB TMRW: Çində QR ödənişi",
+   "title": "UOB TMRW tətbiqinə Çində QR ilə ödəniş imkanını ilin sonunadək əlavə edəcəyini açıqlayıb",
+   "what": "Sinqapur bankının müştəriləri Çində 100 milyondan çox satış nöqtəsində tətbiqdən QR kodu oxudaraq ödəyə biləcək; xidmət hələ istifadəyə verilməyib.",
+   "summary": "UOB bank TMRW tətbiqinə Çin səfəri üçün QR ilə ödəniş əlavə edəcəyini açıqlayıb. Xidmət NETS, Alipay+, UnionPay International və Weixin Pay şəbəkələrini əhatə edəcək, bank üçün inzibati haqq tutulmayacaq. Xidmətin 2026-cı ilin sonunadək işə düşməsi planlaşdırılır. Bank eyni zamanda UnionPay kartını yeniləyib: kart dünyada xarici valyuta haqqı tutmur və Apple Pay ilə Google Pay-ə əlavə oluna bilir.",
+   "impact": "Birbank və m10 üçün xarici turistlər və öz müştərilərinin xaricdə QR ilə ödəməsi istiqamətində oxşar əməkdaşlıqların nəzərdən keçirilməsi faydalı ola bilər.",
+   "level": "İzləmə",
+   "source": {
+    "name": "The Paypers",
+    "type": "Xəbər nəşri",
+    "url": "https://thepaypers.com/payments/news/uob-to-add-qr-payments-for-china-travel-in-tmrw-app"
+   },
+   "status": "Təsdiqlənib"
   }
  ],
  "future": [
@@ -2294,6 +2375,14 @@ const DATA=
    "title": "Pine Labs Hindistanda süni intellekt köməkçiləri mağazasını açacaq",
    "what": "Şirkət ixtisaslaşmış köməkçilər üçün mağazanı Sinqapurda, Hindistanda isə 2026-cı il dekabrın 15-dək açmağı planlaşdırır.",
    "url": "https://thepaypers.com/payments/news/pine-labs-launches-guide-and-marketer-agent-ai-agents-for-smbs"
+  },
+  {
+   "when": "2026-cı ilin sonunadək",
+   "d": "2026-12-31",
+   "co": "UOB",
+   "title": "UOB TMRW tətbiqində Çində QR ilə ödəniş başlayacaq",
+   "what": "Bank xidmətin 2026-cı ilin sonunadək istifadəyə veriləcəyini açıqlayıb.",
+   "url": "https://thepaypers.com/payments/news/uob-to-add-qr-payments-for-china-travel-in-tmrw-app"
   }
  ],
  "outside": [
@@ -2306,19 +2395,19 @@ const DATA=
   }
  ],
  "story": {
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "trends": [
-   {
-    "cat": "Mağazada QR kod və telefonla ödəniş",
-    "title": "QR kod və telefonla ödəniş ölkə sərhədlərini aşır",
-    "text": "Alipay+ ilə bağlı 50-dən çox xarici pul kisəsi və bank tətbiqinin istifadəçiləri Braziliyada Pix QR kodu ilə ödəyə bilir. Çində isə xarici qonaqlar öz rəqəmsal pul kisələri ilə satıcının QR kodunu oxudub ödəniş edə bilirlər. Özbəkistanda Octobank və Xalq Bankın milli kartları Apple Pay-ə əlavə olunur.",
-    "url": "https://via.tt.se/pressmeddelande/4648422/ant-internationals-alipay-to-connect-over-50-global-e-wallets-with-pix-of-brazil?publisherId=259167"
-   },
    {
     "cat": "E-cüzdan və tətbiq imkanları",
     "title": "Pul kisələri və bank tətbiqləri yeni xidmətlər əlavə edir",
     "text": "Tətbiqlərdə ödənişlə yanaşı gündəlik imkanlar genişlənir. Starling səsli göstərişlə ödəniş hazırlamağa, PayPay ödəniş zamanı bank hesabından yalnız çatışmayan məbləği götürməyə, Venmo isə ortaq xərci çek əsasında bölməyə imkan verib. Google Wallet ABŞ-da iPhone istifadəçiləri üçün əlçatan olub, Klarna isə rezervasiya və alış-verişdə kömək edən şəxsi süni intellekt köməkçisini gözləmə siyahısı ilə təqdim edib.",
     "url": "https://www.starlingbank.com/news/-talk-to-transact-starling-customers-can-use-their-voice-to-send-money"
+   },
+   {
+    "cat": "Mağazada QR kod və telefonla ödəniş",
+    "title": "QR kod və telefonla ödəniş ölkə sərhədlərini aşır",
+    "text": "Alipay+ ilə bağlı 50-dən çox xarici pul kisəsi və bank tətbiqinin istifadəçiləri Braziliyada Pix QR kodu ilə ödəyə bilir. Çində isə xarici qonaqlar öz rəqəmsal pul kisələri ilə satıcının QR kodunu oxudub ödəniş edə bilirlər. Özbəkistanda Octobank və Xalq Bankın milli kartları Apple Pay-ə əlavə olunur. Sinqapurun UOB bankı da TMRW tətbiqinə Çində QR ilə ödəniş imkanını ilin sonunadək əlavə edəcəyini açıqlayıb.",
+    "url": "https://via.tt.se/pressmeddelande/4648422/ant-internationals-alipay-to-connect-over-50-global-e-wallets-with-pix-of-brazil?publisherId=259167"
    },
    {
     "cat": "Kartlar",
@@ -2338,11 +2427,11 @@ const DATA=
    },
    {
     "label": "m10 · pul kisəsi və xaricdə ödəniş",
-    "text": "DBS, CIMB və Samsung Wallet kimi xidmətlər pul kisəsi tətbiqlərini xarici QR şəbəkələrinə qoşur. m10 üçün başqa ölkələrin ödəniş sistemləri ilə qarşılıqlı işləmək gələcək inkişaf istiqaməti ola bilər.",
+    "text": "DBS və UOB kimi bankların tətbiqləri və Samsung Wallet pul kisəsi xarici QR şəbəkələrinə qoşulur. m10 üçün başqa ölkələrin ödəniş sistemləri ilə qarşılıqlı işləmək gələcək inkişaf istiqaməti ola bilər.",
     "from": [
      "dbs-paylah-china",
-     "cimb-octo-qr-nine",
-     "samsung-visa-qr"
+     "samsung-visa-qr",
+     "uob-tmrw-china-qr"
     ]
    },
    {
